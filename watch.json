@@ -1,20 +1,185 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-11-26T09:55:15Z",
+  "last_checked_at": "2026-11-30T10:22:57Z",
   "lookback_days": 7,
-  "window_start": "2026-11-19T09:55:15Z",
+  "window_start": "2026-11-23T10:22:57Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 143,
-  "recent_match_count": 23,
-  "new_candidate_count": 3,
-  "updated_candidate_count": 0,
+  "candidate_count": 148,
+  "recent_match_count": 19,
+  "new_candidate_count": 5,
+  "updated_candidate_count": 3,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2611.34655",
+      "title": "Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution",
+      "published": "2026-11-25T16:29:17Z",
+      "updated": "2026-11-27T15:58:52Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.34655",
+        "pdf": "https://arxiv.org/pdf/2611.34655"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… a world-action model (WAM) for downstream dexterous manipulation. We train Nav4Manip-N in three stages: multi-task co-tuning learns navigation behavior and manipulation-aware affordance …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.28675",
+      "title": "Doing More with Less: Complex Manipulation with a Contact-Adaptive Robotic Hand",
+      "published": "2026-11-21T08:51:48Z",
+      "updated": "2026-11-27T13:45:55Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.28675",
+        "pdf": "https://arxiv.org/pdf/2611.28675"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… tasks, including smartphone pickup and charging, in-hand manipulation, object unboxing and repackaging, and cutting and tying cords, through the combination of the …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.37232",
+      "title": "Tactile-Based Jamming-Preventive Precision Peg-in-Hole Assembly",
+      "published": "2026-11-27T10:47:39Z",
+      "updated": "2026-11-27T10:47:39Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.37232",
+        "pdf": "https://arxiv.org/pdf/2611.37232"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… regulation of motion transmission. From bilateral in-hand tactile fields, we construct a simple low-dimensional force--position coupled tactile cue whose components capture directional …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2608.04842",
+      "title": "RORA: Realistic Object Reconstruction with Articulation",
+      "published": "2026-08-05T13:36:58Z",
+      "updated": "2026-11-27T05:25:41Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.04842",
+        "pdf": "https://arxiv.org/pdf/2608.04842"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… reconstructed real-world assets in simulation for dexterous manipulation."
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.35954",
+      "title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction",
+      "published": "2026-11-26T11:44:18Z",
+      "updated": "2026-11-26T11:44:18Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.35954",
+        "pdf": "https://arxiv.org/pdf/2611.35954"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… egocentric HOI benchmark for humanoid whole-body dexterous manipulation, featuring synchronized tactile sensing, egocentric RGB-D, body motion, object trajectories, and hand motion across …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2506.06361",
+      "title": "Tactile MNIST: Benchmarking Active Tactile Perception",
+      "published": "2025-06-03T14:42:16Z",
+      "updated": "2026-11-26T11:12:22Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2506.06361",
+        "pdf": "https://arxiv.org/pdf/2506.06361"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… has the potential to significantly enhance dexterous robotic manipulation by providing rich local information that can complement or substitute for other sensory …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.35793",
+      "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
+      "published": "2026-11-26T09:14:50Z",
+      "updated": "2026-11-26T09:14:50Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.35793",
+        "pdf": "https://arxiv.org/pdf/2611.35793"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… four-task mean success on real-robot bimanual dexterous manipulation from 33.5% to 77.8%. Project website: https://mem-ttt.github.io/"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.35402",
+      "title": "Bio-Skin-Palm: An Open-Source Multimodal Tactile Sensor for the Palm of Dexterous Robotic Hands",
+      "published": "2026-11-26T01:45:26Z",
+      "updated": "2026-11-26T01:45:26Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.35402",
+        "pdf": "https://arxiv.org/pdf/2611.35402"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Tactile sensing is critical for dexterous manipulation, yet most robotic hands remain largely fingertip-centric, leaving the palm, the hand's largest continuous interaction …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2611.34936",
       "title": "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses",
@@ -51,26 +216,6 @@
         {
           "source": "abstract",
           "text": "… its core, finger-level control, yet existing dexterous manipulation and human-object interaction (HOI) generation methods rarely let one specify how an interaction is …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2611.34655",
-      "title": "Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution",
-      "published": "2026-11-25T16:29:17Z",
-      "updated": "2026-11-25T16:29:17Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2611.34655",
-        "pdf": "https://arxiv.org/pdf/2611.34655"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… a world-action model (WAM) for downstream dexterous manipulation. We train Nav4Manip-N in three stages: multi-task co-tuning learns navigation behavior and manipulation-aware affordance …"
         }
       ],
       "review_status": "pending"
@@ -335,27 +480,6 @@
         {
           "source": "abstract",
           "text": "In simulated multifingered grasps, pose error can change contacts formed during hand closure, while friction uncertainty changes the loads supported by those …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2611.28675",
-      "title": "Doing More with Less: Complex Manipulation with a Contact-Adaptive Robotic Hand",
-      "published": "2026-11-21T08:51:48Z",
-      "updated": "2026-11-21T08:51:48Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2611.28675",
-        "pdf": "https://arxiv.org/pdf/2611.28675"
-      },
-      "matched_topics": [
-        "dexterous",
-        "tactile"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… tasks, including smartphone pickup and charging, in-hand manipulation, object unboxing and repackaging, and cutting and tying cords, through the combination of the …"
         }
       ],
       "review_status": "pending"
@@ -1090,27 +1214,6 @@
         {
           "source": "abstract",
           "text": "Learning dexterous manipulation from human videos remains an open challenge, particularly in the context of transferring a single demonstration into a spatially …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2506.06361",
-      "title": "Tactile MNIST: Benchmarking Active Tactile Perception",
-      "published": "2025-06-03T14:42:16Z",
-      "updated": "2026-11-08T14:36:40Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2506.06361",
-        "pdf": "https://arxiv.org/pdf/2506.06361"
-      },
-      "matched_topics": [
-        "dexterous",
-        "tactile"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… has the potential to significantly enhance dexterous robotic manipulation by providing rich local information that can complement or substitute for other sensory …"
         }
       ],
       "review_status": "pending"

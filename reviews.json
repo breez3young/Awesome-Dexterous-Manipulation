@@ -21075,6 +21075,480 @@
           }
         ]
       }
+    },
+    {
+      "key": "2608.04842|v2|2026-11-27T05:25:41+00:00|dexterous-v1",
+      "digest": "42e7289ecbb4fd240bfe957129b2b86f64362e92f70f7a2d0271d50a362cd84e",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-01T02:09:14Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2608.04842",
+          "version": 2,
+          "title": "RORA: Realistic Object Reconstruction with Articulation",
+          "authors": [
+            "Hyesung Lee",
+            "Youngseon Lee",
+            "Kyutae Lee",
+            "Dongjun Lee",
+            "Yongseok Lee"
+          ],
+          "published": "2026-08-05T13:36:58Z",
+          "updated": "2026-11-27T05:25:41Z",
+          "url": "https://arxiv.org/abs/2608.04842v2",
+          "primary_urls": [
+            "https://arxiv.org/html/2608.04842v2"
+          ]
+        },
+        "decision": "accept",
+        "reason_zh": "重建资产已用于多指手仿真遥操作，作为灵巧操作仿真资源收录；不视为已验证的实机策略。",
+        "review_depth": "fulltext",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2608.04842v2",
+            "paraphrase": "核验五名作者、首投日期和v2历史；全文作者Kyu Tae与摘要Kyutae为空格差异，元数据保留摘要写法。"
+          },
+          {
+            "url": "https://arxiv.org/html/2608.04842v2",
+            "paraphrase": "§III–IV：人工分组并校正关节；16物体找回32/33关节。§IV-C验证仅为Inspire Hand和GR-1仿真遥操作。"
+          }
+        ],
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2608.04842v2",
+          "paraphrase": "§IV-C使用视觉惯性手追踪或Quest控制器，未报告机器人实测触觉输入。"
+        },
+        "paper": {
+          "id": "2608.04842",
+          "title": "RORA: Realistic Object Reconstruction with Articulation",
+          "authors": [
+            "Hyesung Lee",
+            "Youngseon Lee",
+            "Kyutae Lee",
+            "Dongjun Lee",
+            "Yongseok Lee"
+          ],
+          "date": "2026-08-05",
+          "year": 2026,
+          "category": "Dexterous Manipulation",
+          "scope": "adjacent",
+          "tags": [
+            "Human-in-the-loop",
+            "Teleoperation",
+            "Articulated objects",
+            "Vision"
+          ],
+          "tldr": "Builds articulated mesh–Gaussian assets from a static-object video using human part grouping and geometry-based joint suggestions. Evaluation covers 16 objects and a user study; manipulation demonstrations use teleoperated hands in simulation. Physical robot transfer is untested.",
+          "tldr_zh": "从静态物体视频构建网格与高斯联合资产，以人工分组和几何建议确定关节。在16物体及用户研究中评测；操作演示限于仿真遥操作，尚未验证实机迁移。",
+          "sensing": [
+            "RGB video"
+          ],
+          "hand": [
+            "Inspire Hand (simulation)",
+            "Fourier GR-1 hands (simulation)"
+          ],
+          "task": [
+            "Articulated-asset reconstruction",
+            "Simulated articulated-object manipulation"
+          ],
+          "method": [
+            "Mesh–Gaussian representation",
+            "Geometry-based joint suggestions",
+            "Human part grouping"
+          ],
+          "notes_zh": "项目页返回404，省略未核验链接。已阅读方法与评测，未运行代码或复现。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2608.04842"
+          }
+        }
+      }
+    },
+    {
+      "key": "2611.35402|v1|2026-11-26T01:45:26+00:00|dexterous-v1",
+      "digest": "86399dcf2121d801f17d8467aeac684a520ac977778360e07f3ff9d722160c2e",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-01T02:09:14Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2611.35402",
+          "version": 1,
+          "title": "Bio-Skin-Palm: An Open-Source Multimodal Tactile Sensor for the Palm of Dexterous Robotic Hands",
+          "authors": [
+            "Haoran Guo",
+            "Sicheng Xiong",
+            "Ruilin Zhang",
+            "Haoyang Wang",
+            "Chenxi Xiao"
+          ],
+          "published": "2026-11-26T01:45:26Z",
+          "updated": "2026-11-26T01:45:26Z",
+          "url": "https://arxiv.org/abs/2611.35402v1",
+          "primary_urls": [
+            "https://arxiv.org/abs/2611.35402v1",
+            "https://arxiv.org/html/2611.35402v1",
+            "https://anonymoussubmit-6677.github.io/Bio-Skin-Palm/"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "paper": {
+          "title": "Bio-Skin-Palm: An Open-Source Multimodal Tactile Sensor for the Palm of Dexterous Robotic Hands",
+          "authors": [
+            "Haoran Guo",
+            "Sicheng Xiong",
+            "Ruilin Zhang",
+            "Haoyang Wang",
+            "Chenxi Xiao"
+          ],
+          "id": "2611.35402",
+          "date": "2026-11-26",
+          "year": 2026,
+          "category": "Tactile Sensing & Representation",
+          "scope": "core",
+          "tags": [
+            "Teleoperation",
+            "Dexterous grasping",
+            "Tactile feedback",
+            "Force control",
+            "Hardware / sensor"
+          ],
+          "tldr": "Addresses unsensed robot palms with Hall/FSR force, ToF proximity and thermal sensing plus magnetic-bias compensation. LEAP Hand tests report 30/34 teleoperated lifts; autonomous tests achieve 18/20 box lifts and 16/20 correct-material cube closures, with measured force and temperature used during execution.",
+          "tldr_zh": "针对机器人掌面感知缺失，集成霍尔/FSR力、ToF接近和热感知并补偿磁偏置。LEAP实机遥操作抬升30/34成功；自主箱体抬升18/20、立方体材质选择并闭手16/20，执行中使用实测力与温度。",
+          "sensing": [
+            "Palm Hall/FSR force",
+            "Palm ToF proximity/depth",
+            "Contact temperature"
+          ],
+          "hand": [
+            "LEAP Hand on xArm"
+          ],
+          "task": [
+            "Occluded retrieval",
+            "Material-conditioned grasping"
+          ],
+          "method": [
+            "Layered multimodal palm",
+            "FSR-gated Hall-bias compensation",
+            "ToF/VLM alignment and force-gated thermal selection"
+          ],
+          "notes_zh": "立方体因载荷限制不要求抬升；仅三物体自主试验。补偿在接触时冻结，热识别受接触面积影响。项目页匿名，硬件和代码待发布；未复现。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2611.35402",
+            "project": "https://anonymoussubmit-6677.github.io/Bio-Skin-Palm/"
+          }
+        },
+        "reason_zh": "掌面多模态传感硬件直接服务LEAP多指手，正文包含力学标定与实机触觉闭环抓取，符合收录范围。",
+        "runtime_tactile": {
+          "uses_at_execution": true,
+          "url": "https://arxiv.org/html/2611.35402v1",
+          "paraphrase": "§V-D(3–4)：实机掌面下压至任一霍尔通道3 N，记录10秒接触温度；冷却率决定材质目标后抓取，实测触觉参与执行决策。"
+        },
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2611.35402v1",
+            "paraphrase": "核对完整题名、五位作者、首次投稿2026-11-26T01:45:26Z及v1。"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.35402v1",
+            "paraphrase": "§III–IV说明多模态掌面和磁补偿；§V-A、V-D及表IV区分遥操作抬升、自主箱体抬升与仅闭手的立方体指标；§VI说明接触期磁变化和热接触面积限制。"
+          },
+          {
+            "url": "https://anonymoussubmit-6677.github.io/Bio-Skin-Palm/",
+            "paraphrase": "论文直链匿名项目页，完整题名、传感器和实验对应；页面说明代码及硬件文件在审稿后添加，未核验到代码发布。"
+          }
+        ]
+      }
+    },
+    {
+      "key": "2611.35793|v1|2026-11-26T09:14:50+00:00|dexterous-v1",
+      "digest": "0bcb46798842ccf684aa41a102ae238ec0b40d0d0c080e9da4c26d006024c4c4",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-01T02:09:14Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2611.35793",
+          "version": 1,
+          "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
+          "authors": [
+            "Mingzhe Ye",
+            "Xiao Xia",
+            "Congsheng Xu",
+            "Zhongxi Chen",
+            "Jianbo Zhou",
+            "Wenchao Yue",
+            "Xinjun Sheng",
+            "Zhijie Deng"
+          ],
+          "published": "2026-11-26T09:14:50Z",
+          "updated": "2026-11-26T09:14:50Z",
+          "url": "https://arxiv.org/abs/2611.35793v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2611.35793v1",
+            "https://mem-ttt.github.io/"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "主要贡献是通用VLA记忆与解耦训练，归策略优化的相关方法；正文另有双臂五指手实机验证。执行输入为视觉、本体状态与动作历史，不标触觉反馈。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2611.35793v1",
+            "paraphrase": "摘要页核对完整标题、8名作者及首投2026-11-26的v1身份。"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.35793v1",
+            "paraphrase": "第4节以视觉/动作快权重记忆、递归合并和回忆监督解耦训练；第5节及附录D覆盖两套仿真与四项五指手实机任务。实机任务均值33.5%升至77.8%，共105次/方法。触觉在第6节列为未来工作。"
+          },
+          {
+            "url": "https://mem-ttt.github.io/",
+            "paraphrase": "项目页标题、作者名单及arXiv链接与论文一致。"
+          }
+        ],
+        "paper": {
+          "id": "2611.35793",
+          "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
+          "authors": [
+            "Mingzhe Ye",
+            "Xiao Xia",
+            "Congsheng Xu",
+            "Zhongxi Chen",
+            "Jianbo Zhou",
+            "Wenchao Yue",
+            "Xinjun Sheng",
+            "Zhijie Deng"
+          ],
+          "date": "2026-11-26",
+          "year": 2026,
+          "category": "Policy Optimization",
+          "scope": "adjacent",
+          "tags": [
+            "Imitation learning",
+            "Vision-language-action",
+            "Diffusion / flow policy",
+            "Teleoperation",
+            "Bimanual coordination",
+            "Long-horizon tasks",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "Addresses forgotten visual and action history with hierarchical fast-weight memory trained by timestamped recall, then cached for VLA fine-tuning. Evaluated on RMBench, RoboMME and four bimanual five-finger robot tasks; real-task mean success rises from 33.5% to 77.8% across 105 trials per method.",
+          "tldr_zh": "以时间戳回忆监督训练分层快权重记忆，保留视觉与动作历史，再缓存记忆用于VLA微调。验证覆盖RMBench、RoboMME及四项双臂五指手实机任务；各方法105次实机试验，任务均值成功率由33.5%升至77.8%。",
+          "sensing": [
+            "Head and wrist RGB cameras",
+            "Robot proprioceptive state",
+            "Executed action history"
+          ],
+          "hand": [
+            "Two five-finger hands with 22 joint coordinates each on dual 7-DoF arms"
+          ],
+          "task": [
+            "Memory-dependent manipulation",
+            "Block rearrangement and object matching",
+            "Counted button pressing",
+            "Bimanual bowl wiping"
+          ],
+          "method": [
+            "Hierarchical visual/action fast-weight memory",
+            "Timestamped self-supervised recall",
+            "Causal caching and gated VLA adaptation"
+          ],
+          "notes_zh": "77.8%是四任务等权均值；合并试次成功率为75/105。7.1倍加速仅指指定设置的策略训练步骤。记忆按域训练，未使用触觉；未复现。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2611.35793",
+            "project": "https://mem-ttt.github.io/"
+          }
+        }
+      }
+    },
+    {
+      "key": "2611.35954|v1|2026-11-26T11:44:18+00:00|dexterous-v1",
+      "digest": "3e5a224715902b1411978b4a4fdcaecabd3d7262625d0dfa0fc51be10f232e44",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-01T02:09:14Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2611.35954",
+          "version": 1,
+          "title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction",
+          "authors": [
+            "Zhenyu Wei",
+            "Haoyang Luo",
+            "Chixuan Zhang",
+            "Guo Chen",
+            "Suting Ni",
+            "Siyuan Huang",
+            "Baoxiong Jia",
+            "Jingya Wang"
+          ],
+          "published": "2026-11-26T11:44:18Z",
+          "updated": "2026-11-26T11:44:18Z",
+          "url": "https://arxiv.org/abs/2611.35954v1",
+          "primary_urls": [
+            "https://arxiv.org/abs/2611.35954v1",
+            "https://arxiv.org/html/2611.35954v1",
+            "https://dexhlm.github.io/"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "paper": {
+          "title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction",
+          "authors": [
+            "Zhenyu Wei",
+            "Haoyang Luo",
+            "Chixuan Zhang",
+            "Guo Chen",
+            "Suting Ni",
+            "Siyuan Huang",
+            "Baoxiong Jia",
+            "Jingya Wang"
+          ],
+          "id": "2611.35954",
+          "date": "2026-11-26",
+          "year": 2026,
+          "category": "Hand–Object Interaction",
+          "scope": "adjacent",
+          "tags": [
+            "Human motion transfer",
+            "Reinforcement learning",
+            "Bimanual coordination",
+            "Long-horizon tasks",
+            "Vision",
+            "Dataset / benchmark"
+          ],
+          "tldr": "Addresses unreliable human–object contact demonstrations with 20.1 hours of synchronized capture, measured-pressure refinement and visual tactile prediction. Refined demonstrations raise simulated SMPL-X humanoid motion coverage from 14/50 to 31/50, counting each motion successful if any of ten trials succeeds; real-robot deployment is untested.",
+          "tldr_zh": "以20.1小时同步采集、实测压力修正和视觉触觉预测改善人物接触示教。修正后SMPL-X人形仿真可完成动作由14/50增至31/50，每动作10次中至少成功一次即计入；未验证实机部署。",
+          "sensing": [
+            "Egocentric RGB-D and motion capture (human dataset)",
+            "Human glove pressure (collection supervision)",
+            "Visually predicted contact (HOI recovery)"
+          ],
+          "hand": [
+            "Human hands",
+            "SMPL-X humanoid hands (simulation)"
+          ],
+          "task": [
+            "Whole-body human–object recovery",
+            "Simulated humanoid loco-manipulation"
+          ],
+          "method": [
+            "Measured-pressure motion refinement",
+            "LoRA tactile prediction",
+            "Contact-guided trajectory correction",
+            "PPO demonstration tracking"
+          ],
+          "notes_zh": "恢复评测给定真实相机位姿、物体网格与深度；实测触觉用于人类数据，恢复用视觉预测。策略来自修正的动捕而非第一视角恢复示教。项目页空白，项目/代码链接不收录；未复现。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2611.35954"
+          }
+        },
+        "reason_zh": "提供同步人手触觉与第一视角的人物交互数据、接触修正及恢复方法，并验证仿真人形策略学习；属于相关HOI资源，非实机触觉控制。",
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2611.35954v1",
+          "paraphrase": "§3–4的实测压力用于人类采集监督，恢复用预测接触；§5.4、§6及附录D仅评估仿真策略，实机触觉闭环是未来工作，不标执行时触觉反馈。"
+        },
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2611.35954v1",
+            "paraphrase": "核对完整题名、八位作者、首次投稿2026-11-26T11:44:18Z及v1。"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.35954v1",
+            "paraphrase": "§3–4给出同步HOI数据、压力修正和预测接触恢复；§4.1限定真实几何输入。§5.4及附录D定义50动作、每动作10次至少一次成功的仿真指标；§6明确未做实机部署。"
+          },
+          {
+            "url": "https://dexhlm.github.io/",
+            "paraphrase": "已打开论文直链，仅返回DexHLM标题与空正文，无法核验作者、资源或代码状态，因此不加入条目链接。"
+          }
+        ]
+      }
+    },
+    {
+      "key": "2611.37232|v1|2026-11-27T10:47:39+00:00|dexterous-v1",
+      "digest": "ad8ff125cff6ec2384c63b5837b2c9bd986b530cdec6caeda14cfb63d2286894",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-01T02:09:14Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2611.37232",
+          "version": 1,
+          "title": "Tactile-Based Jamming-Preventive Precision Peg-in-Hole Assembly",
+          "authors": [
+            "Yijia Lei",
+            "Qiyin Huang",
+            "Tiemin Li",
+            "Yao Jiang"
+          ],
+          "published": "2026-11-27T10:47:39Z",
+          "updated": "2026-11-27T10:47:39Z",
+          "url": "https://arxiv.org/abs/2611.37232v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2611.37232v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "双侧触觉场的低维方向/质心表征及动作响应具有明确触觉研究关联，按相关触觉表征收录。实机为Panda双指夹爪，不归多指触觉灵巧操作。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2611.37232v1",
+            "paraphrase": "摘要页核对完整标题、4名作者及首投2026-11-27的v1身份。"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.37232v1",
+            "paraphrase": "III-A–D从双侧Tac3D场提取方向与质心线索，在线调整纠偏；IV-A明确双指Panda实机仅以Tac3D作在线观测，相机只供离线分析。表I覆盖18种形状/尺寸/间隙条件，端到端每条件20次试验。"
+          }
+        ],
+        "runtime_tactile": {
+          "uses_at_execution": true,
+          "url": "https://arxiv.org/html/2611.37232v1",
+          "paraphrase": "III-A–D和IV-A：双指Tac3D每步提供实测变形/力场；由此提取的触觉线索决定纠偏方向，并按动作后的触觉变化调节后续纠偏。"
+        },
+        "paper": {
+          "id": "2611.37232",
+          "title": "Tactile-Based Jamming-Preventive Precision Peg-in-Hole Assembly",
+          "authors": [
+            "Yijia Lei",
+            "Qiyin Huang",
+            "Tiemin Li",
+            "Yao Jiang"
+          ],
+          "date": "2026-11-27",
+          "year": 2026,
+          "category": "Tactile Sensing & Representation",
+          "scope": "adjacent",
+          "tags": [
+            "Tactile feedback"
+          ],
+          "tldr": "Uses bilateral Tac3D direction and centroid cues to regulate corrective motion before peg insertion jams. A Panda with a two-finger gripper reads tactile feedback online; 18 shape/size/clearance conditions yield 75–100% end-to-end success with 20 trials per condition, exceeding stage-specific PPO baselines.",
+          "tldr_zh": "用双侧Tac3D的方向与质心线索及其动作后变化调节纠偏，抑制插孔卡滞。Panda双指夹爪在线读取触觉；18种形状、尺寸与间隙条件下各20次端到端试验，成功率75–100%，高于分阶段PPO基线。",
+          "sensing": [
+            "Bilateral 20×20 Tac3D deformation and calibrated force fields"
+          ],
+          "hand": [
+            "Two-finger parallel gripper on Franka Panda"
+          ],
+          "task": [
+            "Precision peg-in-hole assembly",
+            "Rim alignment and jamming prevention"
+          ],
+          "method": [
+            "Deformation-weighted direction and bilateral centroid cues",
+            "Action-response correction scheduling",
+            "Stage-specific tactile servoing"
+          ],
+          "notes_zh": "相邻触觉表征研究，无多指手验证。需预先粗对准与已知插入方向；外部视觉仅离线分析。PPO端到端切换异常少于5%，被排除并重试。未核验项目或代码，未复现。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2611.37232"
+          }
+        }
+      }
     }
   ]
 }
