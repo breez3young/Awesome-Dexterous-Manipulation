@@ -1,20 +1,304 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-11-30T10:22:57Z",
+  "last_checked_at": "2026-12-01T17:56:40Z",
   "lookback_days": 7,
-  "window_start": "2026-11-23T10:22:57Z",
+  "window_start": "2026-11-24T17:56:40Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 148,
-  "recent_match_count": 19,
-  "new_candidate_count": 5,
-  "updated_candidate_count": 3,
+  "candidate_count": 161,
+  "recent_match_count": 25,
+  "new_candidate_count": 13,
+  "updated_candidate_count": 1,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2611.41908",
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "published": "2026-11-30T18:59:48Z",
+      "updated": "2026-11-30T18:59:48Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.41908",
+        "pdf": "https://arxiv.org/pdf/2611.41908"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.41794",
+      "title": "ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions",
+      "published": "2026-11-30T18:19:41Z",
+      "updated": "2026-11-30T18:19:41Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.41794",
+        "pdf": "https://arxiv.org/pdf/2611.41794"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… constraints across navigation, locomotion, manipulation, and dexterous manipulation benchmarks, while planning at least 20x faster than safety-guaranteed baselines on navigation, locomotion, and …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2603.04301",
+      "title": "Compliant In-hand Rolling Manipulation Using Tactile Sensing",
+      "published": "2026-03-04T17:21:18Z",
+      "updated": "2026-11-30T16:58:50Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2603.04301",
+        "pdf": "https://arxiv.org/pdf/2603.04301"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… investigate in-hand rolling manipulation using a multifingered robot hand, where each finger is compliant and equipped with a tactile fingertip providing contact …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.40739",
+      "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+      "published": "2026-11-30T09:13:56Z",
+      "updated": "2026-11-30T09:13:56Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.40739",
+        "pdf": "https://arxiv.org/pdf/2611.40739"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.35793",
+      "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
+      "published": "2026-11-26T09:14:50Z",
+      "updated": "2026-11-30T09:06:02Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.35793",
+        "pdf": "https://arxiv.org/pdf/2611.35793"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… four-task mean success on real-robot bimanual dexterous manipulation from 33.5% to 77.8%. Project website: https://mem-ttt.github.io/"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.39826",
+      "title": "DexHOI: A Dataset of High-Speed Hand-Object Interactions for Understanding and Learning Dexterous Manipulation",
+      "published": "2026-11-29T16:21:00Z",
+      "updated": "2026-11-29T16:21:00Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.39826",
+        "pdf": "https://arxiv.org/pdf/2611.39826"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… existing datasets offer limited coverage of dexterous manipulation involving intricate hand movements and complex object dynamics, such as pen spinning. To address …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.39453",
+      "title": "Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation",
+      "published": "2026-11-29T08:36:56Z",
+      "updated": "2026-11-29T08:36:56Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.39453",
+        "pdf": "https://arxiv.org/pdf/2611.39453"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… can accumulate reusable skills, but learning dexterous manipulation from scratch is costly. Egocentric human videos offer interaction priors whose transfer requires interactive …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.39288",
+      "title": "DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations",
+      "published": "2026-11-29T03:39:24Z",
+      "updated": "2026-11-29T03:39:24Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.39288",
+        "pdf": "https://arxiv.org/pdf/2611.39288"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… use diverse tools, seamlessly transitioning between in-hand manipulation skills such as rotation, translation, and regrasping. However, learning a dexterous manipulation policy that …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.39251",
+      "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
+      "published": "2026-11-29T02:30:38Z",
+      "updated": "2026-11-29T02:30:38Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.39251",
+        "pdf": "https://arxiv.org/pdf/2611.39251"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… agent is all you need for dexterous manipulation if it learns as people do, by abstracting physical schemas from embodied experience instead …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.38699",
+      "title": "DexWM-Bench: Evaluating Fine-Grained Control and Interaction Fidelity for Dexterous World Models",
+      "published": "2026-11-28T09:52:44Z",
+      "updated": "2026-11-28T09:52:44Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.38699",
+        "pdf": "https://arxiv.org/pdf/2611.38699"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "World models for dexterous manipulation promise to support planning and policy learning by predicting the consequences of robot actions. Their utility depends …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2610.22932",
+      "title": "Ego2Contact: Predicting Touch from Egocentric Human Video for Contact-Rich Robot Manipulation",
+      "published": "2026-10-16T04:51:17Z",
+      "updated": "2026-11-28T05:20:19Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.22932",
+        "pdf": "https://arxiv.org/pdf/2610.22932"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… from paired human data, but gaps in hand appearance and tactile layout prevent them from directly supplying touch to robot policies. To …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.38281",
+      "title": "Dex-S0: A Hand-Object Interaction Controller to Map Coarse Behaviors into Fine-Grained Actions",
+      "published": "2026-11-27T21:03:59Z",
+      "updated": "2026-11-27T21:03:59Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.38281",
+        "pdf": "https://arxiv.org/pdf/2611.38281"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… robotic behaviors, their direct application to dexterous manipulation is bottlenecked by a lack of precision and physical grounding. These high-level models successfully …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.38172",
+      "title": "Focus4Dex: Action-Guided Visual Information Selection and Utilization for Dexterous Manipulation",
+      "published": "2026-11-27T19:00:47Z",
+      "updated": "2026-11-27T19:00:47Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.38172",
+        "pdf": "https://arxiv.org/pdf/2611.38172"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… and \\emph{how to manipulate} in precise dexterous manipulation. Our pipeline comprises three components: (1) Action-sensitive Visual Region (AVR) Discovery, which identifies teacher …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.38170",
+      "title": "RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation",
+      "published": "2026-11-27T19:00:22Z",
+      "updated": "2026-11-27T19:00:22Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.38170",
+        "pdf": "https://arxiv.org/pdf/2611.38170"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Dexterous manipulation demands rapid, continuous adaptation to changing contact forces, yet current vision-language-action (VLA) models with chunked execution struggle to respond to …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2611.34655",
       "title": "Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution",
@@ -135,26 +419,6 @@
         {
           "source": "abstract",
           "text": "… has the potential to significantly enhance dexterous robotic manipulation by providing rich local information that can complement or substitute for other sensory …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2611.35793",
-      "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
-      "published": "2026-11-26T09:14:50Z",
-      "updated": "2026-11-26T09:14:50Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2611.35793",
-        "pdf": "https://arxiv.org/pdf/2611.35793"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… four-task mean success on real-robot bimanual dexterous manipulation from 33.5% to 77.8%. Project website: https://mem-ttt.github.io/"
         }
       ],
       "review_status": "pending"
