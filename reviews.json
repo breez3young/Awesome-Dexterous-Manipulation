@@ -24615,6 +24615,212 @@
           }
         ]
       }
+    },
+    {
+      "key": "2612.05756|v1|2026-12-03T14:08:19+00:00|dexterous-v1",
+      "digest": "8633c067752291e80f596ad05fa4c256a9186f4ce26ffcef9f63308c13498f8c",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-06T02:07:27Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.05756",
+          "version": 1,
+          "title": "DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning",
+          "authors": [
+            "Ruiqiang Wang",
+            "Fucai Zhu",
+            "Yanhou Lai",
+            "Koichi Hashimoto"
+          ],
+          "published": "2026-12-03T14:08:19Z",
+          "updated": "2026-12-03T14:08:19Z",
+          "url": "https://arxiv.org/abs/2612.05756v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.05756v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "实体多指手的人在环视触觉强化学习；全文明确实测指尖热图进入执行策略，符合触觉灵巧操作主线。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.05756v1",
+            "section": "Abstract; submission history",
+            "paraphrase": "已核对v1完整标题、四位作者、首次投稿与更新时间，均对应2026年12月3日。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05756v1",
+            "paraphrase": "III-A–C：示教的16自由度关键手姿组成任务专用一维路径，策略与人工共用进度动作；9DTact热图进入策略观测及奖励分类器。",
+            "section": "III-A–C"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05756v1",
+            "paraphrase": "IV-A–B、表I–II：Denso+LEAP四任务每策略各20次；平均成功率90%，去触觉43%，HG-DAgger23%，Diffusion Policy45%。",
+            "section": "IV-A–B; Tables I–II"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05756v1",
+            "paraphrase": "IV-A、V：训练时长截至所选评测检查点；抓放和拧盖各由两个子策略串联并累加训练时间；一维手姿路径无法任意离轨恢复。",
+            "section": "IV-A; V"
+          }
+        ],
+        "runtime_tactile": {
+          "uses_at_execution": true,
+          "url": "https://arxiv.org/html/2612.05756v1",
+          "paraphrase": "III-B–C：执行观测T_t包含实际9DTact指尖热图，抓放、拧盖、插管读取拇指和食指，翻转另读取中指。"
+        },
+        "paper": {
+          "id": "2612.05756",
+          "title": "DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning",
+          "authors": [
+            "Ruiqiang Wang",
+            "Fucai Zhu",
+            "Yanhou Lai",
+            "Koichi Hashimoto"
+          ],
+          "date": "2026-12-03",
+          "year": 2026,
+          "category": "Tactile Dexterous Manipulation",
+          "scope": "core",
+          "tags": [
+            "Reinforcement learning",
+            "Human-in-the-loop",
+            "Tactile feedback",
+            "Vision",
+            "Proprioception",
+            "Dexterous grasping",
+            "In-hand manipulation"
+          ],
+          "tldr": "Combines human-intervened RL with measured fingertip tactile heatmaps and a task-specific one-dimensional hand-state path. On four physical tasks with 20 trials per policy per task, mean success reaches 90% versus 43% without touch; two tasks use sequential subpolicies.",
+          "tldr_zh": "将任务专用一维手姿路径、实测指尖触觉与人工干预强化学习结合。四个实体任务、每策略每任务20次评测中，平均成功率达90%，去触觉为43%；其中两个任务使用串联子策略。",
+          "sensing": [
+            "9DTact fingertip heatmaps",
+            "RealSense D455 front camera and D405 wrist camera",
+            "Arm state and hand-progress coordinate"
+          ],
+          "hand": [
+            "16-DoF LEAP hand on a Denso arm"
+          ],
+          "task": [
+            "Ball pick-and-place",
+            "Bottle-cap twisting",
+            "Object flipping",
+            "Tube insertion"
+          ],
+          "method": [
+            "Task-specific hand-state path",
+            "HIL-SERL with keyboard interventions",
+            "Visuo-tactile policy and reward classifier"
+          ],
+          "notes_zh": "需逐任务示教手姿路径，离轨恢复受限。触觉消融同时改变策略观测与奖励分类器；训练时长统计截至所选检查点，抓放和拧盖累加两个子策略。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.05756"
+          }
+        }
+      }
+    },
+    {
+      "key": "2612.06306|v1|2026-12-03T18:59:04+00:00|dexterous-v1",
+      "digest": "cfde99fb08e108910b8926ad8cb895594dd2b0d2c2910c011c0756d5fb6c5c12",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-06T02:07:27Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.06306",
+          "version": 1,
+          "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+          "authors": [
+            "Zuhao Liu",
+            "Tolga Birdal"
+          ],
+          "published": "2026-12-03T18:59:04Z",
+          "updated": "2026-12-03T18:59:04Z",
+          "url": "https://arxiv.org/abs/2612.06306v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.06306v1",
+            "https://circle-group.github.io/research/DexNDF/"
+          ]
+        },
+        "decision": "accept",
+        "reason_zh": "学习物体条件的多指手构型几何先验，直接用于灵巧抓取、模仿学习和MPC；验证限于仿真，新手型迁移需要运动学适配器训练。",
+        "review_depth": "fulltext",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.06306v1",
+            "section": "Abstract; submission history",
+            "paraphrase": "核对v1完整标题、两位作者及2026年12月3日首次投稿时间。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06306v1",
+            "section": "§3; Appendix S1.2",
+            "paraphrase": "以圆的乘积表示关节，学习物体条件神经距离场并作测地投影；先验约束手内关节，腕部位置和接触由下游目标处理。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06306v1",
+            "section": "§4; Appendix S3.4; §5 limitations",
+            "paraphrase": "四种手型共享场用于去噪、生成、RL模仿和MPC；Allegro v5/Inspire F1抓取另训两种手型专用场。控制与抓取在仿真评测，实机列为未来工作。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06306v1",
+            "section": "§3.3; Appendix S3.4, S4.7",
+            "paraphrase": "未见Sharpa手通过指尖运动学对应训练轻量适配器，共享场冻结；不需要目标手交互示教，但仍需要适配训练。"
+          },
+          {
+            "url": "https://circle-group.github.io/research/DexNDF/",
+            "section": "Project page; resource buttons",
+            "paraphrase": "项目页标题、作者与arXiv编号匹配；代码按钮为Coming soon，未添加代码链接。"
+          }
+        ],
+        "paper": {
+          "id": "2612.06306",
+          "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+          "authors": [
+            "Zuhao Liu",
+            "Tolga Birdal"
+          ],
+          "date": "2026-12-03",
+          "year": 2026,
+          "category": "Dexterous Manipulation",
+          "scope": "core",
+          "tags": [
+            "Reinforcement learning",
+            "Imitation learning",
+            "Model-based planning",
+            "Cross-embodiment",
+            "Dexterous grasping"
+          ],
+          "tldr": "Learns object-conditioned hand articulation priors with torus joint representations and neural distance fields. Geodesic projection supports pose generation, RL imitation, MPC and grasping in simulation. Unseen-hand transfer trains a kinematic adapter while freezing the shared field.",
+          "tldr_zh": "以环面关节表示和神经距离场学习物体条件的手部构型先验，测地投影支持姿态生成、RL模仿、MPC与抓取；验证均在仿真中，新手型迁移训练运动学适配器并冻结共享场。",
+          "sensing": [
+            "Object geometry",
+            "Simulated hand joint configurations"
+          ],
+          "hand": [
+            "Inspire, Allegro, XHand and Shadow (simulation)",
+            "Allegro v5 and Inspire F1 (separate grasping model, simulation)",
+            "Sharpa (unseen-hand adapter, simulation)"
+          ],
+          "task": [
+            "Hand pose denoising and generation",
+            "Dexterous grasp synthesis",
+            "Imitation of hand-object manipulation",
+            "Model predictive control"
+          ],
+          "method": [
+            "TorusHand joint representation",
+            "Object-conditioned neural distance field with distance and score-direction losses",
+            "Stochastic tempered geodesic projection",
+            "Kinematic correspondence adapter for unseen hands"
+          ],
+          "notes_zh": "四种手型共享场与抓取用两种手型专用场分别训练；先验不直接确定腕位或保证接触稳定。Sharpa适配不使用目标手交互示教。实机验证尚待开展；项目代码尚未公开。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.06306",
+            "project": "https://circle-group.github.io/research/DexNDF/"
+          }
+        }
+      }
     }
   ]
 }

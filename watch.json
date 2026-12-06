@@ -1,20 +1,61 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-12-04T02:24:26Z",
+  "last_checked_at": "2026-12-05T09:38:11Z",
   "lookback_days": 7,
-  "window_start": "2026-11-27T02:24:26Z",
+  "window_start": "2026-11-28T09:38:11Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 179,
-  "recent_match_count": 38,
-  "new_candidate_count": 8,
-  "updated_candidate_count": 3,
+  "candidate_count": 181,
+  "recent_match_count": 33,
+  "new_candidate_count": 2,
+  "updated_candidate_count": 0,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2612.06306",
+      "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+      "published": "2026-12-03T18:59:04Z",
+      "updated": "2026-12-03T18:59:04Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.06306",
+        "pdf": "https://arxiv.org/pdf/2612.06306"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.05756",
+      "title": "DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning",
+      "published": "2026-12-03T14:08:19Z",
+      "updated": "2026-12-03T14:08:19Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.05756",
+        "pdf": "https://arxiv.org/pdf/2612.05756"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… robotic manipulation, but applying it to dexterous hands remains difficult due to high-dimensional hand control and limited contact-state observability. We propose DexTacHIL-RL, …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2607.03828",
       "title": "ObjRetarget: An Object-Aware Motion Retargeting Framework with Anthropomorphic Arm Constraints and Polyhedral Hand Modeling",

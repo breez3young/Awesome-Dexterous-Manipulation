@@ -55,12 +55,12 @@ Each paper has one primary area. Tags add five complementary views: **Policy & l
 
 ## At a glance
 
-<p align="center"><b>276 papers</b> · <b>44 tactile dexterity papers</b> · <b>64 code links</b> · 6 research areas · <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/">browse the collection</a></p>
+<p align="center"><b>278 papers</b> · <b>45 tactile dexterity papers</b> · <b>64 code links</b> · 6 research areas · <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/">browse the collection</a></p>
 
 | Research area | Papers |
 |:--|--:|
-| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Dexterous%20Manipulation">Dexterous Manipulation</a> | 155 |
-| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Tactile%20Dexterous%20Manipulation">Tactile Dexterous Manipulation</a> | 44 |
+| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Dexterous%20Manipulation">Dexterous Manipulation</a> | 156 |
+| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Tactile%20Dexterous%20Manipulation">Tactile Dexterous Manipulation</a> | 45 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Tactile%20Sensing%20%26%20Representation">Tactile Sensing &amp; Representation</a> | 37 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Hand%E2%80%93Object%20Interaction">Hand–Object Interaction</a> | 17 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Grasp%20Synthesis">Grasp Synthesis</a> | 3 |
@@ -88,14 +88,14 @@ The most recent first releases in the curated catalog. Dates below are publicati
 
 | First released | Paper | Research area | Resources |
 |:--|:--|:--|:--|
+| 2026-12-03 | <b>DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning</b> | Tactile Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.05756">Paper</a> |
+| 2026-12-03 | <b>DexNDF: Object-Aware Geometric Dexterous Hand Priors</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.06306">Paper</a> · <a href="https://circle-group.github.io/research/DexNDF/">Project</a> |
 | 2026-12-02 | <b>DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.03165">Paper</a> · <a href="https://dexunison.github.io/">Project</a> |
 | 2026-12-02 | <b>UA-WAM: Unified Action Representation For World Action Model</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.03374">Paper</a> |
 | 2026-12-02 | <b>EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.03948">Paper</a> · <a href="https://rcl-robotics.github.io/emr-project/">Project</a> · <a href="https://github.com/Beat-in-our-hearts/EMR">Code</a> |
 | 2026-12-01 | <b>Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation</b> | Tactile Sensing &amp; Representation | <a href="https://arxiv.org/abs/2612.00636">Paper</a> |
 | 2026-12-01 | <b>M-TaSA: Two-Phased Deep Predictive Learning of Multi-Fingertip Tactile Sensory Attenuation for In-Hand Grasp and Manipulation</b> | Tactile Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.00827">Paper</a> |
 | 2026-12-01 | <b>DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.00916">Paper</a> |
-| 2026-12-01 | <b>Bounded Reflexes Below the Policy: Robust Grasping with Less Motor Heat</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.00981">Paper</a> |
-| 2026-12-01 | <b>3D Manipulation Sketches Make Robot Data Generation Controllable</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.01057">Paper</a> · <a href="https://research.beingbeyond.com/sketch">Project</a> |
 
 [View the full catalog](https://breez3young.github.io/Awesome-Dexterous-Manipulation/) for summaries, evaluation context, and combinations of learning, sensing, and task tags.
 <!-- END GENERATED CATALOG -->
