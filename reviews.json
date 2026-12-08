@@ -24821,6 +24821,216 @@
           }
         }
       }
+    },
+    {
+      "key": "2612.06487|v1|2026-12-03T20:02:31+00:00|dexterous-v1",
+      "digest": "5df25c30b595c72a3d2919ad75c9a51cc6fc794d9ad1e7b914225213d7d8720c",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-08T02:09:27Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.06487",
+          "version": 1,
+          "title": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints",
+          "authors": [
+            "Leon Sievers",
+            "Berthold Bäuml"
+          ],
+          "published": "2026-12-03T20:02:31Z",
+          "updated": "2026-12-03T20:02:31Z",
+          "url": "https://arxiv.org/abs/2612.06487v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.06487v1",
+            "https://aidx-lab.org/2026-humanoids-contact/"
+          ]
+        },
+        "decision": "accept",
+        "reason_zh": "通过多指手自接触约束标定关节力矩传感器，并在DLR Hand II实机验证；主贡献属于接触感知的传感器标定。",
+        "review_depth": "fulltext",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.06487v1",
+            "section": "Abstract; submission history",
+            "paraphrase": "核对完整题名、两位作者及2026年12月3日v1首投时间。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06487v1",
+            "section": "II–III; IV-A",
+            "paraphrase": "贝叶斯MAP用接触扳手的低维子空间约束力矩；指间自接触辨识相对增益，绝对尺度需一次外部力参考。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06487v1",
+            "section": "II; IV-A–B; IV-D",
+            "paraphrase": "50次接触约6分钟；17次独立实测中等效指尖力误差0.87降至0.39 N。实机预先清零偏置、仅拟合增益，需已标定运动学及合适接触模型。"
+          },
+          {
+            "url": "https://aidx-lab.org/2026-humanoids-contact/",
+            "section": "Project page",
+            "paraphrase": "作者项目页题名、作者和arXiv编号匹配；提供实验介绍，未发现实现代码链接。"
+          }
+        ],
+        "paper": {
+          "id": "2612.06487",
+          "title": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints",
+          "authors": [
+            "Leon Sievers",
+            "Berthold Bäuml"
+          ],
+          "date": "2026-12-03",
+          "year": 2026,
+          "category": "Tactile Sensing & Representation",
+          "scope": "core",
+          "tags": [
+            "Hardware / sensor",
+            "Proprioception",
+            "Force control"
+          ],
+          "tldr": "Calibrates hand joint-torque sensors from pairwise fingertip contacts using Bayesian self-consistency constraints. On DLR Hand II, 50 contacts take about six minutes; one external reference sets the force scale. Mean fingertip-equivalent error drops from 0.87 to 0.39 N on 17 held-out measurements.",
+          "tldr_zh": "用指间自接触与贝叶斯自洽约束标定关节力矩传感器。DLR Hand II约6分钟完成50次自接触标定，一次外部参考确定力尺度；17次独立测量中，平均等效指尖力误差从0.87降至0.39 N。",
+          "sensing": [
+            "Joint torque sensors",
+            "Calibrated joint position sensors",
+            "External force gauge for metric scaling and validation"
+          ],
+          "hand": [
+            "DLR Hand II"
+          ],
+          "task": [
+            "In-situ joint-torque sensor calibration",
+            "Pairwise fingertip self-contact"
+          ],
+          "method": [
+            "Bayesian MAP sensor calibration",
+            "Contact-wrench subspace self-consistency",
+            "Single-reference metric scaling"
+          ],
+          "notes_zh": "实机先在无接触姿态清零偏置，再拟合增益；依赖已标定运动学和合理接触模型，量化验证限于传感器标定。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.06487",
+            "project": "https://aidx-lab.org/2026-humanoids-contact/"
+          }
+        }
+      }
+    },
+    {
+      "key": "2612.07347|v1|2026-12-04T11:50:24+00:00|dexterous-v1",
+      "digest": "ab4ce2063653e4a0ecdce577a695d259a36c71458d5c890ce5f5c7974d6a7732",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-08T02:09:27Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.07347",
+          "version": 1,
+          "title": "TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining",
+          "authors": [
+            "Junhao Gong",
+            "Jiawei Lin",
+            "Chenze Yu",
+            "Chuqiao Lyu",
+            "Xiaojun Liang",
+            "Wenbo Ding"
+          ],
+          "published": "2026-12-04T11:50:24Z",
+          "updated": "2026-12-04T11:50:24Z",
+          "url": "https://arxiv.org/abs/2612.07347v1",
+          "primary_urls": [
+            "https://arxiv.org/pdf/2612.07347v1",
+            "https://touchhub2027.github.io/"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "提出跨手套与机器人皮肤的触觉信号重定向，并在实体灵巧手闭环任务中验证；主要贡献属于触觉感知与表征，部署实测触觉依据完整。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.07347v1",
+            "section": "Abstract; submission history",
+            "paraphrase": "核对v1完整标题、六位作者及2026年12月4日首次投稿与更新时间。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.07347v1",
+            "paraphrase": "第3–4节：MANO表面映射、同传感器接触足迹恢复和单调强度校准；新传感器需三维布局与无标签读数，重定向网络权重冻结。",
+            "section": "§3–4"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.07347v1",
+            "paraphrase": "第5.4节、附录D：人类触觉离线转换，部署策略读取机器人原生触觉；每个手型和任务单独训练Diffusion Policy。",
+            "section": "§5.4; Appendix D"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.07347v1",
+            "paraphrase": "表3、7：两种实体手、三任务完整预算成功率90%–100%；XHand杯/擦板各20次、灯泡各预算10次，Sharpa各30次，表中列出95% Wilson区间。",
+            "section": "Tables 3, 7"
+          },
+          {
+            "url": "https://touchhub2027.github.io/",
+            "paraphrase": "官方摘要所链项目页标题、方法及两手三任务结果与论文一致；页面未提供代码链接。",
+            "section": "Project page"
+          }
+        ],
+        "runtime_tactile": {
+          "uses_at_execution": true,
+          "url": "https://arxiv.org/pdf/2612.07347v1",
+          "paraphrase": "第3节及附录D明确策略在实机使用原生触觉读数；XHand输入165个电容槽位（143有效），Sharpa输入实测光学力场池化后的320通道（300有效）。"
+        },
+        "paper": {
+          "id": "2612.07347",
+          "title": "TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining",
+          "authors": [
+            "Junhao Gong",
+            "Jiawei Lin",
+            "Chenze Yu",
+            "Chuqiao Lyu",
+            "Xiaojun Liang",
+            "Wenbo Ding"
+          ],
+          "date": "2026-12-04",
+          "year": 2026,
+          "category": "Tactile Sensing & Representation",
+          "scope": "core",
+          "tags": [
+            "Imitation learning",
+            "Diffusion / flow policy",
+            "Human motion transfer",
+            "Retargeting",
+            "Cross-embodiment",
+            "Tactile feedback",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "Maps human-glove touch into native robot taxels using MANO surface transport, footprint restoration and monotone calibration. The frozen retargeter admits unseen sensors from layouts and unlabeled readings. Separately trained tactile diffusion policies achieve 90%–100% success across three tasks on XHand 1 Pro and Sharpa W01 at full demonstration budgets.",
+          "tldr_zh": "通过MANO表面映射、接触足迹恢复与单调校准，将手套触觉转为机器人原生触觉通道。冻结的重定向器凭布局和无标签读数接入新传感器；另行训练的触觉扩散策略在XHand 1 Pro与Sharpa W01三任务完整示教预算下取得90%–100%成功率。",
+          "sensing": [
+            "XHand 1 Pro capacitive tactile taxels",
+            "Sharpa W01 optical tactile force-field magnitudes",
+            "Overhead RGB",
+            "Wrist and joint proprioception"
+          ],
+          "hand": [
+            "XHand 1 Pro",
+            "Sharpa W01"
+          ],
+          "task": [
+            "Light-bulb screwing",
+            "Paper-cup unstacking",
+            "Whiteboard wiping",
+            "Cross-sensor tactile retargeting"
+          ],
+          "method": [
+            "MANO surface transport",
+            "Within-sensor self-supervised footprint restoration",
+            "Monotone response-scale calibration",
+            "Human–robot diffusion-policy co-training"
+          ],
+          "notes_zh": "免重训限于重定向器接入新皮肤；每手每任务策略仍需训练。校准对齐数据分布中的标量触觉响应，未校准绝对牛顿力或三轴剪切。部分任务基线成功率更高。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.07347",
+            "project": "https://touchhub2027.github.io/"
+          }
+        }
+      }
     }
   ]
 }

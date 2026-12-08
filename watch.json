@@ -1,20 +1,81 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-12-05T09:38:11Z",
+  "last_checked_at": "2026-12-07T10:21:49Z",
   "lookback_days": 7,
-  "window_start": "2026-11-28T09:38:11Z",
+  "window_start": "2026-11-30T10:21:49Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 181,
-  "recent_match_count": 33,
+  "candidate_count": 183,
+  "recent_match_count": 29,
   "new_candidate_count": 2,
-  "updated_candidate_count": 0,
+  "updated_candidate_count": 1,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2612.07347",
+      "title": "TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining",
+      "published": "2026-12-04T11:50:24Z",
+      "updated": "2026-12-04T11:50:24Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.07347",
+        "pdf": "https://arxiv.org/pdf/2612.07347"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "title",
+          "text": "… Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.15981",
+      "title": "DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation",
+      "published": "2026-11-11T20:33:31Z",
+      "updated": "2026-12-03T22:24:31Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.15981",
+        "pdf": "https://arxiv.org/pdf/2611.15981"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… self-cleaning, and occluded retrieval. To make multi-finger force observations easier to fuse, we express fingertip forces in a shared wrist-centered frame, giving …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.06487",
+      "title": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints",
+      "published": "2026-12-03T20:02:31Z",
+      "updated": "2026-12-03T20:02:31Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.06487",
+        "pdf": "https://arxiv.org/pdf/2612.06487"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Dexterous manipulation with multi-fingered robotic hands depends on the precise control of contact forces. For torque-controlled hands, achieving the necessary reliability and, …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2612.06306",
       "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
@@ -1743,26 +1804,6 @@
         {
           "source": "abstract",
           "text": "… directly blocks reactivity, especially in humanoid dexterous manipulation. We present DASH, a Decoupled Asynchronous System for Humanoids that removes this coupling. DASH …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2611.15981",
-      "title": "DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation",
-      "published": "2026-11-11T20:33:31Z",
-      "updated": "2026-11-11T20:33:31Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2611.15981",
-        "pdf": "https://arxiv.org/pdf/2611.15981"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… self-cleaning, and occluded retrieval. To make multi-finger force observations easier to fuse, we express fingertip forces in a shared wrist-centered frame, giving …"
         }
       ],
       "review_status": "pending"

@@ -1,8 +1,97 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T09:38:11Z",
+  "updated_at": "2026-12-07T10:21:49Z",
   "rejected_ids": [],
   "items": [
+    {
+      "id": "2612.07347",
+      "title": "TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining",
+      "authors": [
+        "Junhao Gong",
+        "Jiawei Lin",
+        "Chenze Yu",
+        "Chuqiao Lyu",
+        "Xiaojun Liang",
+        "Wenbo Ding"
+      ],
+      "published": "2026-12-04T11:50:24Z",
+      "updated": "2026-12-04T11:50:24Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.07347",
+        "pdf": "https://arxiv.org/pdf/2612.07347"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "title",
+          "text": "… Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-07T10:21:49Z",
+      "last_seen": "2026-12-07T10:21:49Z"
+    },
+    {
+      "id": "2611.15981",
+      "title": "DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation",
+      "authors": [
+        "Liman Wang",
+        "Hanyang Zhong",
+        "Sun Zhaole",
+        "Wenting Cao",
+        "Babar Jamil",
+        "Andy Tyrrell",
+        "Shan Luo",
+        "Jihong Zhu"
+      ],
+      "published": "2026-11-11T20:33:31Z",
+      "updated": "2026-12-03T22:24:31Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.15981",
+        "pdf": "https://arxiv.org/pdf/2611.15981"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… self-cleaning, and occluded retrieval. To make multi-finger force observations easier to fuse, we express fingertip forces in a shared wrist-centered frame, giving …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-11-13T08:35:45Z",
+      "last_seen": "2026-12-07T10:21:49Z"
+    },
+    {
+      "id": "2612.06487",
+      "title": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints",
+      "authors": [
+        "Leon Sievers",
+        "Berthold Bäuml"
+      ],
+      "published": "2026-12-03T20:02:31Z",
+      "updated": "2026-12-03T20:02:31Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.06487",
+        "pdf": "https://arxiv.org/pdf/2612.06487"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Dexterous manipulation with multi-fingered robotic hands depends on the precise control of contact forces. For torque-controlled hands, achieving the necessary reliability and, …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-07T10:21:49Z",
+      "last_seen": "2026-12-07T10:21:49Z"
+    },
     {
       "id": "2612.06306",
       "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
@@ -27,7 +116,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-05T09:38:11Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.05756",
@@ -56,7 +145,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-05T09:38:11Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2607.03828",
@@ -85,7 +174,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-04T02:24:26Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2611.10967",
@@ -117,7 +206,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-10T08:43:42Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.04687",
@@ -145,7 +234,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-04T02:24:26Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.01678",
@@ -185,7 +274,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-02T23:12:12Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.03948",
@@ -214,7 +303,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-04T02:24:26Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2606.10614",
@@ -244,7 +333,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-04T02:24:26Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.03667",
@@ -272,7 +361,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-04T02:24:26Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2610.21180",
@@ -309,7 +398,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-10-16T06:12:26Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.03374",
@@ -340,7 +429,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-04T02:24:26Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.03165",
@@ -373,7 +462,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-04T02:24:26Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.02556",
@@ -426,7 +515,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-04T02:24:26Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2611.41908",
@@ -455,7 +544,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-01T17:56:40Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.01411",
@@ -486,7 +575,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-02T23:12:12Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.01407",
@@ -515,7 +604,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-02T23:12:12Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.01123",
@@ -545,7 +634,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-02T23:12:12Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.01057",
@@ -580,7 +669,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-02T23:12:12Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.00981",
@@ -606,7 +695,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-02T23:12:12Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.00916",
@@ -635,7 +724,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-02T23:12:12Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.00827",
@@ -665,7 +754,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-02T23:12:12Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.00636",
@@ -691,7 +780,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-02T23:12:12Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2612.00432",
@@ -717,7 +806,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-02T23:12:12Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2611.41794",
@@ -749,7 +838,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-01T17:56:40Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2603.04301",
@@ -777,7 +866,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-01T17:56:40Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-07T10:21:49Z"
     },
     {
       "id": "2611.40739",
@@ -834,7 +923,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-01T17:56:40Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-06T09:18:24Z"
     },
     {
       "id": "2611.35793",
@@ -866,7 +955,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-30T10:22:57Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-06T09:18:24Z"
     },
     {
       "id": "2611.39826",
@@ -894,7 +983,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-01T17:56:40Z",
-      "last_seen": "2026-12-05T09:38:11Z"
+      "last_seen": "2026-12-06T09:18:24Z"
     },
     {
       "id": "2611.39453",
@@ -2807,38 +2896,6 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-10T08:43:42Z",
-      "last_seen": "2026-11-18T08:57:30Z"
-    },
-    {
-      "id": "2611.15981",
-      "title": "DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation",
-      "authors": [
-        "Liman Wang",
-        "Hanyang Zhong",
-        "Sun Zhaole",
-        "Wenting Cao",
-        "Babar Jamil",
-        "Andy Tyrrell",
-        "Shan Luo",
-        "Jihong Zhu"
-      ],
-      "published": "2026-11-11T20:33:31Z",
-      "updated": "2026-11-11T20:33:31Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2611.15981",
-        "pdf": "https://arxiv.org/pdf/2611.15981"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… self-cleaning, and occluded retrieval. To make multi-finger force observations easier to fuse, we express fingertip forces in a shared wrist-centered frame, giving …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-11-13T08:35:45Z",
       "last_seen": "2026-11-18T08:57:30Z"
     },
     {
