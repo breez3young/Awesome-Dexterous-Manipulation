@@ -26593,6 +26593,416 @@
           }
         }
       }
+    },
+    {
+      "key": "2612.11989|v1|2026-12-07T19:43:31+00:00|dexterous-v1",
+      "digest": "df9d29f89d175a83ecd03f0a5eec775dd9849e7ca3986f200b012c53edd7fc0c",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-10T02:55:08Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.11989",
+          "version": 1,
+          "title": "HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks",
+          "authors": [
+            "Erxin Guo",
+            "Jiaxu Kang",
+            "Yucheng Huang",
+            "Jiangbo Pei",
+            "Feifan Wen",
+            "Senrong Chen",
+            "Maosheng Sun",
+            "Yujie Wei",
+            "Zerong Guan",
+            "Kaiyang Li",
+            "Xuhua Song",
+            "Wenxun Zheng",
+            "Shangchen Zhou",
+            "Guiping Cao",
+            "Weili Guan",
+            "Ruiheng Zhang",
+            "Xiu Su",
+            "Xiaoxiao Long",
+            "Qiang Zhang",
+            "Sicheng Zhao",
+            "Xiaobo Xia",
+            "Jufeng Yang",
+            "Bo Zhao",
+            "Tongliang Liu",
+            "Liang Lin",
+            "Cewu Lu",
+            "Yihong Gong",
+            "Tianmiao Wang",
+            "Shuo Yang"
+          ],
+          "published": "2026-12-07T19:43:31Z",
+          "updated": "2026-12-07T19:43:31Z",
+          "url": "https://arxiv.org/abs/2612.11989v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.11989v1",
+            "https://humanoiddojo.github.io/"
+          ]
+        },
+        "decision": "accept",
+        "reason_zh": "综合人形操作基准包含明确的 20-DoF 五指操作和仿真触觉子集，直接支持灵巧操作评测；已核验方法和实验，并区分仿真接触图与实机 RGB/本体感知。",
+        "review_depth": "fulltext",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.11989v1",
+            "paraphrase": "重新核对官方 arXiv ID、完整标题、作者、首次投稿时间与版本更新时间，并读取原始摘要。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.11989v1",
+            "paraphrase": "第 3.2、4.2 节：Dex 使用 20-DoF Wuji v1 五指手的四项任务；Tac 复用四项 Dex3-1 与四项 Wuji 任务，输入由 MuJoCo 接触几何计算的归一化深度图。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.11989v1",
+            "paraphrase": "第 3.2 节：TacMaps 在仿真策略调用时参与动作预测，表示接触深度而非接触力；第 3.3 节实机 G1 策略仅使用头部 RGB 与本体感知，无实测触觉部署依据。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.11989v1",
+            "paraphrase": "第 4–5 节：MuJoCo 负责物理闭环，Isaac Sim 同步渲染；以整任务 SR 与阶段进度 PS 分开评估。第 5.4 节仿真触觉对两手型效果不一致，不能概括为普遍提升。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.11989v1",
+            "paraphrase": "第 3.3、5.5 节：四项实机任务与仿真任务无一一对应，五个模型中的最高四任务平均成功率为 20%；不是匹配任务上的迁移实验。"
+          },
+          {
+            "url": "https://humanoiddojo.github.io/",
+            "paraphrase": "官方项目页的标题、arXiv 号、四套评估设置与仿真 TacMap 描述对应论文；所链代码仓库当前访问返回 404。"
+          }
+        ],
+        "paper": {
+          "id": "2612.11989",
+          "title": "HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks",
+          "authors": [
+            "Erxin Guo",
+            "Jiaxu Kang",
+            "Yucheng Huang",
+            "Jiangbo Pei",
+            "Feifan Wen",
+            "Senrong Chen",
+            "Maosheng Sun",
+            "Yujie Wei",
+            "Zerong Guan",
+            "Kaiyang Li",
+            "Xuhua Song",
+            "Wenxun Zheng",
+            "Shangchen Zhou",
+            "Guiping Cao",
+            "Weili Guan",
+            "Ruiheng Zhang",
+            "Xiu Su",
+            "Xiaoxiao Long",
+            "Qiang Zhang",
+            "Sicheng Zhao",
+            "Xiaobo Xia",
+            "Jufeng Yang",
+            "Bo Zhao",
+            "Tongliang Liu",
+            "Liang Lin",
+            "Cewu Lu",
+            "Yihong Gong",
+            "Tianmiao Wang",
+            "Shuo Yang"
+          ],
+          "date": "2026-12-07",
+          "year": 2026,
+          "category": "Dexterous Manipulation",
+          "scope": "core",
+          "tags": [
+            "Dataset / benchmark",
+            "Imitation learning",
+            "Vision-language-action",
+            "Teleoperation",
+            "Dexterous grasping",
+            "Bimanual coordination",
+            "Tool use",
+            "Long-horizon tasks",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "Benchmarks whole-body loco-manipulation with 40 main simulation tasks, four 20-DoF Wuji-hand tasks, eight simulated-touch variants and four separate real G1 tasks. Combines task success with weighted stage progress to evaluate VLA, WAM and agentic policies. TacMaps encode simulated contact depth; real evaluations use RGB and proprioception.",
+          "tldr_zh": "以 40 项主仿真任务、4 项 20-DoF Wuji 手任务、8 项仿真触觉变体和 4 项独立 G1 实机任务评估全身移动操作。结合整任务成功率与加权阶段进度评估 VLA、WAM 和智能体策略；TacMap 编码仿真接触深度，实机使用 RGB 与本体感知。",
+          "sensing": [
+            "Head-camera RGB",
+            "Robot body and joint proprioception",
+            "MuJoCo contact-depth TacMaps (simulation only)"
+          ],
+          "hand": [
+            "Dex3-1 (simulation)",
+            "Wuji Hand v1 (simulation)"
+          ],
+          "task": [
+            "Whole-body loco-manipulation",
+            "Skewer transfer",
+            "Bimanual sweeping",
+            "Sugar-cube pinch and placement",
+            "Drawer retrieval",
+            "Foot-operated waste disposal"
+          ],
+          "method": [
+            "MuJoCo physics with synchronized Isaac Sim rendering",
+            "Whole-body teleoperation demonstrations",
+            "Weighted stage-wise evaluation",
+            "Contact-depth tactile-map encoding"
+          ],
+          "notes_zh": "Tac 子集复用 Main/Dex 中的八项任务，接触图表示几何深度而非实测力。真实任务与仿真任务无一一对应，不能视为同任务 sim-to-real 验证；未赋 Tactile feedback。官方代码链接本次返回 404，未保留。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.11989",
+            "project": "https://humanoiddojo.github.io/"
+          }
+        }
+      }
+    },
+    {
+      "key": "2612.12606|v1|2026-12-08T07:15:37+00:00|dexterous-v1",
+      "digest": "c3f0d32039d9f3b7fca96e5e46a49bde557b1abd0a7ac9c5e6ff540baee61bc9",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-10T02:55:08Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.12606",
+          "version": 1,
+          "title": "Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs",
+          "authors": [
+            "Bihui Yin",
+            "Jiayun Li",
+            "Kai Miao",
+            "Yilin Mo"
+          ],
+          "published": "2026-12-08T07:15:37Z",
+          "updated": "2026-12-08T07:15:37Z",
+          "url": "https://arxiv.org/abs/2612.12606v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.12606v1",
+            "https://arxiv.org/pdf/2612.12606v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "paper": {
+          "id": "2612.12606",
+          "title": "Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs",
+          "authors": [
+            "Bihui Yin",
+            "Jiayun Li",
+            "Kai Miao",
+            "Yilin Mo"
+          ],
+          "date": "2026-12-08",
+          "year": 2026,
+          "scope": "core",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.12606"
+          },
+          "category": "Dexterous Manipulation",
+          "tags": [
+            "Imitation learning",
+            "Vision-language-action",
+            "Foundation policy",
+            "Diffusion / flow policy",
+            "Dexterous grasping",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "Adds gated wrist-dToF geometry and training-only future-depth supervision to pi0.5. Preliminary real three-block stacking reaches 80% versus 25% for RGB-only across 20 trials per policy; broader tasks and ungated ablations remain planned.",
+          "tldr_zh": "为π0.5加入门控腕部dToF几何输入及训练期未来深度监督；初步三块实机堆叠每策略20试次，成功率80%，RGB基线25%；更多任务与无门控消融仍待开展。",
+          "sensing": [
+            "Head and wrist RGB",
+            "Wrist dToF depth (42×54)",
+            "Joint proprioception"
+          ],
+          "hand": [
+            "20-DoF dexterous hand"
+          ],
+          "task": [
+            "Three-block tower stacking"
+          ],
+          "method": [
+            "Geometric Utility Gate",
+            "Gated depth cross-attention",
+            "Training-only future depth supervision"
+          ],
+          "notes_zh": "深度在线使用，未来深度预测和自遮挡网络部署时移除。完成时间仅统计成功试次；插槽插入、容器开启、未见尺寸/桌高泛化及无门控比较均为后续计划。未核实手部品牌、项目或代码链接。"
+        },
+        "reason_zh": "实机20自由度灵巧手的VLA堆叠控制方法，提供明确部署与初步评测依据；腕部dToF为几何观测。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.12606v1",
+            "paraphrase": "重新核对官方 arXiv ID、完整标题、作者、首次投稿时间与版本更新时间，并读取原始摘要。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.12606v1",
+            "paraphrase": "III-A至D：在线输入头/腕RGB、关节角和42×54腕部dToF；自遮挡网络仅离线预训练，未来深度分支只提供训练梯度。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.12606v1",
+            "paraphrase": "第5页表I：各策略300示教、30k步微调、20次匹配实机试验，180秒三块堆叠成功率为完整80%、当前深度55%、均匀未来监督65%、RGB基线25%；Stage 2仍属计划。"
+          }
+        ]
+      }
+    },
+    {
+      "key": "2612.12760|v1|2026-12-08T09:00:07+00:00|dexterous-v1",
+      "digest": "e347da95d331871eaf3cde0e7ac5a064e176286a39255c624a7025af92c5259f",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-10T02:55:08Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.12760",
+          "version": 1,
+          "title": "ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation",
+          "authors": [
+            "Max Yang",
+            "Wenhao He",
+            "Chenghua Lu",
+            "Yijiong Lin",
+            "David A. W. Barton",
+            "Nathan F. Lepora"
+          ],
+          "published": "2026-12-08T09:00:07Z",
+          "updated": "2026-12-08T09:00:07Z",
+          "url": "https://arxiv.org/abs/2612.12760v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.12760v1",
+            "https://arxiv.org/pdf/2612.12760v1",
+            "https://he-relier.github.io/ViTacDex/"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "paper": {
+          "id": "2612.12760",
+          "title": "ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation",
+          "authors": [
+            "Max Yang",
+            "Wenhao He",
+            "Chenghua Lu",
+            "Yijiong Lin",
+            "David A. W. Barton",
+            "Nathan F. Lepora"
+          ],
+          "date": "2026-12-08",
+          "year": 2026,
+          "scope": "core",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.12760",
+            "project": "https://he-relier.github.io/ViTacDex/"
+          },
+          "category": "Tactile Dexterous Manipulation",
+          "tags": [
+            "Reinforcement learning",
+            "Imitation learning",
+            "Sim-to-real",
+            "In-hand manipulation",
+            "Tactile feedback",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "Distills a privileged simulation teacher into a visuo-tactile reorientation policy. A tactile Allegro hand is evaluated on ten real objects using successive-goal counts and grasp duration; severe visual disturbances receive qualitative demonstrations.",
+          "tldr_zh": "将仿真特权教师蒸馏为视触觉重定向策略；触觉Allegro手在十个实物上比较连续达标数与抓持时长，并定性展示强视觉干扰下的操作。",
+          "sensing": [
+            "Optical fingertip tactile images",
+            "Wrist RGB-D",
+            "Joint proprioception"
+          ],
+          "hand": [
+            "Allegro Hand (16-DoF, modified DigiTac fingertips)"
+          ],
+          "task": [
+            "Goal-conditioned in-hand object reorientation"
+          ],
+          "method": [
+            "Privileged teacher-student distillation",
+            "Visual domain randomization",
+            "Visuo-tactile transformer fusion"
+          ],
+          "notes_zh": "跟踪需要对象模型、初始掩码和对象特定阈值；触觉模型需真实标定。表III列十对象，正文总数表述有差异；试次数未明确，不把CSA解释为成功率。"
+        },
+        "reason_zh": "目标驱动的多指掌内重定向；方法明确部署时融合真实指尖触觉、RGB-D 与本体感觉，符合触觉灵巧操作范围。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.12760v1",
+            "paraphrase": "重新核对官方 arXiv ID、完整标题、作者、首次投稿时间与版本更新时间，并读取原始摘要。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.12760v1",
+            "paraphrase": "III-C、IV：四指光学触觉图像在线估计接触角与力幅，连同接触指示、RGB-D 点云/位姿和关节状态输入学生策略。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.12760v1",
+            "paraphrase": "第10页表III及V-C：十对象实机比较各传感组合，指标为连续目标数CSA与终止时长TTT；遮挡与透明物体结果为定性展示。"
+          },
+          {
+            "url": "https://he-relier.github.io/ViTacDex/",
+            "paraphrase": "项目页标题、作者与论文对应；未提供此论文代码入口。"
+          }
+        ],
+        "runtime_tactile": {
+          "uses_at_execution": true,
+          "url": "https://arxiv.org/html/2612.12760v1",
+          "paraphrase": "III-C：部署时各指CNN处理当前触觉图像得到接触姿态与力；这些特征进入真实Allegro学生策略。"
+        }
+      }
+    },
+    {
+      "key": "2612.13359|v1|2026-12-08T15:24:06+00:00|dexterous-v1",
+      "digest": "fd07af8a1aba82b2e49aebc70bbe07153cc2db69f8ceab0b8002585579a15e8b",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-10T02:55:08Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.13359",
+          "version": 1,
+          "title": "WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos",
+          "authors": [
+            "Hok Wai Tsui",
+            "Yinhuai Wang",
+            "Ping Tan"
+          ],
+          "published": "2026-12-08T15:24:06Z",
+          "updated": "2026-12-08T15:24:06Z",
+          "url": "https://arxiv.org/abs/2612.13359v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.13359v1",
+            "https://arxiv.org/pdf/2612.13359v1"
+          ]
+        },
+        "decision": "defer",
+        "reason_zh": "官方摘要页标题含“Hand Pose as an Interface for”，但同一 v1 的官方 PDF 首页和 HTML 标题均为“WholeDex: Whole-Body Dexterous Interaction Generation from Human Videos”，缺少该短语。已核对 ID、作者、摘要以及方法评测，仍存在来源标题差异；按 dexterous-v1 暂缓，等待官方标题统一或版本更新后再核验。",
+        "review_depth": "fulltext",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.13359v1",
+            "paraphrase": "官方 v1 摘要页完整标题为 WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.13359v1",
+            "paraphrase": "已渲染并视觉核验官方 v1 PDF 首页：标题为 WholeDex: Whole-Body Dexterous Interaction Generation from Human Videos，缺少 Hand Pose as an Interface for；页边 arXiv ID 与日期、三位作者和完整摘要对应。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13359v1",
+            "paraphrase": "第 III-A 节：输入单目视频、目标机器人和物体网格；GVHMR/GMR 提供全身运动，视觉语言模型确定接触时段，UltraDexGrasp 提供机器人手指配置与物体相对手变换。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13359v1",
+            "paraphrase": "第 III-B–C 节：维持抓取时由手运动学解析构造物体姿态，并依据支撑面、双手一致性、碰撞与关节界限进行耦合非线性优化；接触为参考约束，未提供实测触觉输入。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13359v1",
+            "paraphrase": "第 IV 节、表 I–II：定量采用 Wan 生成视频的 30 单手和 30 双手序列，机器人为仿真 G1/Inspire；共用 BeyondMimic RL 跟踪框架，指标包括穿透、接触保持和相对各自参考的跟踪误差。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13359v1",
+            "paraphrase": "第 IV-B 节、图 5：另为实体 G1/BrainCo 生成参考并部署跟踪策略，展示双手扫地；此节没有实机试验次数或成功率。"
+          }
+        ]
+      }
     }
   ]
 }

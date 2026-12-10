@@ -1,6 +1,6 @@
 {
   "title": "Dexterous Manipulation",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "date_semantics": "First public arXiv submission, or journal publication for non-arXiv work. Revision dates are not release dates.",
   "coverage": "Curated literature: 44 unique works from 47 supplied BibTeX records, 2 requested additions, and 12 retained complementary seed papers. Adjacent datasets, general methods, and hardware are labeled separately.",
   "papers": [
@@ -18146,6 +18146,214 @@
         "https://arxiv.org/abs/2612.11498v1",
         "https://arxiv.org/html/2612.11498v1",
         "https://humanoidworld.github.io/"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.11989",
+      "title": "HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks",
+      "authors": [
+        "Erxin Guo",
+        "Jiaxu Kang",
+        "Yucheng Huang",
+        "Jiangbo Pei",
+        "Feifan Wen",
+        "Senrong Chen",
+        "Maosheng Sun",
+        "Yujie Wei",
+        "Zerong Guan",
+        "Kaiyang Li",
+        "Xuhua Song",
+        "Wenxun Zheng",
+        "Shangchen Zhou",
+        "Guiping Cao",
+        "Weili Guan",
+        "Ruiheng Zhang",
+        "Xiu Su",
+        "Xiaoxiao Long",
+        "Qiang Zhang",
+        "Sicheng Zhao",
+        "Xiaobo Xia",
+        "Jufeng Yang",
+        "Bo Zhao",
+        "Tongliang Liu",
+        "Liang Lin",
+        "Cewu Lu",
+        "Yihong Gong",
+        "Tianmiao Wang",
+        "Shuo Yang"
+      ],
+      "date": "2026-12-07",
+      "year": 2026,
+      "category": "Dexterous Manipulation",
+      "scope": "core",
+      "tags": [
+        "Dataset / benchmark",
+        "Imitation learning",
+        "Vision-language-action",
+        "Teleoperation",
+        "Dexterous grasping",
+        "Bimanual coordination",
+        "Tool use",
+        "Long-horizon tasks",
+        "Vision",
+        "Proprioception"
+      ],
+      "tldr": "Benchmarks whole-body loco-manipulation with 40 main simulation tasks, four 20-DoF Wuji-hand tasks, eight simulated-touch variants and four separate real G1 tasks. Combines task success with weighted stage progress to evaluate VLA, WAM and agentic policies. TacMaps encode simulated contact depth; real evaluations use RGB and proprioception.",
+      "tldr_zh": "以 40 项主仿真任务、4 项 20-DoF Wuji 手任务、8 项仿真触觉变体和 4 项独立 G1 实机任务评估全身移动操作。结合整任务成功率与加权阶段进度评估 VLA、WAM 和智能体策略；TacMap 编码仿真接触深度，实机使用 RGB 与本体感知。",
+      "sensing": [
+        "Head-camera RGB",
+        "Robot body and joint proprioception",
+        "MuJoCo contact-depth TacMaps (simulation only)"
+      ],
+      "hand": [
+        "Dex3-1 (simulation)",
+        "Wuji Hand v1 (simulation)"
+      ],
+      "task": [
+        "Whole-body loco-manipulation",
+        "Skewer transfer",
+        "Bimanual sweeping",
+        "Sugar-cube pinch and placement",
+        "Drawer retrieval",
+        "Foot-operated waste disposal"
+      ],
+      "method": [
+        "MuJoCo physics with synchronized Isaac Sim rendering",
+        "Whole-body teleoperation demonstrations",
+        "Weighted stage-wise evaluation",
+        "Contact-depth tactile-map encoding"
+      ],
+      "notes_zh": "Tac 子集复用 Main/Dex 中的八项任务，接触图表示几何深度而非实测力。真实任务与仿真任务无一一对应，不能视为同任务 sim-to-real 验证；未赋 Tactile feedback。官方代码链接本次返回 404，未保留。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.11989",
+        "project": "https://humanoiddojo.github.io/"
+      },
+      "arxiv_id": "2612.11989",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-07T19:43:31Z",
+      "source_url": "https://arxiv.org/abs/2612.11989v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.11989v1",
+        "https://arxiv.org/html/2612.11989v1",
+        "https://humanoiddojo.github.io/"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.12606",
+      "title": "Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs",
+      "authors": [
+        "Bihui Yin",
+        "Jiayun Li",
+        "Kai Miao",
+        "Yilin Mo"
+      ],
+      "date": "2026-12-08",
+      "year": 2026,
+      "scope": "core",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.12606"
+      },
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "Imitation learning",
+        "Vision-language-action",
+        "Foundation policy",
+        "Diffusion / flow policy",
+        "Dexterous grasping",
+        "Vision",
+        "Proprioception"
+      ],
+      "tldr": "Adds gated wrist-dToF geometry and training-only future-depth supervision to pi0.5. Preliminary real three-block stacking reaches 80% versus 25% for RGB-only across 20 trials per policy; broader tasks and ungated ablations remain planned.",
+      "tldr_zh": "为π0.5加入门控腕部dToF几何输入及训练期未来深度监督；初步三块实机堆叠每策略20试次，成功率80%，RGB基线25%；更多任务与无门控消融仍待开展。",
+      "sensing": [
+        "Head and wrist RGB",
+        "Wrist dToF depth (42×54)",
+        "Joint proprioception"
+      ],
+      "hand": [
+        "20-DoF dexterous hand"
+      ],
+      "task": [
+        "Three-block tower stacking"
+      ],
+      "method": [
+        "Geometric Utility Gate",
+        "Gated depth cross-attention",
+        "Training-only future depth supervision"
+      ],
+      "notes_zh": "深度在线使用，未来深度预测和自遮挡网络部署时移除。完成时间仅统计成功试次；插槽插入、容器开启、未见尺寸/桌高泛化及无门控比较均为后续计划。未核实手部品牌、项目或代码链接。",
+      "arxiv_id": "2612.12606",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-08T07:15:37Z",
+      "source_url": "https://arxiv.org/abs/2612.12606v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.12606v1",
+        "https://arxiv.org/html/2612.12606v1",
+        "https://arxiv.org/pdf/2612.12606v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.12760",
+      "title": "ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation",
+      "authors": [
+        "Max Yang",
+        "Wenhao He",
+        "Chenghua Lu",
+        "Yijiong Lin",
+        "David A. W. Barton",
+        "Nathan F. Lepora"
+      ],
+      "date": "2026-12-08",
+      "year": 2026,
+      "scope": "core",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.12760",
+        "project": "https://he-relier.github.io/ViTacDex/"
+      },
+      "category": "Tactile Dexterous Manipulation",
+      "tags": [
+        "Reinforcement learning",
+        "Imitation learning",
+        "Sim-to-real",
+        "In-hand manipulation",
+        "Tactile feedback",
+        "Vision",
+        "Proprioception"
+      ],
+      "tldr": "Distills a privileged simulation teacher into a visuo-tactile reorientation policy. A tactile Allegro hand is evaluated on ten real objects using successive-goal counts and grasp duration; severe visual disturbances receive qualitative demonstrations.",
+      "tldr_zh": "将仿真特权教师蒸馏为视触觉重定向策略；触觉Allegro手在十个实物上比较连续达标数与抓持时长，并定性展示强视觉干扰下的操作。",
+      "sensing": [
+        "Optical fingertip tactile images",
+        "Wrist RGB-D",
+        "Joint proprioception"
+      ],
+      "hand": [
+        "Allegro Hand (16-DoF, modified DigiTac fingertips)"
+      ],
+      "task": [
+        "Goal-conditioned in-hand object reorientation"
+      ],
+      "method": [
+        "Privileged teacher-student distillation",
+        "Visual domain randomization",
+        "Visuo-tactile transformer fusion"
+      ],
+      "notes_zh": "跟踪需要对象模型、初始掩码和对象特定阈值；触觉模型需真实标定。表III列十对象，正文总数表述有差异；试次数未明确，不把CSA解释为成功率。",
+      "arxiv_id": "2612.12760",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-08T09:00:07Z",
+      "source_url": "https://arxiv.org/abs/2612.12760v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.12760v1",
+        "https://arxiv.org/html/2612.12760v1",
+        "https://arxiv.org/pdf/2612.12760v1",
+        "https://he-relier.github.io/ViTacDex/"
       ],
       "summary_basis": "Codex review of arXiv fulltext (v1)",
       "date_kind": "First arXiv submission"
