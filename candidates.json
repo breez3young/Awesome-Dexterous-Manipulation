@@ -1,8 +1,346 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T13:22:52Z",
+  "updated_at": "2026-12-10T15:51:19Z",
   "rejected_ids": [],
   "items": [
+    {
+      "id": "2603.12185",
+      "title": "ComFree-Sim: A Solver-Free and GPU-Native Physics Engine for Scalable Contact-Rich Robotics Simulation and Control",
+      "authors": [
+        "Chetan Borse",
+        "Zhixian Xie",
+        "Wei-Cheng Huang",
+        "Wanxin Jin"
+      ],
+      "published": "2026-03-12T17:14:45Z",
+      "updated": "2026-12-09T16:50:57Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2603.12185",
+        "pdf": "https://arxiv.org/pdf/2603.12185"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… ComFree-Sim for real-time predictive control of in-hand manipulation on LEAP Hand hardware and for dynamics-aware retargeting, demonstrating that faster simulation translates directly …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-10T15:51:19Z",
+      "last_seen": "2026-12-10T15:51:19Z"
+    },
+    {
+      "id": "2611.33144",
+      "title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
+      "authors": [
+        "Feixiang Ruan",
+        "Guodong Lv",
+        "Kewei Zhang",
+        "Wenbo Huang",
+        "Yintianrun Zhang",
+        "Qiang Wang",
+        "Ruiyang Si",
+        "Shunyu Yang",
+        "Shulong Jiang",
+        "Weicheng Duan",
+        "Rui Ni",
+        "Jianxin Bi",
+        "Lekai Wang",
+        "Yuze Fan",
+        "Haobo Li",
+        "Zeliang Fu",
+        "Jiankun Zhang",
+        "Duomin Wang",
+        "Enze Xie",
+        "Daquan Zhou"
+      ],
+      "published": "2026-11-24T18:56:44Z",
+      "updated": "2026-12-09T15:12:48Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.33144",
+        "pdf": "https://arxiv.org/pdf/2611.33144"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Learning for dexterous manipulation is limited by the scarcity of high-quality demonstrations: retargeting from human video is imprecise, teleoperation gives no force …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-11-25T10:14:34Z",
+      "last_seen": "2026-12-10T15:51:19Z"
+    },
+    {
+      "id": "2612.14378",
+      "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+      "authors": [
+        "Jingliang Li",
+        "Daoyuan Zhu",
+        "Jindou Jia",
+        "Jiahua Dong",
+        "Tuo An",
+        "Yuxuan Hu",
+        "Yuman Gao",
+        "Jianfei Yang"
+      ],
+      "published": "2026-12-09T05:40:24Z",
+      "updated": "2026-12-09T05:40:24Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.14378",
+        "pdf": "https://arxiv.org/pdf/2612.14378"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… produce the contact-rich finger motion that dexterous manipulation requires. We present Dataset as Policy (DaP), in which a coding agent adapts and …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-10T15:51:19Z",
+      "last_seen": "2026-12-10T15:51:19Z"
+    },
+    {
+      "id": "2612.14365",
+      "title": "Principal Policy Refinement",
+      "authors": [
+        "Inkyu Jang",
+        "Ian Chuang",
+        "Gechen Qu",
+        "Chams Eddine Mballo",
+        "Ebonye Smith",
+        "Jason Jangho Choi",
+        "Claire Tomlin"
+      ],
+      "published": "2026-12-09T05:28:30Z",
+      "updated": "2026-12-09T05:28:30Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.14365",
+        "pdf": "https://arxiv.org/pdf/2612.14365"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… hardware experiments spanning humanoid control and dexterous manipulation, the learned refinements yield meaningful behavioral improvements, while largely preserving the original behavior."
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-10T15:51:19Z",
+      "last_seen": "2026-12-10T15:51:19Z"
+    },
+    {
+      "id": "2612.14276",
+      "title": "TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands",
+      "authors": [
+        "Jingliang Li",
+        "Jindou Jia",
+        "Yuman Gao",
+        "Jiahua Dong",
+        "Yuxuan Hu",
+        "Tuo An",
+        "Jinpeng Liu",
+        "Daoyuan Zhu",
+        "Bofan Lyu",
+        "Jiayi Li",
+        "Jianfei Yang"
+      ],
+      "published": "2026-12-09T04:02:28Z",
+      "updated": "2026-12-09T04:02:28Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.14276",
+        "pdf": "https://arxiv.org/pdf/2612.14276"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Dexterous hands could let robots handle everyday objects as humans do. Toward this goal, flow-matching policies are increasingly used to imitate dexterous …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-10T15:51:19Z",
+      "last_seen": "2026-12-10T15:51:19Z"
+    },
+    {
+      "id": "2610.39076",
+      "title": "Tactus: Tactile & Pose Sensing Glove for Natural Dexterity Data Collection",
+      "authors": [
+        "Li Guan",
+        "Rachael Granberry",
+        "Sahar Aseeri",
+        "Sahar Rostami",
+        "Taylor Niehues",
+        "Sai Dhanoosh Marri",
+        "Mia Huang",
+        "Dingtian Zhang",
+        "Ziyi Kou",
+        "Jason Pursel",
+        "Eric Whitmire",
+        "Vatsal Mehta",
+        "Ashish Deshpande",
+        "Tristan Trutna",
+        "Reed Belcher",
+        "Emelia Black",
+        "Julian Blake",
+        "Roger Boldu",
+        "Sean Bonaventure",
+        "Einar Boyovich",
+        "Jordan Brennan",
+        "Elizabeth Casillas",
+        "David Christensen",
+        "Tyler Christensen",
+        "Nicholas Colonnese",
+        "Stuart Dealey",
+        "Gaige DeHaven",
+        "Katie Doran",
+        "Chris Doughty",
+        "Robert Drury",
+        "Silvia Espino",
+        "Gabriel Geyne",
+        "Beth Goodrich",
+        "Kyra Gould",
+        "Joe Grisso",
+        "Susana Guerrero",
+        "Andrew Gwozdziowski",
+        "Monica Ha",
+        "Ehsan Hajiesmaili",
+        "Kate Healy",
+        "Rose Hope",
+        "Michael Hurst",
+        "Claire Ikemiya",
+        "Daisy Isibor",
+        "Rick James",
+        "Yashasvi Joginapally",
+        "Samuel Johnson",
+        "Tyler Jorgensen",
+        "Kristy Jost",
+        "Ben Kamath",
+        "Slava Karulin",
+        "Alexander Keener",
+        "Woo Kim",
+        "Alison Krauskopf",
+        "Ankit Kumar",
+        "Joshua Lang",
+        "Lizzy Li",
+        "Cameron Lynch",
+        "Daniel Ma",
+        "Hector Martinon",
+        "Christina Matos",
+        "Keagan McCurdy",
+        "Lee Mincey",
+        "Stuart Nezlek",
+        "Tiffany Nguyen",
+        "James O'Hara",
+        "Jason Osborne",
+        "Jacky Pai",
+        "Roham Pardakhtim",
+        "David Perek",
+        "Daniele Piazza",
+        "Alexandre Poulin",
+        "Harsha Prahlad",
+        "Nick Raines",
+        "Salwa Rasheed",
+        "Leah Resneck",
+        "Kevin Rhodes",
+        "Ergys Ristani",
+        "Douglas Roberts",
+        "Anik Sarker",
+        "Harrison Scarborough",
+        "Jonas Schmidtler",
+        "Brian Shieh",
+        "Benjamin Shuman",
+        "Garrett Simard",
+        "Forrest Smith",
+        "Udara Somarathna",
+        "Eliot Sosin",
+        "Jonathan Stewart",
+        "Kristine Strom",
+        "Adam Swett",
+        "Hal Talbot-Mantooth",
+        "Julia Tanner",
+        "Sai Sharan Thirunagari",
+        "Curtis Torrey",
+        "Simge Uzun",
+        "Eileen Wachs",
+        "Rylan Wasson",
+        "Henry Wei",
+        "Jesse White",
+        "Beau Woodbyrne",
+        "Antonio Woods",
+        "Noah Young",
+        "Chandler Yount",
+        "Joseph Zhang",
+        "Sean Keller"
+      ],
+      "published": "2026-10-29T00:10:55Z",
+      "updated": "2026-12-09T00:15:36Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.39076",
+        "pdf": "https://arxiv.org/pdf/2610.39076"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… hand pose is essential for robot dexterous manipulation policy and foundational world model learning - yet no existing wearable platform provides both …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-10-30T07:36:53Z",
+      "last_seen": "2026-12-10T15:51:19Z"
+    },
+    {
+      "id": "2610.36539",
+      "title": "CARD: Contact-Anchored Retargeting for Dexterous Manipulation",
+      "authors": [
+        "Cunxi Dai",
+        "Botao He",
+        "Francois R Hogan",
+        "Wei Pan",
+        "Rao Fu",
+        "Wen-Han Hsieh",
+        "Ruoshi Liu",
+        "Jitendra Malik",
+        "Guanya Shi",
+        "Akash Sharma"
+      ],
+      "published": "2026-10-27T02:51:20Z",
+      "updated": "2026-12-08T21:37:32Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.36539",
+        "pdf": "https://arxiv.org/pdf/2610.36539"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… We present CARD: Contact-Anchored Retargeting for Dexterous Manipulation, a simulator and object-free framework that retargets human demonstrations to robot actions by explicitly …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-10-28T07:12:27Z",
+      "last_seen": "2026-12-10T15:51:19Z"
+    },
     {
       "id": "2612.13359",
       "title": "WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos",
@@ -28,7 +366,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-09T13:22:52Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2611.30449",
@@ -61,7 +399,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-25T02:11:22Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.12760",
@@ -92,7 +430,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-09T13:22:52Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.02556",
@@ -145,7 +483,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-04T02:24:26Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.12606",
@@ -173,7 +511,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-09T13:22:52Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.11989",
@@ -227,7 +565,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-09T13:22:52Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.11498",
@@ -270,7 +608,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.11084",
@@ -300,7 +638,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.10615",
@@ -331,7 +669,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.10606",
@@ -365,7 +703,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.10550",
@@ -397,7 +735,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.10228",
@@ -423,7 +761,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.10136",
@@ -451,7 +789,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.09925",
@@ -481,7 +819,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.09718",
@@ -517,7 +855,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.09664",
@@ -545,7 +883,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.09653",
@@ -586,7 +924,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.09437",
@@ -613,7 +951,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.08995",
@@ -644,7 +982,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.08770",
@@ -679,7 +1017,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.08689",
@@ -712,7 +1050,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.07347",
@@ -743,7 +1081,33 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-07T10:21:49Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
+    },
+    {
+      "id": "2612.13773",
+      "title": "Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation",
+      "authors": [
+        "Mohsen Kaboli"
+      ],
+      "published": "2026-12-04T08:25:01Z",
+      "updated": "2026-12-04T08:25:01Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.13773",
+        "pdf": "https://arxiv.org/pdf/2612.13773"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… perception, multimodal representation learning, grasping and dexterous manipulation, foundation models and action-conditioned world models. We formulate tactile inference as a partially observable …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-10T15:51:19Z",
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2611.15981",
@@ -775,7 +1139,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-13T08:35:45Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.06487",
@@ -801,7 +1165,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-07T10:21:49Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.06306",
@@ -827,7 +1191,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-05T09:38:11Z",
-      "last_seen": "2026-12-09T13:22:52Z"
+      "last_seen": "2026-12-10T15:51:19Z"
     },
     {
       "id": "2612.05756",
@@ -2183,50 +2547,6 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-26T09:55:15Z",
-      "last_seen": "2026-12-01T17:56:40Z"
-    },
-    {
-      "id": "2611.33144",
-      "title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
-      "authors": [
-        "Feixiang Ruan",
-        "Guodong Lv",
-        "Kewei Zhang",
-        "Wenbo Huang",
-        "Yintianrun Zhang",
-        "Qiang Wang",
-        "Ruiyang Si",
-        "Shunyu Yang",
-        "Shulong Jiang",
-        "Weicheng Duan",
-        "Rui Ni",
-        "Jianxin Bi",
-        "Lekai Wang",
-        "Yuze Fan",
-        "Haobo Li",
-        "Zeliang Fu",
-        "Jiankun Zhang",
-        "Duomin Wang",
-        "Enze Xie",
-        "Daquan Zhou"
-      ],
-      "published": "2026-11-24T18:56:44Z",
-      "updated": "2026-11-24T18:56:44Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2611.33144",
-        "pdf": "https://arxiv.org/pdf/2611.33144"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "Learning for dexterous manipulation is limited by the scarcity of high-quality demonstrations: retargeting from human video is imprecise, teleoperation gives no force …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-11-25T10:14:34Z",
       "last_seen": "2026-12-01T17:56:40Z"
     },
     {
@@ -4245,135 +4565,6 @@
       "last_seen": "2026-11-10T08:43:42Z"
     },
     {
-      "id": "2610.39076",
-      "title": "Tactus: Tactile & Pose Sensing Glove for Natural Dexterity Data Collection",
-      "authors": [
-        "Li Guan",
-        "Rachael Granberry",
-        "Sahar Aseeri",
-        "Sahar Rostami",
-        "Taylor Niehues",
-        "Sai Dhanoosh Marri",
-        "Mia Huang",
-        "Dingtian Zhang",
-        "Ziyi Kou",
-        "Jason Pursel",
-        "Eric Whitmire",
-        "Vatsal Mehta",
-        "Ashish Deshpande",
-        "Tristan Trutna",
-        "Reed Belcher",
-        "Emelia Black",
-        "Julian Blake",
-        "Roger Boldu",
-        "Sean Bonaventure",
-        "Einar Boyovich",
-        "Jordan Brennan",
-        "Elizabeth Casillas",
-        "David Christensen",
-        "Tyler Christensen",
-        "Nicholas Colonnese",
-        "Stuart Dealey",
-        "Gaige DeHaven",
-        "Katie Doran",
-        "Chris Doughty",
-        "Robert Drury",
-        "Silvia Espino",
-        "Gabriel Geyne",
-        "Beth Goodrich",
-        "Kyra Gould",
-        "Joe Grisso",
-        "Susana Guerrero",
-        "Andrew Gwozdziowski",
-        "Monica Ha",
-        "Ehsan Hajiesmaili",
-        "Kate Healy",
-        "Rose Hope",
-        "Michael Hurst",
-        "Claire Ikemiya",
-        "Daisy Isibor",
-        "Rick James",
-        "Yashasvi Joginapally",
-        "Samuel Johnson",
-        "Tyler Jorgensen",
-        "Kristy Jost",
-        "Ben Kamath",
-        "Slava Karulin",
-        "Alexander Keener",
-        "Woo Kim",
-        "Alison Krauskopf",
-        "Ankit Kumar",
-        "Joshua Lang",
-        "Lizzy Li",
-        "Cameron Lynch",
-        "Daniel Ma",
-        "Hector Martinon",
-        "Christina Matos",
-        "Keagan McCurdy",
-        "Lee Mincey",
-        "Stuart Nezlek",
-        "Tiffany Nguyen",
-        "James O'Hara",
-        "Jason Osborne",
-        "Jacky Pai",
-        "Roham Pardakhtim",
-        "David Perek",
-        "Alexandre Poulin",
-        "Nick Raines",
-        "Salwa Rasheed",
-        "Leah Resneck",
-        "Kevin Rhodes",
-        "Ergys Ristani",
-        "Douglas Roberts",
-        "Anik Sarker",
-        "Harrison Scarborough",
-        "Jonas Schmidtler",
-        "Brian Shieh",
-        "Benjamin Shuman",
-        "Garrett Simard",
-        "Forrest Smith",
-        "Udara Somarathna",
-        "Eliot Sosin",
-        "Jonathan Stewart",
-        "Kristine Strom",
-        "Adam Swett",
-        "Hal Talbot-Mantooth",
-        "Julia Tanner",
-        "Sai Sharan Thirunagari",
-        "Curtis Torrey",
-        "Simge Uzun",
-        "Eileen Wachs",
-        "Rylan Wasson",
-        "Henry Wei",
-        "Jesse White",
-        "Beau Woodbyrne",
-        "Antonio Woods",
-        "Noah Young",
-        "Chandler Yount",
-        "Joseph Zhang",
-        "Sean Keller"
-      ],
-      "published": "2026-10-29T00:10:55Z",
-      "updated": "2026-11-04T00:59:31Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2610.39076",
-        "pdf": "https://arxiv.org/pdf/2610.39076"
-      },
-      "matched_topics": [
-        "dexterous",
-        "tactile"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… hand pose is essential for robot dexterous manipulation policy and foundational world model learning - yet no existing wearable platform provides both …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-10-30T07:36:53Z",
-      "last_seen": "2026-11-10T08:43:42Z"
-    },
-    {
       "id": "2611.05754",
       "title": "GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting",
       "authors": [
@@ -5014,41 +5205,6 @@
         {
           "source": "abstract",
           "text": "… load capacity and control simplicity, limiting dexterous manipulation in unstructured environments. Here we present Torch-Hand, a fully articulated humanoid dexterous hand that …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-10-28T07:12:27Z",
-      "last_seen": "2026-11-03T02:38:13Z"
-    },
-    {
-      "id": "2610.36539",
-      "title": "CARD: Contact-Anchored Retargeting for Dexterous Manipulation",
-      "authors": [
-        "Cunxi Dai",
-        "Botao He",
-        "Francois R Hogan",
-        "Wei Pan",
-        "Rao Fu",
-        "Wen-Han Hsieh",
-        "Ruoshi Liu",
-        "Jitendra Malik",
-        "Guanya Shi",
-        "Akash Sharma"
-      ],
-      "published": "2026-10-27T02:51:20Z",
-      "updated": "2026-10-27T02:51:20Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2610.36539",
-        "pdf": "https://arxiv.org/pdf/2610.36539"
-      },
-      "matched_topics": [
-        "dexterous",
-        "tactile"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… We present CARD: Contact-Anchored Retargeting for Dexterous Manipulation, a simulator and object-free framework that retargets human demonstrations to robot actions by explicitly …"
         }
       ],
       "review_status": "pending",

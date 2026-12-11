@@ -1,20 +1,164 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-12-09T13:22:52Z",
+  "last_checked_at": "2026-12-10T15:51:19Z",
   "lookback_days": 7,
-  "window_start": "2026-12-02T13:22:52Z",
+  "window_start": "2026-12-03T15:51:19Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 202,
-  "recent_match_count": 32,
-  "new_candidate_count": 4,
-  "updated_candidate_count": 2,
+  "candidate_count": 207,
+  "recent_match_count": 33,
+  "new_candidate_count": 5,
+  "updated_candidate_count": 3,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2603.12185",
+      "title": "ComFree-Sim: A Solver-Free and GPU-Native Physics Engine for Scalable Contact-Rich Robotics Simulation and Control",
+      "published": "2026-03-12T17:14:45Z",
+      "updated": "2026-12-09T16:50:57Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2603.12185",
+        "pdf": "https://arxiv.org/pdf/2603.12185"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… ComFree-Sim for real-time predictive control of in-hand manipulation on LEAP Hand hardware and for dynamics-aware retargeting, demonstrating that faster simulation translates directly …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.33144",
+      "title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
+      "published": "2026-11-24T18:56:44Z",
+      "updated": "2026-12-09T15:12:48Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.33144",
+        "pdf": "https://arxiv.org/pdf/2611.33144"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Learning for dexterous manipulation is limited by the scarcity of high-quality demonstrations: retargeting from human video is imprecise, teleoperation gives no force …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.14378",
+      "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+      "published": "2026-12-09T05:40:24Z",
+      "updated": "2026-12-09T05:40:24Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.14378",
+        "pdf": "https://arxiv.org/pdf/2612.14378"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… produce the contact-rich finger motion that dexterous manipulation requires. We present Dataset as Policy (DaP), in which a coding agent adapts and …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.14365",
+      "title": "Principal Policy Refinement",
+      "published": "2026-12-09T05:28:30Z",
+      "updated": "2026-12-09T05:28:30Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.14365",
+        "pdf": "https://arxiv.org/pdf/2612.14365"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… hardware experiments spanning humanoid control and dexterous manipulation, the learned refinements yield meaningful behavioral improvements, while largely preserving the original behavior."
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.14276",
+      "title": "TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands",
+      "published": "2026-12-09T04:02:28Z",
+      "updated": "2026-12-09T04:02:28Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.14276",
+        "pdf": "https://arxiv.org/pdf/2612.14276"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Dexterous hands could let robots handle everyday objects as humans do. Toward this goal, flow-matching policies are increasingly used to imitate dexterous …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2610.39076",
+      "title": "Tactus: Tactile & Pose Sensing Glove for Natural Dexterity Data Collection",
+      "published": "2026-10-29T00:10:55Z",
+      "updated": "2026-12-09T00:15:36Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.39076",
+        "pdf": "https://arxiv.org/pdf/2610.39076"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… hand pose is essential for robot dexterous manipulation policy and foundational world model learning - yet no existing wearable platform provides both …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2610.36539",
+      "title": "CARD: Contact-Anchored Retargeting for Dexterous Manipulation",
+      "published": "2026-10-27T02:51:20Z",
+      "updated": "2026-12-08T21:37:32Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.36539",
+        "pdf": "https://arxiv.org/pdf/2610.36539"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… We present CARD: Contact-Anchored Retargeting for Dexterous Manipulation, a simulator and object-free framework that retargets human demonstrations to robot actions by explicitly …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2612.13359",
       "title": "WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos",
@@ -461,6 +605,27 @@
         {
           "source": "title",
           "text": "… Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.13773",
+      "title": "Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation",
+      "published": "2026-12-04T08:25:01Z",
+      "updated": "2026-12-04T08:25:01Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.13773",
+        "pdf": "https://arxiv.org/pdf/2612.13773"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… perception, multimodal representation learning, grasping and dexterous manipulation, foundation models and action-conditioned world models. We formulate tactile inference as a partially observable …"
         }
       ],
       "review_status": "pending"
@@ -1396,26 +1561,6 @@
         {
           "source": "abstract",
           "text": "… its core, finger-level control, yet existing dexterous manipulation and human-object interaction (HOI) generation methods rarely let one specify how an interaction is …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2611.33144",
-      "title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
-      "published": "2026-11-24T18:56:44Z",
-      "updated": "2026-11-24T18:56:44Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2611.33144",
-        "pdf": "https://arxiv.org/pdf/2611.33144"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "Learning for dexterous manipulation is limited by the scarcity of high-quality demonstrations: retargeting from human video is imprecise, teleoperation gives no force …"
         }
       ],
       "review_status": "pending"
@@ -2646,27 +2791,6 @@
       "review_status": "pending"
     },
     {
-      "id": "2610.39076",
-      "title": "Tactus: Tactile & Pose Sensing Glove for Natural Dexterity Data Collection",
-      "published": "2026-10-29T00:10:55Z",
-      "updated": "2026-11-04T00:59:31Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2610.39076",
-        "pdf": "https://arxiv.org/pdf/2610.39076"
-      },
-      "matched_topics": [
-        "dexterous",
-        "tactile"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… hand pose is essential for robot dexterous manipulation policy and foundational world model learning - yet no existing wearable platform provides both …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
       "id": "2611.05754",
       "title": "GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting",
       "published": "2026-11-03T23:53:22Z",
@@ -3067,27 +3191,6 @@
         {
           "source": "abstract",
           "text": "… load capacity and control simplicity, limiting dexterous manipulation in unstructured environments. Here we present Torch-Hand, a fully articulated humanoid dexterous hand that …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2610.36539",
-      "title": "CARD: Contact-Anchored Retargeting for Dexterous Manipulation",
-      "published": "2026-10-27T02:51:20Z",
-      "updated": "2026-10-27T02:51:20Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2610.36539",
-        "pdf": "https://arxiv.org/pdf/2610.36539"
-      },
-      "matched_topics": [
-        "dexterous",
-        "tactile"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… We present CARD: Contact-Anchored Retargeting for Dexterous Manipulation, a simulator and object-free framework that retargets human demonstrations to robot actions by explicitly …"
         }
       ],
       "review_status": "pending"

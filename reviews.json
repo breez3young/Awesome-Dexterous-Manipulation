@@ -27003,6 +27003,500 @@
           }
         ]
       }
+    },
+    {
+      "key": "2603.12185|v3|2026-12-09T16:50:57+00:00|dexterous-v1",
+      "digest": "5abe89749892d802a78a9aa943f325d4e36de95f232006a01c41375fae03aef2",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-11T02:09:29Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2603.12185",
+          "version": 3,
+          "title": "ComFree-Sim: A Solver-Free and GPU-Native Physics Engine for Scalable Contact-Rich Robotics Simulation and Control",
+          "authors": [
+            "Chetan Borse",
+            "Zhixian Xie",
+            "Wei-Cheng Huang",
+            "Wanxin Jin"
+          ],
+          "published": "2026-03-12T17:14:45Z",
+          "updated": "2026-12-09T16:50:57Z",
+          "url": "https://arxiv.org/abs/2603.12185v3",
+          "primary_urls": [
+            "https://arxiv.org/html/2603.12185v3",
+            "https://irislab.tech/comfree-sim/",
+            "https://github.com/asu-iris/comfree_warp"
+          ]
+        },
+        "decision": "accept",
+        "reason_zh": "GPU 接触求解引擎以真实 LEAP 手掌内重定向验证在线 MPC，直接支撑多指操作；已核对方法、输入传感与四物体评测。",
+        "review_depth": "fulltext",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2603.12185v3",
+            "paraphrase": "核对四位作者、首投时间及 v3 标题和更新时间，并读取原始摘要。"
+          },
+          {
+            "url": "https://arxiv.org/html/2603.12185v3",
+            "paraphrase": "III、V：逐接触双锥阻抗更新用于 MPPI；实机输入为 RGB-D/ FoundationPose 位姿与关节状态，无触觉传感。"
+          },
+          {
+            "url": "https://arxiv.org/html/2603.12185v3",
+            "paraphrase": "表 I、V-B：四物体各两种旋转目标，每组20次试验，报告成功率与计算耗时；位姿误差只在成功试次统计。VI 的 G1 重定向使用 MuJoCo 仿真执行。"
+          },
+          {
+            "url": "https://arxiv.org/html/2603.12185v3",
+            "paraphrase": "VII：独立接触更新未显式传播同一步内接触耦合，密集静态堆叠可能长期漂移。"
+          },
+          {
+            "url": "https://irislab.tech/comfree-sim/",
+            "paraphrase": "项目页链接本论文与代码；标题沿用已核对的官方 v2 名称。"
+          },
+          {
+            "url": "https://github.com/asu-iris/comfree_warp",
+            "paraphrase": "README 链接同一 arXiv ID、项目和引擎文档，确认代码归属；只读检查未运行。"
+          }
+        ],
+        "paper": {
+          "id": "2603.12185",
+          "title": "ComFree-Sim: A Solver-Free and GPU-Native Physics Engine for Scalable Contact-Rich Robotics Simulation and Control",
+          "authors": [
+            "Chetan Borse",
+            "Zhixian Xie",
+            "Wei-Cheng Huang",
+            "Wanxin Jin"
+          ],
+          "date": "2026-03-12",
+          "year": 2026,
+          "category": "Dexterous Manipulation",
+          "scope": "core",
+          "tags": [
+            "Model-based planning",
+            "In-hand manipulation",
+            "Vision",
+            "Proprioception",
+            "Retargeting"
+          ],
+          "tldr": "Uses GPU-parallel complementarity-free contact dynamics inside MPPI for real LEAP-hand reorientation. Evaluates four objects and two rotation regimes with 20 trials each, alongside simulation throughput and humanoid retargeting. Dense static contact stacks can drift.",
+          "tldr_zh": "以 GPU 并行的无互补接触模型加速 MPPI，在 LEAP 实机手上评测四物体、两种旋转目标，每组20次；另验证仿真吞吐和人形重定向。密集静态接触堆叠可能漂移。",
+          "sensing": [
+            "RealSense D435i RGB-D object pose tracking",
+            "Robot joint states"
+          ],
+          "hand": [
+            "LEAP Hand (real robot)",
+            "Allegro Hand (simulation benchmark)"
+          ],
+          "task": [
+            "In-hand object reorientation",
+            "Contact-rich simulation",
+            "Humanoid motion retargeting (simulation)"
+          ],
+          "method": [
+            "Complementarity-free contact dynamics",
+            "GPU-parallel dual-cone impedance correction",
+            "Model predictive path integral control"
+          ],
+          "notes_zh": "真实控制使用视觉与关节反馈；人形重定向为仿真。项目页仍用已核验的 v2 标题，正式元数据采用 v3。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2603.12185",
+            "project": "https://irislab.tech/comfree-sim/",
+            "code": "https://github.com/asu-iris/comfree_warp"
+          }
+        }
+      }
+    },
+    {
+      "key": "2612.13773|v1|2026-12-04T08:25:01+00:00|dexterous-v1",
+      "digest": "9b315e0b17e052e66587eac57b135b1e038cfa88f02a803752b4e070cf19aaa6",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-11T02:09:29Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.13773",
+          "version": 1,
+          "title": "Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation",
+          "authors": [
+            "Mohsen Kaboli"
+          ],
+          "published": "2026-12-04T08:25:01Z",
+          "updated": "2026-12-04T08:25:01Z",
+          "url": "https://arxiv.org/abs/2612.13773v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.13773v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "paper": {
+          "id": "2612.13773",
+          "title": "Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation",
+          "authors": [
+            "Mohsen Kaboli"
+          ],
+          "date": "2026-12-04",
+          "year": 2026,
+          "scope": "core",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.13773"
+          },
+          "category": "Tactile Sensing & Representation",
+          "tags": [
+            "Survey"
+          ],
+          "tldr": "A narrative review organizes tactile inference around actions, embodiment and measurable contact physics. It connects active sensing, representation learning and predictive control, and proposes evaluation criteria for transfer, latency and physical generalization; the contribution is conceptual, with no new experimental validation.",
+          "tldr_zh": "围绕动作、具身形态与可测接触物理组织触觉推断文献，贯通主动感知、表征学习及预测控制，并提出迁移、延迟和物理泛化评测标准；属于概念性叙述综述，无新增实验验证。",
+          "sensing": [],
+          "hand": [],
+          "task": [
+            "Active tactile perception (review)",
+            "Contact-rich manipulation (review)"
+          ],
+          "method": [
+            "Narrative literature synthesis",
+            "Action-dependent tactile observation framework"
+          ],
+          "notes_zh": "表格归纳既有工作及建议评测，不构成新基准结果；未赋予具体实机传感器或 Tactile feedback 标签。"
+        },
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.13773v1",
+            "paraphrase": "官方 ID、标题、作者、首投时间及 v1 更新时间已核对，并读取完整原始摘要。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13773v1",
+            "paraphrase": "第1–2节明确贡献为概念框架；将触觉建模为动作、机械状态和传感器条件共同决定的部分可观测过程。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13773v1",
+            "paraphrase": "第5、8–10节串联触觉表征、预训练迁移、动作条件预测与多速率控制；引用的实验结果属于既有文献。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13773v1",
+            "paraphrase": "第12–14节提出按物体、传感器、机器人与任务划分测试集及延迟/物理扰动评估要求；未报告本综述新增实机实验。"
+          }
+        ],
+        "reason_zh": "直接综述机器人触觉观测、表征及接触操作中的信息获取，符合触觉感知与表征方向；按叙述综述收录。"
+      }
+    },
+    {
+      "key": "2612.14276|v1|2026-12-09T04:02:28+00:00|dexterous-v1",
+      "digest": "0613b7aabc1df7a94e81ea62f63e59df9840e5b628cd07fc7099e88ca05c37ff",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-11T02:09:29Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.14276",
+          "version": 1,
+          "title": "TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands",
+          "authors": [
+            "Jingliang Li",
+            "Jindou Jia",
+            "Yuman Gao",
+            "Jiahua Dong",
+            "Yuxuan Hu",
+            "Tuo An",
+            "Jinpeng Liu",
+            "Daoyuan Zhu",
+            "Bofan Lyu",
+            "Jiayi Li",
+            "Jianfei Yang"
+          ],
+          "published": "2026-12-09T04:02:28Z",
+          "updated": "2026-12-09T04:02:28Z",
+          "url": "https://arxiv.org/abs/2612.14276v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.14276v1",
+            "https://arxiv.org/pdf/2612.14276v1",
+            "https://jingliangli.com/TACT/"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "paper": {
+          "id": "2612.14276",
+          "title": "TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands",
+          "authors": [
+            "Jingliang Li",
+            "Jindou Jia",
+            "Yuman Gao",
+            "Jiahua Dong",
+            "Yuxuan Hu",
+            "Tuo An",
+            "Jinpeng Liu",
+            "Daoyuan Zhu",
+            "Bofan Lyu",
+            "Jiayi Li",
+            "Jianfei Yang"
+          ],
+          "date": "2026-12-09",
+          "year": 2026,
+          "scope": "core",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.14276",
+            "project": "https://jingliangli.com/TACT/"
+          },
+          "category": "Tactile Dexterous Manipulation",
+          "tags": [
+            "Imitation learning",
+            "Diffusion / flow policy",
+            "Dexterous grasping",
+            "Tactile feedback",
+            "Proprioception",
+            "Force control"
+          ],
+          "tldr": "Orders flow-policy noise by demonstrated grip force, then uses live fingertip forces to steer that coordinate and interpolate action chunks. Evaluated on four simulated tasks and two real cup tasks with unknown loads; the 22-DoF hand succeeds in 65/80 real trials versus 41/80 for the strongest baseline.",
+          "tldr_zh": "按示教握力组织流策略噪声，以实时指尖力调节该坐标并插值动作块。在四项仿真任务及两项未知负载杯具实机任务评测；22自由度手实机成功65/80次，最强基线41/80次。",
+          "sensing": [
+            "Fingertip six-axis tactile sensors",
+            "Joint proprioception"
+          ],
+          "hand": [
+            "22-DoF dexterous hand"
+          ],
+          "task": [
+            "Load-adaptive cup holding",
+            "Cup placement"
+          ],
+          "method": [
+            "Force-ranked noise coupling",
+            "Tactile noise steering",
+            "Real-time action-chunk interpolation"
+          ],
+          "notes_zh": "触觉进入噪声控制与动作插值闭环，网络输入保持不变。实机以本机器人示教训练且无相机输入，未赋 Sim-to-real；实机仅检验负载适应，力可控性及延迟消融主要在仿真验证。分位数定律依赖理想训练与可恢复性假设。"
+        },
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.14276v1",
+            "paraphrase": "官方 ID、标题、作者、首投时间及 v1 更新时间已核对，并读取完整原始摘要。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.14276v1",
+            "paraphrase": "第4.2–4.3节：由当前指尖接触力估计负载和所需握力，在线调整初始噪声坐标，并在策略推理间插值动作块。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.14276v1",
+            "paraphrase": "第5.1节：22自由度实机每个指尖有六轴触觉；实机策略均由该机器人示教训练，无相机输入。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.14276v1",
+            "paraphrase": "第8页图7及第5.3节：钢球注入和盲载杯放置共四条件，每方法每条件20次；TACT合计65/80，力条件基线41/80，标准流匹配30/80。"
+          },
+          {
+            "url": "https://jingliangli.com/TACT/",
+            "paraphrase": "项目页标题、作者和arXiv链接对应论文，展示相同四个实机条件；未见代码入口。"
+          }
+        ],
+        "reason_zh": "多指实机通过指尖六轴触觉在线调节生成策略握力，方法与实机评测支持触觉灵巧操作收录。",
+        "runtime_tactile": {
+          "uses_at_execution": true,
+          "url": "https://arxiv.org/html/2612.14276v1",
+          "paraphrase": "第4.2–4.3、5.1节：实机读取各指尖六轴触觉，接触力闭环调节噪声坐标及当前动作块，直接改变发送到手部的关节目标。"
+        }
+      }
+    },
+    {
+      "key": "2612.14365|v1|2026-12-09T05:28:30+00:00|dexterous-v1",
+      "digest": "afa4aef81b65248f8d6cd0b06ace27beaa43379195b665732e669b30e53711a9",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-11T02:09:29Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.14365",
+          "version": 1,
+          "title": "Principal Policy Refinement",
+          "authors": [
+            "Inkyu Jang",
+            "Ian Chuang",
+            "Gechen Qu",
+            "Chams Eddine Mballo",
+            "Ebonye Smith",
+            "Jason Jangho Choi",
+            "Claire Tomlin"
+          ],
+          "published": "2026-12-09T05:28:30Z",
+          "updated": "2026-12-09T05:28:30Z",
+          "url": "https://arxiv.org/abs/2612.14365v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.14365v1",
+            "https://arxiv.org/pdf/2612.14365v1"
+          ]
+        },
+        "decision": "accept",
+        "reason_zh": "基于原策略轨迹学习可缩放的残差改进方向，并在真实 LEAP 手掌内位姿到达任务验证，直接关联灵巧操作的策略优化。",
+        "review_depth": "fulltext",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.14365v1",
+            "paraphrase": "已核对官方七位作者、题名、v1 及首次投稿/更新时间；PDF 作者中两位使用中间名缩写。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.14365v1",
+            "paraphrase": "III-B–D：由原策略轨迹估计策略到价值的灵敏度，学习主奇异函数作为残差；部署只调整幅度，效率结论对应一阶局部近似。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.14365v1",
+            "paraphrase": "IV-A–B：四足行走与人形舞蹈在仿真，LEAP 手橡皮鸭位姿到达在实机；报告居中/降速效果及每分钟达标数，干预增大会降低原任务表现。"
+          }
+        ],
+        "paper": {
+          "id": "2612.14365",
+          "title": "Principal Policy Refinement",
+          "authors": [
+            "Inkyu Jang",
+            "Ian Chuang",
+            "Gechen Qu",
+            "Chams Eddine Mballo",
+            "Ebonye Smith",
+            "Jason Jangho Choi",
+            "Claire Tomlin"
+          ],
+          "date": "2026-12-09",
+          "year": 2026,
+          "scope": "core",
+          "category": "Policy Optimization",
+          "tags": [
+            "Reinforcement learning",
+            "In-hand manipulation"
+          ],
+          "tldr": "Learns a principal sensitivity direction from nominal-policy rollouts, then scales it as a residual at deployment. Tests simulated locomotion and real LEAP-hand object-pose reaching; stronger home-position or speed refinement trades off against goal-reaching frequency.",
+          "tldr_zh": "从原策略轨迹学习主灵敏度方向，部署时调节残差幅度。验证涵盖仿真运动控制与 LEAP 手实机掌内位姿到达；强化居中或降速目标会牺牲原任务达标频率。",
+          "sensing": [],
+          "hand": [
+            "LEAP Hand (real robot)"
+          ],
+          "task": [
+            "In-hand object pose reaching",
+            "Object home-position refinement",
+            "Object speed refinement"
+          ],
+          "method": [
+            "Principal policy-to-value sensitivity mode",
+            "Rank-one neural SVD from nominal-policy rollouts",
+            "Scaled residual action correction"
+          ],
+          "notes_zh": "实机评测对象为橡皮鸭；本论文未交代传感器细节，未赋触觉标签。残差RL基线比较在仿真进行；最优效率为局部一阶结论。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.14365"
+          }
+        }
+      }
+    },
+    {
+      "key": "2612.14378|v1|2026-12-09T05:40:24+00:00|dexterous-v1",
+      "digest": "3e7ea820bf181ebd11016f99f7024a917b89dcbd6dd393735bd0c42dc87d0168",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-11T02:09:29Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.14378",
+          "version": 1,
+          "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+          "authors": [
+            "Jingliang Li",
+            "Daoyuan Zhu",
+            "Jindou Jia",
+            "Jiahua Dong",
+            "Tuo An",
+            "Yuxuan Hu",
+            "Yuman Gao",
+            "Jianfei Yang"
+          ],
+          "published": "2026-12-09T05:40:24Z",
+          "updated": "2026-12-09T05:40:24Z",
+          "url": "https://arxiv.org/abs/2612.14378v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.14378v1",
+            "https://arxiv.org/pdf/2612.14378v1",
+            "https://jingliangli.com/DaP/"
+          ]
+        },
+        "decision": "accept",
+        "reason_zh": "从真实双手示教中提取接触片段，部署时依据指尖力和形变闭环调整抓取，再由智能体组合任务；有真实双灵巧手方法和评测依据。",
+        "review_depth": "fulltext",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.14378v1",
+            "paraphrase": "核对官方题名、八位作者、首次投稿及 v1；PDF 首页姓名顺序一致。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.14378v1",
+            "paraphrase": "§2.2–2.4：按接触事件分段示教，双目定位后用在线指尖力与触觉形变调整闭合；失败反馈给智能体重选片段或修改程序。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.14378v1",
+            "paraphrase": "§3.1–3.2：双22自由度 SharpaWave 实机；先生成和修订程序，再对五种测试情形各测10次，共40/50成功，RAX为9/50。"
+          },
+          {
+            "url": "https://jingliangli.com/DaP/",
+            "paraphrase": "项目页题名、八位作者及 arXiv ID 对应，结果表确认五种情形的实机次数；未见论文代码入口。"
+          }
+        ],
+        "runtime_tactile": {
+          "uses_at_execution": true,
+          "url": "https://arxiv.org/html/2612.14378v1",
+          "paraphrase": "§2.3、3.1：实机指尖传感器在线提供力与形变，系统依据欠载指尖增加闭合幅度，确认接触并在失败后重试。"
+        },
+        "paper": {
+          "id": "2612.14378",
+          "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+          "authors": [
+            "Jingliang Li",
+            "Daoyuan Zhu",
+            "Jindou Jia",
+            "Jiahua Dong",
+            "Tuo An",
+            "Yuxuan Hu",
+            "Yuman Gao",
+            "Jianfei Yang"
+          ],
+          "date": "2026-12-09",
+          "year": 2026,
+          "scope": "core",
+          "category": "Tactile Dexterous Manipulation",
+          "tags": [
+            "Dexterous grasping",
+            "Bimanual coordination",
+            "Tool use",
+            "Long-horizon tasks",
+            "Tactile feedback",
+            "Vision",
+            "Force control"
+          ],
+          "tldr": "Composes demonstration contact snippets into programs, adapting grasps online with stereo vision and touch. After real-robot program refinement, dual SharpaWave hands succeed in 40/50 trials across five test cases. A separate 50-run dataset trains a VLA to achieve 9/10 on a new task.",
+          "tldr_zh": "将示教接触片段组合成程序，以双目视觉和触觉在线适配抓取。先经实机程序修订，再用双 SharpaWave 手在五种测试情形取得40/50成功；另采50条执行数据训练VLA，新任务达到9/10。",
+          "sensing": [
+            "Head stereo vision and wrist RGB cameras",
+            "Optical fingertip tactile deformation and contact wrenches"
+          ],
+          "hand": [
+            "Two SharpaWave hands (22-DoF each)"
+          ],
+          "task": [
+            "Bimanual bottle-cap unscrewing",
+            "Pick and place under flashing light",
+            "Eight-stage salt handling and spoon wiping",
+            "Fruit placement for demonstration generation"
+          ],
+          "method": [
+            "Contact-event demonstration segmentation",
+            "Contact-snippet graph retrieval and composition",
+            "Stereo shape fitting with tactile grasp adaptation",
+            "Coding-agent recovery and object memory"
+          ],
+          "notes_zh": "DaP不需策略训练或新增遥操作示教，但评测前有实机程序生成与修订。使用既有 SharpaDex 数据；后续 VLA 训练是独立实验。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.14378",
+            "project": "https://jingliangli.com/DaP/"
+          }
+        }
+      }
     }
   ]
 }
