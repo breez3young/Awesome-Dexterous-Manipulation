@@ -55,11 +55,11 @@ Each paper has one primary area. Tags add five complementary views: **Policy & l
 
 ## At a glance
 
-<p align="center"><b>301 papers</b> · <b>50 tactile dexterity papers</b> · <b>69 code links</b> · 6 research areas · <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/">browse the collection</a></p>
+<p align="center"><b>304 papers</b> · <b>50 tactile dexterity papers</b> · <b>69 code links</b> · 6 research areas · <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/">browse the collection</a></p>
 
 | Research area | Papers |
 |:--|--:|
-| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Dexterous%20Manipulation">Dexterous Manipulation</a> | 168 |
+| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Dexterous%20Manipulation">Dexterous Manipulation</a> | 171 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Tactile%20Dexterous%20Manipulation">Tactile Dexterous Manipulation</a> | 50 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Tactile%20Sensing%20%26%20Representation">Tactile Sensing &amp; Representation</a> | 41 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Hand%E2%80%93Object%20Interaction">Hand–Object Interaction</a> | 17 |
@@ -88,14 +88,14 @@ The most recent first releases in the curated catalog. Dates below are publicati
 
 | First released | Paper | Research area | Resources |
 |:--|:--|:--|:--|
+| 2026-12-10 | <b>REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.16579">Paper</a> |
+| 2026-12-10 | <b>REVEAL: Agentic In-Hand Manipulation for Visual Exploration</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.16866">Paper</a> · <a href="https://reveal-inhand.github.io/">Project</a> |
+| 2026-12-10 | <b>DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.17331">Paper</a> · <a href="https://clintonenwerem.com/dexreach/">Project</a> |
 | 2026-12-09 | <b>TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands</b> | Tactile Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.14276">Paper</a> · <a href="https://jingliangli.com/TACT/">Project</a> |
 | 2026-12-09 | <b>Principal Policy Refinement</b> | Policy Optimization | <a href="https://arxiv.org/abs/2612.14365">Paper</a> |
 | 2026-12-09 | <b>Dataset as Policy: Generalizing Dexterity through Agentic Composition</b> | Tactile Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.14378">Paper</a> · <a href="https://jingliangli.com/DaP/">Project</a> |
 | 2026-12-08 | <b>Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.12606">Paper</a> |
 | 2026-12-08 | <b>ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation</b> | Tactile Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.12760">Paper</a> · <a href="https://he-relier.github.io/ViTacDex/">Project</a> |
-| 2026-12-07 | <b>DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove</b> | Tactile Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.10136">Paper</a> · <a href="https://jaylee00.github.io/Dex-FIT/">Project</a> |
-| 2026-12-07 | <b>Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.10550">Paper</a> · <a href="https://research.nvidia.com/labs/gear/dex-dagger/">Project</a> |
-| 2026-12-07 | <b>AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.10606">Paper</a> |
 
 [View the full catalog](https://breez3young.github.io/Awesome-Dexterous-Manipulation/) for summaries, evaluation context, and combinations of learning, sensing, and task tags.
 <!-- END GENERATED CATALOG -->

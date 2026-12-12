@@ -27497,6 +27497,341 @@
           }
         }
       }
+    },
+    {
+      "key": "2612.16579|v1|2026-12-10T11:38:35+00:00|dexterous-v1",
+      "digest": "dfc7430defc703e2525906b5e878096f53996089cf53176d69263da0e7dbf600",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-12T02:09:38Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.16579",
+          "version": 1,
+          "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+          "authors": [
+            "Wolin Liang",
+            "Yirui Yuan",
+            "Chenxu Zhang",
+            "Zhoutou Liu",
+            "Yang Gao",
+            "Zhanpeng Jin"
+          ],
+          "published": "2026-12-10T11:38:35Z",
+          "updated": "2026-12-10T11:38:35Z",
+          "url": "https://arxiv.org/abs/2612.16579v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.16579v1",
+            "https://arxiv.org/pdf/2612.16579v1"
+          ]
+        },
+        "decision": "accept",
+        "reason_zh": "直接研究多指手按工具用途判断并执行掌内换抓，三工具仿真及教师/学生评测支持灵巧操作收录。",
+        "review_depth": "fulltext",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.16579v1",
+            "paraphrase": "核对官方ID、题名、六位作者、首投及v1时间，并读取原始摘要；PDF署名一致。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16579v1",
+            "section": "3、4.1–4.3",
+            "paraphrase": "双视角VLM判断用途适配，倒序链接PPO教师，再蒸馏换抓VLA；学生读取模拟指尖力和关节误差。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.16579v1",
+            "section": "第6页表1及脚注",
+            "paraphrase": "VLA判断并换抓后，教师执行工具使用；锤子与铅笔分别97.0%和75.9%。铅笔翻转专家训练覆盖整套抓姿库。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16579v1",
+            "section": "5、5.3、6",
+            "paraphrase": "所有结果均为MuJoCo；实体手图片为抓姿展示。只学习换抓一步，取物/用物由教师承担，铅笔从已持握状态开始；去除模拟触觉影响不足1个百分点。"
+          }
+        ],
+        "paper": {
+          "id": "2612.16579",
+          "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+          "authors": [
+            "Wolin Liang",
+            "Yirui Yuan",
+            "Chenxu Zhang",
+            "Zhoutou Liu",
+            "Yang Gao",
+            "Zhanpeng Jin"
+          ],
+          "date": "2026-12-10",
+          "year": 2026,
+          "category": "Dexterous Manipulation",
+          "scope": "core",
+          "tags": [
+            "Reinforcement learning",
+            "Imitation learning",
+            "Vision-language-action",
+            "Diffusion / flow policy",
+            "In-hand manipulation",
+            "Tool use",
+            "Articulated objects",
+            "Vision",
+            "Proprioception",
+            "Dataset / benchmark"
+          ],
+          "tldr": "Judges whether a held tool fits its instructed use, then distills backward-chained RL regrasp skills into a VLA. Tests three tools in simulation; VLA regrasping followed by teacher-executed use succeeds at 97.0% for hammer and 75.9% for pencil. Picking and use remain teacher-controlled.",
+          "tldr_zh": "判断手中工具是否适合指定用途，再将倒序链接的RL换抓技能蒸馏为VLA。三工具评测均在仿真；VLA换抓后由教师用物，锤子与铅笔成功率97.0%和75.9%。取物与用物仍由教师执行。",
+          "sensing": [
+            "Third-person and wrist RGB (simulation)",
+            "Finger joints and wrist pose (simulation)",
+            "Fingertip forces and joint-error proxy (simulation)"
+          ],
+          "hand": [
+            "Wuji Hand 2, 20 active DoF (simulation)"
+          ],
+          "task": [
+            "Task-conditioned in-hand regrasping",
+            "Hammer striking and prying",
+            "Scissors opening and cutting",
+            "Pencil flipping, writing and erasing"
+          ],
+          "method": [
+            "Grasp-affordance VLM judgment",
+            "Backward-chained PPO stage teachers",
+            "Flow-matching VLA skill distillation"
+          ],
+          "notes_zh": "图3实体手仅展示抓姿，无实机评测；未赋Tactile feedback或Sim-to-real。铅笔专家用过完整抓姿库，模型主要验证换抓一步。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.16579"
+          }
+        }
+      }
+    },
+    {
+      "key": "2612.16866|v1|2026-12-10T14:50:55+00:00|dexterous-v1",
+      "digest": "5379b41a1abb586c6633463cc9e5b18002329d860b624e732a2896578a2428a0",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-12T02:09:38Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.16866",
+          "version": 1,
+          "title": "REVEAL: Agentic In-Hand Manipulation for Visual Exploration",
+          "authors": [
+            "Jiaju Yin",
+            "Ke Zhang",
+            "Zhenhui Zhang",
+            "Lixin Xu",
+            "Heng Zhang",
+            "Jie Tan",
+            "Xiyue Dong",
+            "Menghao Yin",
+            "Renjing Xu"
+          ],
+          "published": "2026-12-10T14:50:55Z",
+          "updated": "2026-12-10T14:50:55Z",
+          "url": "https://arxiv.org/abs/2612.16866v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.16866v1",
+            "https://arxiv.org/pdf/2612.16866v1",
+            "https://reveal-inhand.github.io/"
+          ]
+        },
+        "decision": "accept",
+        "reason_zh": "以主动掌内旋转寻找语言指定的可见目标，并用视觉位姿与本体反馈闭环执行；含Revo3实机方法和四物体评测。",
+        "review_depth": "fulltext",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.16866v1",
+            "paraphrase": "核对官方ID、题名、九位作者、首投及v1时间，并读取原始摘要；PDF署名一致。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16866v1",
+            "section": "3.1–3.5",
+            "paraphrase": "智能体选择观察方向与持续时间，RGB-D估姿驱动对象专用策略；教师监督的等待/执行控制器在推理延迟期间修正关节。部署输入为视觉、本体与估计位姿。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.16866v1",
+            "section": "第8页表5、4.5节",
+            "paraphrase": "Revo3配RealSense D405，四物体各20次；70/80成功，最强基线53/80，实机容差15度且不得掉落。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16866v1",
+            "section": "4.1、4.2、5",
+            "paraphrase": "六物体仿真比较含映射变化；各物体独立训练，匹配剔除服务错误；未接入触觉，重遮挡及难读目标仍受限。"
+          },
+          {
+            "url": "https://reveal-inhand.github.io/",
+            "paraphrase": "已打开项目页，题名、九位作者及评测对应；代码标记Coming Soon，未列代码链接。"
+          }
+        ],
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2612.16866v1",
+          "paraphrase": "3.1、3.5部署特征为本体、RGB-D估计位姿及策略状态；5节把触觉作为后续改进。"
+        },
+        "paper": {
+          "id": "2612.16866",
+          "title": "REVEAL: Agentic In-Hand Manipulation for Visual Exploration",
+          "authors": [
+            "Jiaju Yin",
+            "Ke Zhang",
+            "Zhenhui Zhang",
+            "Lixin Xu",
+            "Heng Zhang",
+            "Jie Tan",
+            "Xiyue Dong",
+            "Menghao Yin",
+            "Renjing Xu"
+          ],
+          "date": "2026-12-10",
+          "year": 2026,
+          "category": "Dexterous Manipulation",
+          "scope": "core",
+          "tags": [
+            "Imitation learning",
+            "Sim-to-real",
+            "In-hand manipulation",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "Selects in-hand inspection motions to reveal a language-specified mark, while RGB-D pose tracking and local controllers maintain the grasp during agent latency. Tests six simulated objects and four physical Revo3 objects; real-hand success is 70/80 versus 53/80 for the strongest baseline. Each object has its own trained weights.",
+          "tldr_zh": "主动选择掌内观察动作以发现语言指定标记，由RGB-D估姿和局部控制器维持推理等待期间的抓持。验证六物体仿真与四物体Revo3实机；实机70/80成功，最强基线53/80。每个物体单独训练权重。",
+          "sensing": [
+            "RealSense D405 RGB-D",
+            "Joint proprioception"
+          ],
+          "hand": [
+            "Revo3 hand (simulation and real robot)"
+          ],
+          "task": [
+            "Active in-hand visual exploration",
+            "Language-specified object-face presentation"
+          ],
+          "method": [
+            "Agent-selected inspection and target binding",
+            "RGB-D keypoint pose estimation",
+            "Teacher-supervised goal adaptation and local correction"
+          ],
+          "notes_zh": "触觉尚未接入；策略为对象专用，不能据此推定未见物体泛化。实机停止容差15度；仿真服务失败按匹配试次剔除。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.16866",
+            "project": "https://reveal-inhand.github.io/"
+          }
+        }
+      }
+    },
+    {
+      "key": "2612.17331|v1|2026-12-10T18:59:12+00:00|dexterous-v1",
+      "digest": "b34d4df4db69d889f75a8f02b2849ba52aba9043f1134442375c7c8474dd2ebe",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-12T02:09:38Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.17331",
+          "version": 1,
+          "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+          "authors": [
+            "Clinton Enwerem",
+            "John S. Baras",
+            "Calin Belta"
+          ],
+          "published": "2026-12-10T18:59:12Z",
+          "updated": "2026-12-10T18:59:12Z",
+          "url": "https://arxiv.org/abs/2612.17331v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.17331v1",
+            "https://arxiv.org/pdf/2612.17331v1",
+            "https://clintonenwerem.com/dexreach/"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "针对多指臂手系统联合验证抓取、运动和接触力，并以真实 L6 手触觉确认抓取及避障搬运；符合灵巧操作范围。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.17331v1",
+            "paraphrase": "已核对完整题名、三位作者、首投时间及 v1 更新时间，并读取原始摘要。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17331v1",
+            "section": "III–V",
+            "paraphrase": "到达姿态重新闭合手指，检验全链力矩/任务扳手，并联合优化接触力与轨迹。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17331v1",
+            "section": "V-F、VI-H",
+            "paraphrase": "真实 L6 指尖 taxel 联合视觉决定抬起或张手重试；随后安全过滤调整手臂增量。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17331v1",
+            "section": "VI、VII",
+            "paraphrase": "177物体等统计来自仿真；实机展示容器搬运、抓取确认与动态避障，未给出大样本实机成功率。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.17331v1",
+            "section": "第1、25页，图20",
+            "paraphrase": "目视核对署名及工作站/Orin两组实机抓取、避障和放置图；耗时为安全过滤求解。"
+          },
+          {
+            "url": "https://clintonenwerem.com/dexreach/",
+            "paraphrase": "项目作者、平台及展示对应论文；代码仍为 Coming Soon。"
+          }
+        ],
+        "runtime_tactile": {
+          "uses_at_execution": true,
+          "url": "https://arxiv.org/html/2612.17331v1",
+          "paraphrase": "V-F、VI-H：五组12×6指尖taxel在闭合后检测接触，缺失接触时中止抬升并张手。"
+        },
+        "paper": {
+          "id": "2612.17331",
+          "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+          "authors": [
+            "Clinton Enwerem",
+            "John S. Baras",
+            "Calin Belta"
+          ],
+          "date": "2026-12-10",
+          "year": 2026,
+          "category": "Dexterous Manipulation",
+          "scope": "core",
+          "tags": [
+            "Model-based planning",
+            "Dexterous grasping",
+            "Bimanual coordination",
+            "Tactile feedback",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "Couples whole-chain grasp certification with contact-aware trajectory optimization and online safety filtering. Evaluates 177 objects in simulation and demonstrates real L6-hand vessel relocation with tactile acquisition checks and moving-obstacle avoidance; large-cohort physical validation remains open.",
+          "tldr_zh": "联合全链抓取验证、接触轨迹优化与在线安全过滤，在仿真中评测177物体，并展示 L6 实机手的触觉抓取确认与动态避障搬运；大样本实机验证仍待完成。",
+          "sensing": [
+            "Fingertip taxel arrays",
+            "RGB-D and stereo vision",
+            "LiDAR",
+            "Joint states"
+          ],
+          "hand": [
+            "RealHand L6 (real robot; 5 fingers, 6 actuators, 11 joints)",
+            "LEAP and Ability hands (simulation)"
+          ],
+          "task": [
+            "Task-conditioned grasp and transfer",
+            "Bimanual object transport (simulation)",
+            "Upright vessel relocation with moving obstacles (real robot)"
+          ],
+          "method": [
+            "Posture-coupled task-wrench certification",
+            "Contact-force and trajectory co-optimization",
+            "Visuotactile acquisition gating",
+            "Online barrier and wrench safety filtering"
+          ],
+          "notes_zh": "触觉用于闭合后的抓取确认，连续触觉力控制尚列为后续工作；毫秒耗时对应在线过滤，完整离线规划更慢。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.17331",
+            "project": "https://clintonenwerem.com/dexreach/"
+          }
+        }
+      }
     }
   ]
 }

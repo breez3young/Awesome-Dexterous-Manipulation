@@ -1,20 +1,81 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-12-10T15:51:19Z",
+  "last_checked_at": "2026-12-11T16:58:14Z",
   "lookback_days": 7,
-  "window_start": "2026-12-03T15:51:19Z",
+  "window_start": "2026-12-04T16:58:14Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 207,
-  "recent_match_count": 33,
-  "new_candidate_count": 5,
-  "updated_candidate_count": 3,
+  "candidate_count": 210,
+  "recent_match_count": 31,
+  "new_candidate_count": 3,
+  "updated_candidate_count": 0,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2612.17331",
+      "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+      "published": "2026-12-10T18:59:12Z",
+      "updated": "2026-12-10T18:59:12Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.17331",
+        "pdf": "https://arxiv.org/pdf/2612.17331"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.16866",
+      "title": "REVEAL: Agentic In-Hand Manipulation for Visual Exploration",
+      "published": "2026-12-10T14:50:55Z",
+      "updated": "2026-12-10T14:50:55Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.16866",
+        "pdf": "https://arxiv.org/pdf/2612.16866"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Dexterous in-hand manipulation is an important skill for robots to reposition and use objects. However, a language-specified target is often hidden from …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.16579",
+      "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+      "published": "2026-12-10T11:38:35Z",
+      "updated": "2026-12-10T11:38:35Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.16579",
+        "pdf": "https://arxiv.org/pdf/2612.16579"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2603.12185",
       "title": "ComFree-Sim: A Solver-Free and GPU-Native Physics Engine for Scalable Contact-Rich Robotics Simulation and Control",

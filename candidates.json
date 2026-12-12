@@ -1,8 +1,99 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T15:51:19Z",
+  "updated_at": "2026-12-11T16:58:14Z",
   "rejected_ids": [],
   "items": [
+    {
+      "id": "2612.17331",
+      "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+      "authors": [
+        "Clinton Enwerem",
+        "John S. Baras",
+        "Calin Belta"
+      ],
+      "published": "2026-12-10T18:59:12Z",
+      "updated": "2026-12-10T18:59:12Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.17331",
+        "pdf": "https://arxiv.org/pdf/2612.17331"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-11T16:58:14Z",
+      "last_seen": "2026-12-11T16:58:14Z"
+    },
+    {
+      "id": "2612.16866",
+      "title": "REVEAL: Agentic In-Hand Manipulation for Visual Exploration",
+      "authors": [
+        "Jiaju Yin",
+        "Ke Zhang",
+        "Zhenhui Zhang",
+        "Lixin Xu",
+        "Heng Zhang",
+        "Jie Tan",
+        "Xiyue Dong",
+        "Menghao Yin",
+        "Renjing Xu"
+      ],
+      "published": "2026-12-10T14:50:55Z",
+      "updated": "2026-12-10T14:50:55Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.16866",
+        "pdf": "https://arxiv.org/pdf/2612.16866"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Dexterous in-hand manipulation is an important skill for robots to reposition and use objects. However, a language-specified target is often hidden from …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-11T16:58:14Z",
+      "last_seen": "2026-12-11T16:58:14Z"
+    },
+    {
+      "id": "2612.16579",
+      "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+      "authors": [
+        "Wolin Liang",
+        "Yirui Yuan",
+        "Chenxu Zhang",
+        "Zhoutou Liu",
+        "Yang Gao",
+        "Zhanpeng Jin"
+      ],
+      "published": "2026-12-10T11:38:35Z",
+      "updated": "2026-12-10T11:38:35Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.16579",
+        "pdf": "https://arxiv.org/pdf/2612.16579"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-11T16:58:14Z",
+      "last_seen": "2026-12-11T16:58:14Z"
+    },
     {
       "id": "2603.12185",
       "title": "ComFree-Sim: A Solver-Free and GPU-Native Physics Engine for Scalable Contact-Rich Robotics Simulation and Control",
@@ -29,7 +120,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-10T15:51:19Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2611.33144",
@@ -73,7 +164,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-25T10:14:34Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.14378",
@@ -106,7 +197,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-10T15:51:19Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.14365",
@@ -137,7 +228,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-10T15:51:19Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.14276",
@@ -173,7 +264,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-10T15:51:19Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2610.39076",
@@ -304,7 +395,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-10-30T07:36:53Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2610.36539",
@@ -339,7 +430,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-10-28T07:12:27Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.13359",
@@ -366,7 +457,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-09T13:22:52Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2611.30449",
@@ -399,7 +490,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-25T02:11:22Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.12760",
@@ -430,7 +521,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-09T13:22:52Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.02556",
@@ -483,7 +574,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-04T02:24:26Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.12606",
@@ -511,7 +602,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-09T13:22:52Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.11989",
@@ -565,7 +656,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-09T13:22:52Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.11498",
@@ -608,7 +699,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.11084",
@@ -638,7 +729,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.10615",
@@ -669,7 +760,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.10606",
@@ -703,7 +794,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.10550",
@@ -735,7 +826,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.10228",
@@ -761,7 +852,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.10136",
@@ -789,7 +880,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.09925",
@@ -819,7 +910,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.09718",
@@ -855,7 +946,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.09664",
@@ -883,7 +974,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.09653",
@@ -924,7 +1015,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.09437",
@@ -951,7 +1042,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.08995",
@@ -982,7 +1073,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.08770",
@@ -1017,7 +1108,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.08689",
@@ -1050,7 +1141,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-10T15:51:19Z"
+      "last_seen": "2026-12-11T16:58:14Z"
     },
     {
       "id": "2612.07347",
