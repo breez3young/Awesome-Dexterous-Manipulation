@@ -27832,6 +27832,323 @@
           }
         }
       }
+    },
+    {
+      "key": "2612.13359|v2|2026-12-11T10:27:03+00:00|dexterous-v1",
+      "digest": "48eb3a56435367e73c65b4f4b36d4ffd11afd7126289faaaf46168f135064b24",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-15T05:34:25Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.13359",
+          "version": 2,
+          "title": "WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos",
+          "authors": [
+            "Hok Wai Tsui",
+            "Yinhuai Wang",
+            "Ping Tan"
+          ],
+          "published": "2026-12-08T15:24:06Z",
+          "updated": "2026-12-11T10:27:03Z",
+          "url": "https://arxiv.org/abs/2612.13359v2",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.13359v2",
+            "https://arxiv.org/pdf/2612.13359v2"
+          ]
+        },
+        "decision": "defer",
+        "review_depth": "fulltext",
+        "reason_zh": "因版本更新提前复查。WholeDex v2 的 arXiv 摘要页题名仍比 PDF 首页和 HTML 正文多出“Hand Pose as an Interface for”。三位作者和摘要相符，题名差异仍待作者澄清或统一，继续暂缓。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.13359v2",
+            "paraphrase": "官方记录显示 12 月 8 日首次投稿、12 月 11 日更新至 v2。核对了三位作者、完整摘要和含手姿接口短语的题名。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.13359v2",
+            "section": "第 1 页",
+            "paraphrase": "首页边注标明 2612.13359v2，署名顺序与摘要页相同，题名在 WholeDex 后直接接 Whole-Body，缺少摘要页中的手姿接口短语。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13359v2",
+            "section": "正文标题及 III-A 至 III-C",
+            "paraphrase": "HTML 标题与 PDF 一致。方法把视频提取的全身动作和机器人抓姿组合，通过手部运动学和几何约束调整物体与机器人姿态。接触区间由视觉语言模型推断，无法据此认定执行时读取触觉。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13359v2",
+            "section": "IV、表 I、图 5",
+            "paraphrase": "G1 配 Inspire 手在仿真中分别评测 30 条单手和 30 条双手序列。实机 G1 配 BrainCo 手演示双手扫地，文中未报告实机成功率。"
+          }
+        ]
+      }
+    },
+    {
+      "key": "2606.27475|v2|2026-12-11T18:52:25+00:00|dexterous-v1",
+      "digest": "bff229500a42b3283e540db91d46b7aa8b7f601190850eafe5cf2446c469d9d8",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-15T05:34:25Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2606.27475",
+          "version": 2,
+          "title": "Support-Constrained RL Enables Real-World Policy Improvement without Real-World Experience",
+          "authors": [
+            "Raymond Yu",
+            "William Huey",
+            "Mustafa Mukadam",
+            "Anusha Nagabandi",
+            "Abhishek Gupta"
+          ],
+          "published": "2026-06-25T18:52:27Z",
+          "updated": "2026-12-11T18:52:25Z",
+          "url": "https://arxiv.org/abs/2606.27475v2",
+          "primary_urls": [
+            "https://arxiv.org/html/2606.27475v2",
+            "https://weirdlabuw.github.io/score/"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "SCORE 研究如何约束仿真强化学习以改善已有多指手策略，并在八项实机任务上对比验证，主贡献属于策略优化。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2606.27475v2",
+            "paraphrase": "核对 arXiv 编号、完整题名、五位作者、首投与 v2 时间，读取原始摘要。"
+          },
+          {
+            "url": "https://arxiv.org/html/2606.27475v2",
+            "section": "IV-B、IV-C、D.6–D.7",
+            "paraphrase": "冻结实机示教学得的流匹配策略，在仿真中用 PPO 同时学习采样噪声与有界关节残差，使动作留在基础策略可生成范围附近。实机每步只执行预测序列的首个动作。"
+          },
+          {
+            "url": "https://arxiv.org/html/2606.27475v2",
+            "section": "V-A、B.1–B.3",
+            "paraphrase": "FR3 搭载 LEAP 手，八项任务共采集 890 次遥操作示教。各方法每项实测 30 至 60 次，平均成功率由基础策略的 38.6% 提高到 89.3%。"
+          },
+          {
+            "url": "https://arxiv.org/html/2606.27475v2",
+            "section": "A.1、B.5 表 IV",
+            "paraphrase": "每项任务仅用一个训练种子，按仿真表现选取检查点。部分实机重置范围更窄，例如取卡时卡片位置固定。"
+          },
+          {
+            "url": "https://weirdlabuw.github.io/score/",
+            "paraphrase": "从官方摘要进入项目页，题名、作者及展示匹配，代码标为待发布。"
+          }
+        ],
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2606.27475v2",
+          "paraphrase": "IV-C、B.1、D.6–D.7 列出实机策略输入为深度相机点云、关节位置和动作历史。仿真特权状态仅供训练时的价值网络使用。"
+        },
+        "paper": {
+          "id": "2606.27475",
+          "title": "Support-Constrained RL Enables Real-World Policy Improvement without Real-World Experience",
+          "authors": [
+            "Raymond Yu",
+            "William Huey",
+            "Mustafa Mukadam",
+            "Anusha Nagabandi",
+            "Abhishek Gupta"
+          ],
+          "date": "2026-06-25",
+          "year": 2026,
+          "category": "Policy Optimization",
+          "scope": "core",
+          "tags": [
+            "Reinforcement learning",
+            "Imitation learning",
+            "Diffusion / flow policy",
+            "Sim-to-real",
+            "Teleoperation",
+            "Retargeting",
+            "Dexterous grasping",
+            "In-hand manipulation",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "SCORE freezes a flow policy trained on real demonstrations and uses simulated PPO to steer its sampling noise and learn small joint corrections. Across eight physical LEAP Hand tasks, mean success rose from 38.6% to 89.3% without further training on the robot.",
+          "tldr_zh": "SCORE 冻结用实机示教训练的流匹配策略，在仿真中用 PPO 调整采样噪声并学习小幅关节修正。后续强化学习无需新增实机交互数据。LEAP 手在八项实机任务中的平均成功率从 38.6% 提高到 89.3%。",
+          "sensing": [
+            "Orbbec Femto Bolt depth point cloud",
+            "Joint positions"
+          ],
+          "hand": [
+            "LEAP Hand on Franka FR3"
+          ],
+          "task": [
+            "Bottle and cup grasping",
+            "Cube pinching",
+            "Lightbulb screwing",
+            "Card pickup",
+            "Plate placement",
+            "Ball pouring and pushing"
+          ],
+          "method": [
+            "Flow matching from teleoperated demonstrations",
+            "Support-constrained PPO with residual flow steering",
+            "Real-to-sim-to-real transfer"
+          ],
+          "notes_zh": "每项任务只训练一个随机种子，部分实机评测的初始位置变化范围小于仿真。基础策略使用真实示教，后续强化学习在仿真中完成。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2606.27475",
+            "project": "https://weirdlabuw.github.io/score/"
+          }
+        }
+      }
+    },
+    {
+      "key": "2612.18062|v1|2026-12-11T07:03:12+00:00|dexterous-v1",
+      "digest": "75eb3704d4c25793cbe535a05bcf64e06a643cd0464e02dcce7124038c22d789",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-15T05:34:25Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.18062",
+          "version": 1,
+          "title": "DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training",
+          "authors": [
+            "Fuqiang Zhao",
+            "Wenjun Zhu",
+            "Qian Liu"
+          ],
+          "published": "2026-12-11T07:03:12Z",
+          "updated": "2026-12-11T07:03:12Z",
+          "url": "https://arxiv.org/abs/2612.18062v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.18062v1",
+            "https://github.com/wmtlab/DexGS"
+          ]
+        },
+        "decision": "accept",
+        "reason_zh": "从验证过的静态多指抓姿生成整段接近轨迹，并在 Shadow Hand 上验证桌面抓取与人机交接，核心贡献是抓取轨迹合成。",
+        "review_depth": "fulltext",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.18062v1",
+            "paraphrase": "核对 arXiv 编号、完整题名、三位作者及首投和更新时刻。原始摘要区分低数据量微调与全量实机部署。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18062v1",
+            "section": "II-A–F",
+            "paraphrase": "PPO 训练仿真手从 DexGraspNet 抓姿平稳撤离。反转撤离轨迹，经接触力、距离和序列长度筛选后保留约 500 万条。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18062v1",
+            "section": "III-C、III-D",
+            "paraphrase": "约 25 万条合成轨迹用于预训练。25% RealDex 的比较在 SAPIEN 中完成，实机无目标抓姿模型使用全部 RealDex 训练数据。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18062v1",
+            "section": "III-D、图 4–5、IV",
+            "paraphrase": "UR10e 搭载 24 自由度 Shadow Hand，通过视觉估姿和已知网格获得点云。桌面先仿真筛选，6 个物体成功 25/30 次。在线接物涉及 9 个物体，静态与动态合计成功 82/108 次。"
+          },
+          {
+            "url": "https://github.com/wmtlab/DexGS",
+            "section": "reverse-trajectory/README.md",
+            "paraphrase": "作者在 arXiv 链接此仓库，已查看文件树与逆轨迹说明，确认包含 Shadow Hand 的训练、轨迹采集和过滤代码。"
+          }
+        ],
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2612.18062v1",
+          "paraphrase": "II-D 的接触力用于仿真合成。III-D 实机读取手部本体和物体状态，以开环速度外推闭指。IV 将触觉控制列为后续研究。"
+        },
+        "paper": {
+          "id": "2612.18062",
+          "title": "DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training",
+          "authors": [
+            "Fuqiang Zhao",
+            "Wenjun Zhu",
+            "Qian Liu"
+          ],
+          "date": "2026-12-11",
+          "year": 2026,
+          "category": "Grasp Synthesis",
+          "scope": "core",
+          "tags": [
+            "Reinforcement learning",
+            "Imitation learning",
+            "Sim-to-real",
+            "Dexterous grasping",
+            "Vision",
+            "Proprioception",
+            "Dataset / benchmark"
+          ],
+          "tldr": "DexGS reverses simulated retreats from verified grasps to synthesize about five million approach trajectories. After pretraining on about 250,000 trajectories and fine-tuning on the full RealDex training set, a Shadow Hand succeeded in 25 of 30 tabletop grasps and 82 of 108 handovers with known object meshes.",
+          "tldr_zh": "DexGS 将仿真中从稳定抓姿撤手的动作倒放，合成约 500 万条抓取轨迹。模型用其中约 25 万条预训练，再用全部 RealDex 训练集微调。已知物体网格时，Shadow Hand 在 30 次桌面抓取中成功 25 次，在 108 次人机交接中成功 82 次。",
+          "sensing": [
+            "Single-camera object pose estimation",
+            "Point cloud sampled from a known object mesh",
+            "Hand proprioception"
+          ],
+          "hand": [
+            "Shadow Hand (24 DoF) on UR10e"
+          ],
+          "task": [
+            "Dynamic grasp trajectory synthesis",
+            "Tabletop grasping",
+            "Human-to-robot handover"
+          ],
+          "method": [
+            "PPO retreat policy and trajectory reversal",
+            "MotionNet pre-training and fine-tuning",
+            "Goal-free conditional variational autoencoder"
+          ],
+          "notes_zh": "实机桌面抓取先在仿真中筛选轨迹，接物时在线生成。末端闭指采用开环速度外推。仅用 25% RealDex 微调的数据效率结果来自仿真评测。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.18062",
+            "code": "https://github.com/wmtlab/DexGS"
+          }
+        }
+      }
+    },
+    {
+      "key": "2612.18126|v1|2026-12-11T08:09:25+00:00|dexterous-v1",
+      "digest": "fe42cc18231e737a736202cb49da57ff3e6bf530d03a5fe41aff0d38866f9b97",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-15T05:34:25Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.18126",
+          "version": 1,
+          "title": "Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery",
+          "authors": [
+            "Junyan Yan",
+            "Gang Zhang",
+            "Yiang Lu",
+            "Jibiao Chen",
+            "Yufu Qiu",
+            "Zhenyu Liu",
+            "George Kwok Chu Wong",
+            "Yun-Hui Liu",
+            "Shing Shin Cheng"
+          ],
+          "published": "2026-12-11T08:09:25Z",
+          "updated": "2026-12-11T08:09:25Z",
+          "url": "https://arxiv.org/abs/2612.18126v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.18126v1"
+          ]
+        },
+        "decision": "reject",
+        "review_depth": "fulltext",
+        "reason_zh": "文中的灵巧性指手术套管末端的弯曲与定位能力。光纤测量套管自身形状，评测关注导航与尖端轨迹跟踪，超出多指操作、手物交互和触觉感知的收录范围。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.18126v1",
+            "paraphrase": "核对 v1 标题、九位作者、投稿时间及摘要。研究对象为连续体手术器械，目标是依据实时形状反馈控制器械运动。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18126v1",
+            "section": "3、5.2 至 5.4",
+            "paraphrase": "光纤应变用于估计弯曲和重建器械形状。实验测量形状误差、导航偏差以及自由空间和模型中的尖端定位误差，未评测手指接触感知、抓取或手物操作。"
+          }
+        ]
+      }
     }
   ]
 }

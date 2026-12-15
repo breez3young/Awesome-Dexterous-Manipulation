@@ -1,6 +1,6 @@
 {
   "title": "Dexterous Manipulation",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "date_semantics": "First public arXiv submission, or journal publication for non-arXiv work. Revision dates are not release dates.",
   "coverage": "Curated literature: 44 unique works from 47 supplied BibTeX records, 2 requested additions, and 12 retained complementary seed papers. Adjacent datasets, general methods, and hardware are labeled separately.",
   "papers": [
@@ -18818,6 +18818,129 @@
         "https://arxiv.org/html/2612.17331v1",
         "https://arxiv.org/pdf/2612.17331v1",
         "https://clintonenwerem.com/dexreach/"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2606.27475",
+      "title": "Support-Constrained RL Enables Real-World Policy Improvement without Real-World Experience",
+      "authors": [
+        "Raymond Yu",
+        "William Huey",
+        "Mustafa Mukadam",
+        "Anusha Nagabandi",
+        "Abhishek Gupta"
+      ],
+      "date": "2026-06-25",
+      "year": 2026,
+      "category": "Policy Optimization",
+      "scope": "core",
+      "tags": [
+        "Reinforcement learning",
+        "Imitation learning",
+        "Diffusion / flow policy",
+        "Sim-to-real",
+        "Teleoperation",
+        "Retargeting",
+        "Dexterous grasping",
+        "In-hand manipulation",
+        "Vision",
+        "Proprioception"
+      ],
+      "tldr": "SCORE freezes a flow policy trained on real demonstrations and uses simulated PPO to steer its sampling noise and learn small joint corrections. Across eight physical LEAP Hand tasks, mean success rose from 38.6% to 89.3% without further training on the robot.",
+      "tldr_zh": "SCORE 冻结用实机示教训练的流匹配策略，在仿真中用 PPO 调整采样噪声并学习小幅关节修正。后续强化学习无需新增实机交互数据。LEAP 手在八项实机任务中的平均成功率从 38.6% 提高到 89.3%。",
+      "sensing": [
+        "Orbbec Femto Bolt depth point cloud",
+        "Joint positions"
+      ],
+      "hand": [
+        "LEAP Hand on Franka FR3"
+      ],
+      "task": [
+        "Bottle and cup grasping",
+        "Cube pinching",
+        "Lightbulb screwing",
+        "Card pickup",
+        "Plate placement",
+        "Ball pouring and pushing"
+      ],
+      "method": [
+        "Flow matching from teleoperated demonstrations",
+        "Support-constrained PPO with residual flow steering",
+        "Real-to-sim-to-real transfer"
+      ],
+      "notes_zh": "每项任务只训练一个随机种子，部分实机评测的初始位置变化范围小于仿真。基础策略使用真实示教，后续强化学习在仿真中完成。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.27475",
+        "project": "https://weirdlabuw.github.io/score/"
+      },
+      "arxiv_id": "2606.27475",
+      "arxiv_version": 2,
+      "arxiv_updated": "2026-12-11T18:52:25Z",
+      "source_url": "https://arxiv.org/abs/2606.27475v2",
+      "sources": [
+        "https://arxiv.org/abs/2606.27475v2",
+        "https://arxiv.org/html/2606.27475v2",
+        "https://weirdlabuw.github.io/score/"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v2)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.18062",
+      "title": "DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training",
+      "authors": [
+        "Fuqiang Zhao",
+        "Wenjun Zhu",
+        "Qian Liu"
+      ],
+      "date": "2026-12-11",
+      "year": 2026,
+      "category": "Grasp Synthesis",
+      "scope": "core",
+      "tags": [
+        "Reinforcement learning",
+        "Imitation learning",
+        "Sim-to-real",
+        "Dexterous grasping",
+        "Vision",
+        "Proprioception",
+        "Dataset / benchmark"
+      ],
+      "tldr": "DexGS reverses simulated retreats from verified grasps to synthesize about five million approach trajectories. After pretraining on about 250,000 trajectories and fine-tuning on the full RealDex training set, a Shadow Hand succeeded in 25 of 30 tabletop grasps and 82 of 108 handovers with known object meshes.",
+      "tldr_zh": "DexGS 将仿真中从稳定抓姿撤手的动作倒放，合成约 500 万条抓取轨迹。模型用其中约 25 万条预训练，再用全部 RealDex 训练集微调。已知物体网格时，Shadow Hand 在 30 次桌面抓取中成功 25 次，在 108 次人机交接中成功 82 次。",
+      "sensing": [
+        "Single-camera object pose estimation",
+        "Point cloud sampled from a known object mesh",
+        "Hand proprioception"
+      ],
+      "hand": [
+        "Shadow Hand (24 DoF) on UR10e"
+      ],
+      "task": [
+        "Dynamic grasp trajectory synthesis",
+        "Tabletop grasping",
+        "Human-to-robot handover"
+      ],
+      "method": [
+        "PPO retreat policy and trajectory reversal",
+        "MotionNet pre-training and fine-tuning",
+        "Goal-free conditional variational autoencoder"
+      ],
+      "notes_zh": "实机桌面抓取先在仿真中筛选轨迹，接物时在线生成。末端闭指采用开环速度外推。仅用 25% RealDex 微调的数据效率结果来自仿真评测。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.18062",
+        "code": "https://github.com/wmtlab/DexGS"
+      },
+      "arxiv_id": "2612.18062",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-11T07:03:12Z",
+      "source_url": "https://arxiv.org/abs/2612.18062v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.18062v1",
+        "https://arxiv.org/html/2612.18062v1",
+        "https://github.com/wmtlab/DexGS"
       ],
       "summary_basis": "Codex review of arXiv fulltext (v1)",
       "date_kind": "First arXiv submission"

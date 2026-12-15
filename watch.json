@@ -1,20 +1,100 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-12-11T16:58:14Z",
+  "last_checked_at": "2026-12-14T16:11:21Z",
   "lookback_days": 7,
-  "window_start": "2026-12-04T16:58:14Z",
+  "window_start": "2026-12-07T16:11:21Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 210,
-  "recent_match_count": 31,
+  "candidate_count": 213,
+  "recent_match_count": 20,
   "new_candidate_count": 3,
-  "updated_candidate_count": 0,
+  "updated_candidate_count": 1,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2606.27475",
+      "title": "Support-Constrained RL Enables Real-World Policy Improvement without Real-World Experience",
+      "published": "2026-06-25T18:52:27Z",
+      "updated": "2026-12-11T18:52:25Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.27475",
+        "pdf": "https://arxiv.org/pdf/2606.27475"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… policy untouched. Across eight real-world dexterous multi-fingered robotic manipulation tasks, SCORE improves average success rate from 38.6% to 89.3%, compared to 59.8% …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.13359",
+      "title": "WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos",
+      "published": "2026-12-08T15:24:06Z",
+      "updated": "2026-12-11T10:27:03Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.13359",
+        "pdf": "https://arxiv.org/pdf/2612.13359"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Monocular human videos capture diverse whole-body dexterous manipulation behaviors, yet recovering finger articulation and hand-object geometry remains challenging due to occlusion and …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.18126",
+      "title": "Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery",
+      "published": "2026-12-11T08:09:25Z",
+      "updated": "2026-12-11T08:09:25Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.18126",
+        "pdf": "https://arxiv.org/pdf/2612.18126"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… with a cable-driven notched tip for dexterous manipulation. The cannula is designed with contact-aided notches and 45° cable routing to prevent overstrain …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.18062",
+      "title": "DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training",
+      "published": "2026-12-11T07:03:12Z",
+      "updated": "2026-12-11T07:03:12Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.18062",
+        "pdf": "https://arxiv.org/pdf/2612.18062"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Dynamic multi-fingered grasping is limited by scarce sequence data and costly planning in high-DoF hand-arm spaces. Synthesizing such data via forward-chaining reinforcement …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2612.17331",
       "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
@@ -216,26 +296,6 @@
         {
           "source": "abstract",
           "text": "… We present CARD: Contact-Anchored Retargeting for Dexterous Manipulation, a simulator and object-free framework that retargets human demonstrations to robot actions by explicitly …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2612.13359",
-      "title": "WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos",
-      "published": "2026-12-08T15:24:06Z",
-      "updated": "2026-12-08T15:24:06Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.13359",
-        "pdf": "https://arxiv.org/pdf/2612.13359"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "Monocular human videos capture diverse whole-body dexterous manipulation behaviors, yet recovering finger articulation and hand-object geometry remains challenging due to occlusion and …"
         }
       ],
       "review_status": "pending"

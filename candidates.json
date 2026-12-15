@@ -1,8 +1,124 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T16:58:14Z",
+  "updated_at": "2026-12-14T16:11:21Z",
   "rejected_ids": [],
   "items": [
+    {
+      "id": "2606.27475",
+      "title": "Support-Constrained RL Enables Real-World Policy Improvement without Real-World Experience",
+      "authors": [
+        "Raymond Yu",
+        "William Huey",
+        "Mustafa Mukadam",
+        "Anusha Nagabandi",
+        "Abhishek Gupta"
+      ],
+      "published": "2026-06-25T18:52:27Z",
+      "updated": "2026-12-11T18:52:25Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.27475",
+        "pdf": "https://arxiv.org/pdf/2606.27475"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… policy untouched. Across eight real-world dexterous multi-fingered robotic manipulation tasks, SCORE improves average success rate from 38.6% to 89.3%, compared to 59.8% …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-14T16:11:21Z",
+      "last_seen": "2026-12-14T16:11:21Z"
+    },
+    {
+      "id": "2612.13359",
+      "title": "WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos",
+      "authors": [
+        "Hok Wai Tsui",
+        "Yinhuai Wang",
+        "Ping Tan"
+      ],
+      "published": "2026-12-08T15:24:06Z",
+      "updated": "2026-12-11T10:27:03Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.13359",
+        "pdf": "https://arxiv.org/pdf/2612.13359"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Monocular human videos capture diverse whole-body dexterous manipulation behaviors, yet recovering finger articulation and hand-object geometry remains challenging due to occlusion and …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-09T13:22:52Z",
+      "last_seen": "2026-12-14T16:11:21Z"
+    },
+    {
+      "id": "2612.18126",
+      "title": "Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery",
+      "authors": [
+        "Junyan Yan",
+        "Gang Zhang",
+        "Yiang Lu",
+        "Jibiao Chen",
+        "Yufu Qiu",
+        "Zhenyu Liu",
+        "George Kwok Chu Wong",
+        "Yun-Hui Liu",
+        "Shing Shin Cheng"
+      ],
+      "published": "2026-12-11T08:09:25Z",
+      "updated": "2026-12-11T08:09:25Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.18126",
+        "pdf": "https://arxiv.org/pdf/2612.18126"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… with a cable-driven notched tip for dexterous manipulation. The cannula is designed with contact-aided notches and 45° cable routing to prevent overstrain …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-14T16:11:21Z",
+      "last_seen": "2026-12-14T16:11:21Z"
+    },
+    {
+      "id": "2612.18062",
+      "title": "DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training",
+      "authors": [
+        "Fuqiang Zhao",
+        "Wenjun Zhu",
+        "Qian Liu"
+      ],
+      "published": "2026-12-11T07:03:12Z",
+      "updated": "2026-12-11T07:03:12Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.18062",
+        "pdf": "https://arxiv.org/pdf/2612.18062"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Dynamic multi-fingered grasping is limited by scarce sequence data and costly planning in high-DoF hand-arm spaces. Synthesizing such data via forward-chaining reinforcement …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-14T16:11:21Z",
+      "last_seen": "2026-12-14T16:11:21Z"
+    },
     {
       "id": "2612.17331",
       "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
@@ -29,7 +145,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-11T16:58:14Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2612.16866",
@@ -62,7 +178,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-11T16:58:14Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2612.16579",
@@ -92,7 +208,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-11T16:58:14Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2603.12185",
@@ -120,7 +236,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-10T15:51:19Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2611.33144",
@@ -164,7 +280,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-25T10:14:34Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2612.14378",
@@ -197,7 +313,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-10T15:51:19Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2612.14365",
@@ -228,7 +344,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-10T15:51:19Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2612.14276",
@@ -264,7 +380,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-10T15:51:19Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2610.39076",
@@ -395,7 +511,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-10-30T07:36:53Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2610.36539",
@@ -430,34 +546,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-10-28T07:12:27Z",
-      "last_seen": "2026-12-11T16:58:14Z"
-    },
-    {
-      "id": "2612.13359",
-      "title": "WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos",
-      "authors": [
-        "Hok Wai Tsui",
-        "Yinhuai Wang",
-        "Ping Tan"
-      ],
-      "published": "2026-12-08T15:24:06Z",
-      "updated": "2026-12-08T15:24:06Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.13359",
-        "pdf": "https://arxiv.org/pdf/2612.13359"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "Monocular human videos capture diverse whole-body dexterous manipulation behaviors, yet recovering finger articulation and hand-object geometry remains challenging due to occlusion and …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-12-09T13:22:52Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2611.30449",
@@ -490,7 +579,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-25T02:11:22Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2612.12760",
@@ -521,7 +610,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-09T13:22:52Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2612.02556",
@@ -574,7 +663,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-04T02:24:26Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2612.12606",
@@ -602,7 +691,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-09T13:22:52Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2612.11989",
@@ -656,7 +745,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-09T13:22:52Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2612.11498",
@@ -699,7 +788,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-14T16:11:21Z"
     },
     {
       "id": "2612.11084",
@@ -729,7 +818,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-13T14:52:23Z"
     },
     {
       "id": "2612.10615",
@@ -760,7 +849,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-13T14:52:23Z"
     },
     {
       "id": "2612.10606",
@@ -794,7 +883,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-13T14:52:23Z"
     },
     {
       "id": "2612.10550",
@@ -826,7 +915,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-13T14:52:23Z"
     },
     {
       "id": "2612.10228",
@@ -852,7 +941,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-13T14:52:23Z"
     },
     {
       "id": "2612.10136",
@@ -880,7 +969,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-13T14:52:23Z"
     },
     {
       "id": "2612.09925",
@@ -910,7 +999,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-13T14:52:23Z"
     },
     {
       "id": "2612.09718",
@@ -946,7 +1035,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-12T15:56:43Z"
     },
     {
       "id": "2612.09664",
@@ -974,7 +1063,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-12T15:56:43Z"
     },
     {
       "id": "2612.09653",
@@ -1015,7 +1104,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-12T15:56:43Z"
     },
     {
       "id": "2612.09437",
@@ -1042,7 +1131,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-11T16:58:14Z"
+      "last_seen": "2026-12-12T15:56:43Z"
     },
     {
       "id": "2612.08995",
