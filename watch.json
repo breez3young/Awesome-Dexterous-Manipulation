@@ -1,20 +1,120 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-12-15T20:46:43Z",
+  "last_checked_at": "2026-12-16T12:46:38Z",
   "lookback_days": 7,
-  "window_start": "2026-12-08T20:46:43Z",
+  "window_start": "2026-12-09T12:46:38Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 225,
+  "candidate_count": 229,
   "recent_match_count": 28,
-  "new_candidate_count": 12,
-  "updated_candidate_count": 2,
+  "new_candidate_count": 4,
+  "updated_candidate_count": 1,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2612.24999",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "published": "2026-12-15T18:01:01Z",
+      "updated": "2026-12-15T18:01:01Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.24999",
+        "pdf": "https://arxiv.org/pdf/2612.24999"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.24998",
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "published": "2026-12-15T18:01:01Z",
+      "updated": "2026-12-15T18:01:01Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.24998",
+        "pdf": "https://arxiv.org/pdf/2612.24998"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.10606",
+      "title": "DexRUA-Zero: Spanning Dexterous Manipulation via Agent-Explored Skill Bases for Zero-Shot Generalization",
+      "published": "2026-12-07T08:33:50Z",
+      "updated": "2026-12-15T16:56:26Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.10606",
+        "pdf": "https://arxiv.org/pdf/2612.10606"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Dexterous manipulation requires extensive physical exploration to resolve contact, collision, and force constraints. Yet semantically diverse tasks often share the same underlying …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.23888",
+      "title": "INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real",
+      "published": "2026-12-15T07:07:42Z",
+      "updated": "2026-12-15T07:07:42Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.23888",
+        "pdf": "https://arxiv.org/pdf/2612.23888"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… trained with standard DR, across both dexterous manipulation (0.61 vs. 0.30 mean success) and parallel-gripper manipulation (0.65 vs. 0.32). These results demonstrate …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.23722",
+      "title": "EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry",
+      "published": "2026-12-15T04:45:57Z",
+      "updated": "2026-12-15T04:45:57Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.23722",
+        "pdf": "https://arxiv.org/pdf/2612.23722"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… unspecified. We present EnvDex, which learns dexterous manipulation with environmental contacts from a single object-pose trajectory and reconstructed scene geometry per task, …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2612.22931",
       "title": "ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting",
@@ -743,26 +843,6 @@
         {
           "source": "abstract",
           "text": "Dexterous manipulation requires tactile feedback to perceive and regulate physical contact. However, tactile sim-to-real reinforcement learning (RL) faces a clear trade-off: binary …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2612.10606",
-      "title": "AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases",
-      "published": "2026-12-07T08:33:50Z",
-      "updated": "2026-12-07T08:33:50Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.10606",
-        "pdf": "https://arxiv.org/pdf/2612.10606"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… physical skills can span semantically diverse dexterous manipulation tasks through zero-shot composition. \\textbf{AgentDexSpan} tests this hypothesis by autonomously discovering and compiling recurring …"
         }
       ],
       "review_status": "pending"

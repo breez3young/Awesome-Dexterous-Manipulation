@@ -29550,6 +29550,472 @@
           }
         }
       }
+    },
+    {
+      "key": "2612.23722|v1|2026-12-15T04:45:57+00:00|dexterous-v1",
+      "digest": "d841b8e06b8ec2e4ce6d555acab6e59f4978f3bf2e0610552fbf76a2d108765f",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-17T02:15:42Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.23722",
+          "version": 1,
+          "title": "EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry",
+          "authors": [
+            "Yicheng Ma",
+            "Xidan Zhang",
+            "Hongze Ke",
+            "Muyang Shi",
+            "Yiyang Liu",
+            "Huixu Dong"
+          ],
+          "published": "2026-12-15T04:45:57Z",
+          "updated": "2026-12-15T04:45:57Z",
+          "url": "https://arxiv.org/abs/2612.23722v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.23722v1",
+            "https://envdex.github.io/"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "借助环境支撑完成滑动、绕支点转动和抓取，直接研究多指手在不同接触阶段之间如何连续控制，并在真实 LEAP Hand 上验证。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.23722v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "作者为每项任务指定一条物体位姿轨迹并重建场景几何，无需为该任务预先录制机器人示教。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.23722v1",
+            "section": "II-B 至 II-D",
+            "paraphrase": "从候选抓姿向前序动作反推可行接触状态。教师先练习局部运动衔接，再学习连续执行整项任务。成功轨迹用于训练基于 DP3 的点云扩散策略。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.23722v1",
+            "section": "III-A、III-B 与表 III",
+            "paraphrase": "仿真评测使用 Shadow Hand 和 UR5e–LEAP。实机五个任务各做 20 次，完整任务成功率依次为 60%、70%、35%、50% 和 65%，合计成功 56 次。"
+          },
+          {
+            "url": "https://envdex.github.io/",
+            "section": "Project page",
+            "paraphrase": "项目页的论文标题及五项实机任务与原文相符。"
+          }
+        ],
+        "paper": {
+          "id": "2612.23722",
+          "title": "EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry",
+          "authors": [
+            "Yicheng Ma",
+            "Xidan Zhang",
+            "Hongze Ke",
+            "Muyang Shi",
+            "Yiyang Liu",
+            "Huixu Dong"
+          ],
+          "date": "2026-12-15",
+          "year": 2026,
+          "scope": "core",
+          "category": "Dexterous Manipulation",
+          "tags": [
+            "Reinforcement learning",
+            "Imitation learning",
+            "Diffusion / flow policy",
+            "Sim-to-real",
+            "Dexterous grasping",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "EnvDex uses one object trajectory per task and the scene geometry to teach a hand to slide or pivot an object against its surroundings before grasping it. The distilled point-cloud policies succeeded in 56 of 100 physical trials across five tasks with a UR5e and LEAP Hand.",
+          "tldr_zh": "EnvDex 从每项任务的一条物体轨迹和场景几何反推手指接触位置，让灵巧手借助周围物体的支撑，先滑动或转动目标再抓取。蒸馏得到的点云策略在 UR5e 和 LEAP Hand 上完成五项实机测试，100 次尝试中成功 56 次。",
+          "sensing": [
+            "Two RealSense L515 depth cameras",
+            "Hand joint positions and wrist pose",
+            "Hand point cloud from forward kinematics"
+          ],
+          "hand": [
+            "LEAP Hand on UR5e",
+            "Shadow Dexterous Hand (simulation)"
+          ],
+          "task": [
+            "Book placement and retrieval",
+            "Marker retrieval",
+            "Plate pickup",
+            "Cup retrieval"
+          ],
+          "method": [
+            "Grasp-guided reset generation",
+            "Local and whole-task PPO training",
+            "DP3 visuomotor distillation"
+          ],
+          "notes_zh": "实机单项成功率为 35% 至 70%。论文中超过 99% 的结果来自仿真强化学习策略。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.23722",
+            "project": "https://envdex.github.io/"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2612.23722v1",
+          "paraphrase": "第 II-D 节中，实机策略从深度图和正运动学获得场景、物体和手的点云，再结合手指关节位置及腕姿生成动作。仿真教师使用的接触信息不在实机输入中。"
+        }
+      }
+    },
+    {
+      "key": "2612.23888|v1|2026-12-15T07:07:42+00:00|dexterous-v1",
+      "digest": "ddee99684ccc92118d3cc68f504b5963603937a25f1403f0850d154737729280",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-17T02:15:42Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.23888",
+          "version": 1,
+          "title": "INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real",
+          "authors": [
+            "Sunshine Jiang",
+            "Shuo Cheng",
+            "Francois Robert Hogan",
+            "Matthew Chang",
+            "Tingfan Wu",
+            "Jitendra Malik",
+            "Karen Liu",
+            "Nur Muhammad Mahi Shafiullah",
+            "Akash Sharma"
+          ],
+          "published": "2026-12-15T07:07:42Z",
+          "updated": "2026-12-15T07:07:42Z",
+          "url": "https://arxiv.org/abs/2612.23888v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.23888v1",
+            "https://xinyunsunshine.github.io/INVAR/"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "作者将视觉表征训练与控制策略训练分开，并在 22 自由度 Sharpa 手上验证了仿真训练的抓取策略向实机迁移的效果。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.23888v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "视觉编码器通过同一仿真状态的多种外观学习稳定特征，随后冻结并用于多指手和双臂平行夹爪。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.23888v1",
+            "section": "第 3 节与附录 B.1、B.2",
+            "paraphrase": "教师编码标准渲染图，学生编码随机化渲染图。每个下游任务分别用标准仿真示教训练流匹配动作头，跨任务复用的是编码器。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.23888v1",
+            "section": "第 4.2 节、图 4 与表 12(a)",
+            "paraphrase": "实机使用 Tianji 臂和 Sharpa 手，对五种物体分别测试 25 次抓取。INVAR 平均成功率为 62%，采用域随机化的 CAIP 基线为 35%。"
+          },
+          {
+            "url": "https://xinyunsunshine.github.io/INVAR/",
+            "section": "Project page",
+            "paraphrase": "作者项目页链接同一篇论文，并确认抓取共 125 次。页面将其他任务统一写为每项 24 次，与图 4 的倾倒次数有差异。"
+          }
+        ],
+        "paper": {
+          "id": "2612.23888",
+          "title": "INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real",
+          "authors": [
+            "Sunshine Jiang",
+            "Shuo Cheng",
+            "Francois Robert Hogan",
+            "Matthew Chang",
+            "Tingfan Wu",
+            "Jitendra Malik",
+            "Karen Liu",
+            "Nur Muhammad Mahi Shafiullah",
+            "Akash Sharma"
+          ],
+          "date": "2026-12-15",
+          "year": 2026,
+          "scope": "core",
+          "category": "Policy Optimization",
+          "tags": [
+            "Imitation learning",
+            "Diffusion / flow policy",
+            "Sim-to-real",
+            "Cross-embodiment",
+            "Dexterous grasping",
+            "Vision"
+          ],
+          "tldr": "INVAR trains a visual encoder on paired standard and randomized renders of the same simulated state. Each task gets a separate action head trained with the encoder frozen. In 125 real grasp trials across five objects, a Sharpa hand averaged 62% success versus 35% with domain-randomized CAIP.",
+          "tldr_zh": "INVAR 用同一仿真状态的标准图像和随机化图像训练视觉编码器，再冻结编码器，为每个任务单独训练动作头。Sharpa 手在五种物体上共做了 125 次实机抓取，平均成功率为 62%，采用域随机化的 CAIP 基线为 35%。",
+          "sensing": [
+            "Head-mounted Zed X mini camera on the dexterous platform"
+          ],
+          "hand": [
+            "Sharpa hand (22 DoF) on Tianji arm",
+            "Parallel grippers on two YAM arms"
+          ],
+          "task": [
+            "Dexterous grasping",
+            "Pouring",
+            "Bimanual parallel-gripper manipulation"
+          ],
+          "method": [
+            "Visual self-distillation across renderings",
+            "Frozen visual encoder",
+            "Per-task flow-matching behavior cloning"
+          ],
+          "notes_zh": "编码器预训练未见这五种抓取物体，每种物体另有专用抓取策略。倾倒试验次数在论文图 4 中为 25 次，在项目页中为 24 次，以上统计仅涵盖抓取。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.23888",
+            "project": "https://xinyunsunshine.github.io/INVAR/"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2612.23888v1",
+          "paraphrase": "附录 B 说明灵巧手平台以头部 Zed X mini 相机采集图像，经冻结的视觉编码器和动作头控制。没有报告执行时读取指尖触觉。"
+        }
+      }
+    },
+    {
+      "key": "2612.24998|v1|2026-12-15T18:01:01+00:00|dexterous-v1",
+      "digest": "efbd7bb0e67a981d7915c3df8cfecfcbb3fc729ea344350292560532581db9ac",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-17T02:15:42Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.24998",
+          "version": 1,
+          "title": "Grounding Dexterous World Action Models in Physical Representations",
+          "authors": [
+            "Chaojian Shi",
+            "Xulan Qiu",
+            "Hangxu Liu",
+            "Kaipeng Fang",
+            "Xuekun Jiang",
+            "Jinghao Yan",
+            "Jiafei Cao",
+            "Zhaoyang Lyu",
+            "Jiarong Xu",
+            "Yunsong Zhou"
+          ],
+          "published": "2026-12-15T18:01:01Z",
+          "updated": "2026-12-15T18:01:01Z",
+          "url": "https://arxiv.org/abs/2612.24998v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.24998v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "通过手和物体的三维运动及手指拓扑约束动作预测，直接研究多指操作，并在单臂和双臂实机任务上验证。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.24998v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "模型同时预测视频、手物交互的三维点运动、手部拓扑和机器人动作。正文 Contributors 所列十位作者与 arXiv 署名一致。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.24998v1",
+            "section": "第 3 节、图 5 与式 11",
+            "paraphrase": "使用流匹配联合训练四种输出，以相机投影、局部三维运动和正运动学约束相邻预测的一致性。机器人只执行预测的关节动作。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.24998v1",
+            "section": "第 4.1、4.2 节与表 1、2",
+            "paraphrase": "Bench2Dex 的 22 项仿真任务共用一个策略，平均成功率 53.2%。六项实机任务分别训练策略，每项测试 20 次，合计 75 次成功。Cosmos 3 的实机平均成功率为 45.8%。"
+          }
+        ],
+        "paper": {
+          "id": "2612.24998",
+          "title": "Grounding Dexterous World Action Models in Physical Representations",
+          "authors": [
+            "Chaojian Shi",
+            "Xulan Qiu",
+            "Hangxu Liu",
+            "Kaipeng Fang",
+            "Xuekun Jiang",
+            "Jinghao Yan",
+            "Jiafei Cao",
+            "Zhaoyang Lyu",
+            "Jiarong Xu",
+            "Yunsong Zhou"
+          ],
+          "date": "2026-12-15",
+          "year": 2026,
+          "scope": "core",
+          "category": "Dexterous Manipulation",
+          "tags": [
+            "Imitation learning",
+            "Diffusion / flow policy",
+            "Bimanual coordination",
+            "Tool use",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "Sage-DexMan links video predictions to joint commands by modeling 3D hand–object motion and finger articulation. A shared policy averaged 53.2% success on 22 simulated Bench2Dex tasks. Separate policies averaged 62.5% across six physical tasks with Wuji hands, with 20 trials per task.",
+          "tldr_zh": "Sage-DexMan 预测手与物体的三维运动和手指关节变化，让预测视频与关节指令相互约束。一个共享策略在 Bench2Dex 的 22 项仿真任务上平均成功率为 53.2%。六项 Wuji 手实机任务分别训练策略，每项测试 20 次，平均成功率为 62.5%。",
+          "sensing": [
+            "Head and wrist RGB cameras",
+            "Stereo depth from RealSense D435",
+            "Joint positions"
+          ],
+          "hand": [
+            "Wuji hands (20 DoF each) on two Tianji arms"
+          ],
+          "task": [
+            "Sandwich assembly",
+            "Liquid transfer",
+            "Micropipetting",
+            "Paper cutting",
+            "Bottle uncapping",
+            "Pen uncapping and drawing"
+          ],
+          "method": [
+            "World action modeling",
+            "Joint flow matching for video, point flow, hand topology and actions",
+            "Geometric and kinematic consistency losses"
+          ],
+          "notes_zh": "实机包含两项单臂任务和四项双臂任务。每项用约 100 条遥操作示教训练，平均成功率比 Cosmos 3 高 16.7 个百分点。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.24998"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2612.24998v1",
+          "paraphrase": "第 4.1 节列出的部署输入为 RGB 图像、关节状态、语言指令和几何锚点。深度来自双目视觉，三维运动由模型预测，没有报告读取触觉传感器。"
+        }
+      }
+    },
+    {
+      "key": "2612.24999|v1|2026-12-15T18:01:01+00:00|dexterous-v1",
+      "digest": "d6a1faafd78e8771ddc6d7fc717ec4d8e11fbe98e4dfc295d882c7dc12363da2",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-17T02:15:42Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.24999",
+          "version": 1,
+          "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+          "authors": [
+            "Yunsong Zhou",
+            "Kailin Li",
+            "Xiaosong Jia",
+            "Xuekun Jiang",
+            "Hangxu Liu",
+            "Chaojian Shi",
+            "Kaipeng Fang",
+            "Jinchuan Shi",
+            "Kaifeng Zhang",
+            "Yunzhe Pan",
+            "Guanqi He",
+            "Xinyu Chen",
+            "Letian Wang",
+            "Jianyu Chen",
+            "Lixin Xu",
+            "Hongyang Li",
+            "Dong Wang",
+            "Lue Fan",
+            "Lixin Yang",
+            "Hongzi Zhu",
+            "Minyi Guo",
+            "Cewu Lu",
+            "Junchi Yan",
+            "Yugang Jiang",
+            "Zhaoxiang Zhang",
+            "Bin Zhao",
+            "Weinan Zhang"
+          ],
+          "published": "2026-12-15T18:01:01Z",
+          "updated": "2026-12-15T18:01:01Z",
+          "url": "https://arxiv.org/abs/2612.24999v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.24999v1",
+            "https://sage-physicalai.github.io/dexmanip_survey.github.io/"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "综述围绕多指灵巧手的任务决策、运动生成和接触执行，讨论如何通过分层评测区分规划失误与接触控制失败。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.24999v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "作者以各层承担的职责和反馈回路为依据，比较强化学习、示教学习及基础模型在灵巧操作中的作用。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.24999v1",
+            "section": "第 2 至 6 节",
+            "paraphrase": "按任务决策、运动生成和接触执行梳理系统，比较每一层所需的任务标注、运动轨迹或接触数据，以及相邻层如何传递指令和反馈。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.24999v1",
+            "section": "第 7 节与附录 E.1 至 E.3",
+            "paraphrase": "提出保持其他层不变、只替换一层的对照评测，例如固定运动策略后比较接触控制器应对打滑的能力。这是一项评测建议。"
+          },
+          {
+            "url": "https://sage-physicalai.github.io/dexmanip_survey.github.io/",
+            "section": "Project page",
+            "paraphrase": "综述网站的题名和引文编号与 arXiv 一致，按三层结构组织相关研究。"
+          }
+        ],
+        "paper": {
+          "id": "2612.24999",
+          "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+          "authors": [
+            "Yunsong Zhou",
+            "Kailin Li",
+            "Xiaosong Jia",
+            "Xuekun Jiang",
+            "Hangxu Liu",
+            "Chaojian Shi",
+            "Kaipeng Fang",
+            "Jinchuan Shi",
+            "Kaifeng Zhang",
+            "Yunzhe Pan",
+            "Guanqi He",
+            "Xinyu Chen",
+            "Letian Wang",
+            "Jianyu Chen",
+            "Lixin Xu",
+            "Hongyang Li",
+            "Dong Wang",
+            "Lue Fan",
+            "Lixin Yang",
+            "Hongzi Zhu",
+            "Minyi Guo",
+            "Cewu Lu",
+            "Junchi Yan",
+            "Yugang Jiang",
+            "Zhaoxiang Zhang",
+            "Bin Zhao",
+            "Weinan Zhang"
+          ],
+          "date": "2026-12-15",
+          "year": 2026,
+          "scope": "core",
+          "category": "Dexterous Manipulation",
+          "tags": [
+            "Survey"
+          ],
+          "tldr": "This survey separates dexterous manipulation into task decisions, motion generation and contact control. It maps each layer to the data it needs and proposes testing slip recovery by changing the contact controller while keeping the motion policy fixed.",
+          "tldr_zh": "这篇综述将灵巧操作分为任务决策、运动生成和接触执行三层，梳理各层需要的数据。作者建议固定运动策略，只替换接触控制器，比较物体打滑后各控制器恢复抓握的能力。",
+          "sensing": [],
+          "hand": [],
+          "task": [
+            "Survey of multi-fingered manipulation"
+          ],
+          "method": [
+            "Layered analysis of policies, data and evaluation protocols"
+          ],
+          "notes_zh": "综述讨论了触觉在接触控制中的作用。分层对照评测是作者提出的研究建议，文中未报告新控制器的部署结果。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.24999",
+            "project": "https://sage-physicalai.github.io/dexmanip_survey.github.io/"
+          }
+        }
+      }
     }
   ]
 }

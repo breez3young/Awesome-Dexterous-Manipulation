@@ -55,16 +55,16 @@ Each paper has one primary area. Tags add five complementary views: **Policy & l
 
 ## At a glance
 
-<p align="center"><b>318 papers</b> · <b>51 tactile dexterity papers</b> · <b>71 code links</b> · 6 research areas · <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/">browse the collection</a></p>
+<p align="center"><b>322 papers</b> · <b>51 tactile dexterity papers</b> · <b>71 code links</b> · 6 research areas · <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/">browse the collection</a></p>
 
 | Research area | Papers |
 |:--|--:|
-| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Dexterous%20Manipulation">Dexterous Manipulation</a> | 177 |
+| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Dexterous%20Manipulation">Dexterous Manipulation</a> | 180 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Tactile%20Dexterous%20Manipulation">Tactile Dexterous Manipulation</a> | 51 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Tactile%20Sensing%20%26%20Representation">Tactile Sensing &amp; Representation</a> | 43 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Hand%E2%80%93Object%20Interaction">Hand–Object Interaction</a> | 18 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Grasp%20Synthesis">Grasp Synthesis</a> | 4 |
-| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Policy%20Optimization">Policy Optimization</a> | 25 |
+| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Policy%20Optimization">Policy Optimization</a> | 26 |
 
 Counts describe this curated collection. Code links may cover data tools, simulation, or hardware rather than a complete policy implementation. Explore release trends and tag distributions in [Stats](https://breez3young.github.io/Awesome-Dexterous-Manipulation/#stats).
 
@@ -88,14 +88,14 @@ The most recent first releases in the curated catalog. Dates below are publicati
 
 | First released | Paper | Research area | Resources |
 |:--|:--|:--|:--|
+| 2026-12-15 | <b>EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.23722">Paper</a> · <a href="https://envdex.github.io/">Project</a> |
+| 2026-12-15 | <b>INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real</b> | Policy Optimization | <a href="https://arxiv.org/abs/2612.23888">Paper</a> · <a href="https://xinyunsunshine.github.io/INVAR/">Project</a> |
+| 2026-12-15 | <b>Grounding Dexterous World Action Models in Physical Representations</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.24998">Paper</a> |
+| 2026-12-15 | <b>Hierarchical Policy Learning for Dexterous Manipulation: Status and Future</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.24999">Paper</a> · <a href="https://sage-physicalai.github.io/dexmanip_survey.github.io/">Project</a> |
 | 2026-12-14 | <b>DexMem: Powering Dexterity with Visual and Tactile Memory</b> | Tactile Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.21537">Paper</a> |
 | 2026-12-14 | <b>VTL-GraphNet: A Graph-based Visual-Tactile-Language Fusion Framework with Derived High-level Semantic Priors</b> | Tactile Sensing &amp; Representation | <a href="https://arxiv.org/abs/2612.21599">Paper</a> |
 | 2026-12-14 | <b>CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation</b> | Tactile Sensing &amp; Representation | <a href="https://arxiv.org/abs/2612.22294">Paper</a> |
 | 2026-12-14 | <b>More Tasks, Less Signal: Generalizing Interaction Feedback for Success Tracking in Adaptive Curricula</b> | Policy Optimization | <a href="https://arxiv.org/abs/2612.22333">Paper</a> · <a href="https://gist-rl.github.io/">Project</a> · <a href="https://github.com/chao142857/GIST">Code</a> |
-| 2026-12-14 | <b>SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.22349">Paper</a> · <a href="https://superdexgen-project.pages.dev/">Project</a> |
-| 2026-12-14 | <b>ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.22931">Paper</a> · <a href="https://vr-impress.github.io/">Project</a> |
-| 2026-12-13 | <b>AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control</b> | Policy Optimization | <a href="https://arxiv.org/abs/2612.20951">Paper</a> · <a href="https://agencodeweb.github.io/">Project</a> |
-| 2026-12-12 | <b>Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.19531">Paper</a> · <a href="https://current-robotics.com/blog/currentdojo">Project</a> |
 
 [View the full catalog](https://breez3young.github.io/Awesome-Dexterous-Manipulation/) for summaries, evaluation context, and combinations of learning, sensing, and task tags.
 <!-- END GENERATED CATALOG -->
