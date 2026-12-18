@@ -1,8 +1,192 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T12:46:38Z",
+  "updated_at": "2026-12-17T07:38:51Z",
   "rejected_ids": [],
   "items": [
+    {
+      "id": "2612.26550",
+      "title": "TLS: Transitional Limit Surface Theory for Modeling Frictional Contact during Incipient Slip",
+      "authors": [
+        "Mingxuan Li",
+        "Tiemin Li",
+        "Yao Jiang"
+      ],
+      "published": "2026-12-16T13:22:50Z",
+      "updated": "2026-12-16T13:22:50Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.26550",
+        "pdf": "https://arxiv.org/pdf/2612.26550"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Robotic grasping and in-hand manipulation with compliant fingertips typically enter an incipient-slip regime before macro slip, where part of the contact sticks …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-17T07:38:51Z",
+      "last_seen": "2026-12-17T07:38:51Z"
+    },
+    {
+      "id": "2612.24998",
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "authors": [
+        "Chaojian Shi",
+        "Xulan Qiu",
+        "Hangxu Liu",
+        "Kaipeng Fang",
+        "Xuekun Jiang",
+        "Jinghao Yan",
+        "Jiafei Cao",
+        "Zhaoyang Lyu",
+        "Jiarong Xu",
+        "Yunsong Zhou"
+      ],
+      "published": "2026-12-15T18:01:01Z",
+      "updated": "2026-12-16T12:58:15Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.24998",
+        "pdf": "https://arxiv.org/pdf/2612.24998"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-16T12:46:38Z",
+      "last_seen": "2026-12-17T07:38:51Z"
+    },
+    {
+      "id": "2612.26141",
+      "title": "asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger",
+      "authors": [
+        "Jinqi Wei",
+        "Zhibin Li",
+        "Mohamad Halwani",
+        "Dunxing Zhang",
+        "Jia Pan",
+        "Fang Wan",
+        "Chaoyang Song"
+      ],
+      "published": "2026-12-16T08:36:03Z",
+      "updated": "2026-12-16T08:36:03Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.26141",
+        "pdf": "https://arxiv.org/pdf/2612.26141"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… for the design: with an idea in hand, we design the system, specify the intent, build feedback loops, and test the idea …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-17T07:38:51Z",
+      "last_seen": "2026-12-17T07:38:51Z"
+    },
+    {
+      "id": "2506.06361",
+      "title": "Tactile MNIST: Benchmarking Active Tactile Perception",
+      "authors": [
+        "Tim Schneider",
+        "Guillaume Duret",
+        "Cristiana de Farias",
+        "Roberto Calandra",
+        "Liming Chen",
+        "Jan Peters"
+      ],
+      "published": "2025-06-03T14:42:16Z",
+      "updated": "2026-12-16T07:26:29Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2506.06361",
+        "pdf": "https://arxiv.org/pdf/2506.06361"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… has the potential to significantly enhance dexterous robotic manipulation by providing rich local information that can complement or substitute for other sensory …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-11-03T02:38:13Z",
+      "last_seen": "2026-12-17T07:38:51Z"
+    },
+    {
+      "id": "2612.25986",
+      "title": "EffectVLA: Grounding Action Representations through Effect Prediction",
+      "authors": [
+        "Menglin Zou",
+        "Zhirui Sun",
+        "Qin Wan",
+        "Xuetao Xing",
+        "Huaxia Xia"
+      ],
+      "published": "2026-12-16T06:26:45Z",
+      "updated": "2026-12-16T06:26:45Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.25986",
+        "pdf": "https://arxiv.org/pdf/2612.25986"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… We further extend EffectVLA to high-dimensional dexterous manipulation through structured bimanual action representations and paired action refinement. Experiments on LIBERO, LIBERO-Plus, and …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-17T07:38:51Z",
+      "last_seen": "2026-12-17T07:38:51Z"
+    },
+    {
+      "id": "2612.25982",
+      "title": "DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation",
+      "authors": [
+        "Xiangyu Chen",
+        "Chuhao Zhou",
+        "Jiaxiao Shi",
+        "Yuxuan Hu",
+        "Yue Yang",
+        "Jianfei Yang"
+      ],
+      "published": "2026-12-16T06:25:52Z",
+      "updated": "2026-12-16T06:25:52Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.25982",
+        "pdf": "https://arxiv.org/pdf/2612.25982"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… learning algorithms offer complementary capabilities for dexterous manipulation, but fragmented implementations hinder their systematic investigation and integration. We present DextraVerse, a unified …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-17T07:38:51Z",
+      "last_seen": "2026-12-17T07:38:51Z"
+    },
     {
       "id": "2612.24999",
       "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
@@ -52,41 +236,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-16T12:46:38Z",
-      "last_seen": "2026-12-16T12:46:38Z"
-    },
-    {
-      "id": "2612.24998",
-      "title": "Grounding Dexterous World Action Models in Physical Representations",
-      "authors": [
-        "Chaojian Shi",
-        "Xulan Qiu",
-        "Hangxu Liu",
-        "Kaipeng Fang",
-        "Xuekun Jiang",
-        "Jinghao Yan",
-        "Jiafei Cao",
-        "Zhaoyang Lyu",
-        "Jiarong Xu",
-        "Yunsong Zhou"
-      ],
-      "published": "2026-12-15T18:01:01Z",
-      "updated": "2026-12-15T18:01:01Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.24998",
-        "pdf": "https://arxiv.org/pdf/2612.24998"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-12-16T12:46:38Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.10606",
@@ -121,7 +271,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.23888",
@@ -154,7 +304,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-16T12:46:38Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.23722",
@@ -184,7 +334,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-16T12:46:38Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.22931",
@@ -215,7 +365,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2608.20546",
@@ -250,7 +400,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.22349",
@@ -283,7 +433,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.22333",
@@ -312,7 +462,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.22294",
@@ -351,7 +501,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.21599",
@@ -380,7 +530,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.21537",
@@ -414,7 +564,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.20951",
@@ -446,7 +596,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.20185",
@@ -478,7 +628,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.19876",
@@ -504,7 +654,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2606.10244",
@@ -547,7 +697,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-25T02:11:22Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.19799",
@@ -579,7 +729,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.08770",
@@ -614,7 +764,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.19531",
@@ -647,7 +797,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2606.27475",
@@ -676,7 +826,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-14T16:11:21Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.13359",
@@ -703,7 +853,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-09T13:22:52Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.18126",
@@ -736,7 +886,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-14T16:11:21Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.18062",
@@ -763,7 +913,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-14T16:11:21Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.17331",
@@ -791,7 +941,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-11T16:58:14Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.16866",
@@ -824,7 +974,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-11T16:58:14Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2612.16579",
@@ -854,7 +1004,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-11T16:58:14Z",
-      "last_seen": "2026-12-16T12:46:38Z"
+      "last_seen": "2026-12-17T07:38:51Z"
     },
     {
       "id": "2603.12185",
@@ -3182,37 +3332,6 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-30T10:22:57Z",
-      "last_seen": "2026-12-02T23:12:12Z"
-    },
-    {
-      "id": "2506.06361",
-      "title": "Tactile MNIST: Benchmarking Active Tactile Perception",
-      "authors": [
-        "Tim Schneider",
-        "Guillaume Duret",
-        "Cristiana de Farias",
-        "Roberto Calandra",
-        "Liming Chen",
-        "Jan Peters"
-      ],
-      "published": "2025-06-03T14:42:16Z",
-      "updated": "2026-11-26T11:12:22Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2506.06361",
-        "pdf": "https://arxiv.org/pdf/2506.06361"
-      },
-      "matched_topics": [
-        "dexterous",
-        "tactile"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… has the potential to significantly enhance dexterous robotic manipulation by providing rich local information that can complement or substitute for other sensory …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-11-03T02:38:13Z",
       "last_seen": "2026-12-02T23:12:12Z"
     },
     {

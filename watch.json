@@ -1,20 +1,143 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-12-16T12:46:38Z",
+  "last_checked_at": "2026-12-17T07:38:51Z",
   "lookback_days": 7,
-  "window_start": "2026-12-09T12:46:38Z",
+  "window_start": "2026-12-10T07:38:51Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 229,
-  "recent_match_count": 28,
+  "candidate_count": 233,
+  "recent_match_count": 31,
   "new_candidate_count": 4,
-  "updated_candidate_count": 1,
+  "updated_candidate_count": 2,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2612.26550",
+      "title": "TLS: Transitional Limit Surface Theory for Modeling Frictional Contact during Incipient Slip",
+      "published": "2026-12-16T13:22:50Z",
+      "updated": "2026-12-16T13:22:50Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.26550",
+        "pdf": "https://arxiv.org/pdf/2612.26550"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Robotic grasping and in-hand manipulation with compliant fingertips typically enter an incipient-slip regime before macro slip, where part of the contact sticks …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.24998",
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "published": "2026-12-15T18:01:01Z",
+      "updated": "2026-12-16T12:58:15Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.24998",
+        "pdf": "https://arxiv.org/pdf/2612.24998"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.26141",
+      "title": "asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger",
+      "published": "2026-12-16T08:36:03Z",
+      "updated": "2026-12-16T08:36:03Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.26141",
+        "pdf": "https://arxiv.org/pdf/2612.26141"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… for the design: with an idea in hand, we design the system, specify the intent, build feedback loops, and test the idea …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2506.06361",
+      "title": "Tactile MNIST: Benchmarking Active Tactile Perception",
+      "published": "2025-06-03T14:42:16Z",
+      "updated": "2026-12-16T07:26:29Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2506.06361",
+        "pdf": "https://arxiv.org/pdf/2506.06361"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… has the potential to significantly enhance dexterous robotic manipulation by providing rich local information that can complement or substitute for other sensory …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.25986",
+      "title": "EffectVLA: Grounding Action Representations through Effect Prediction",
+      "published": "2026-12-16T06:26:45Z",
+      "updated": "2026-12-16T06:26:45Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.25986",
+        "pdf": "https://arxiv.org/pdf/2612.25986"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… We further extend EffectVLA to high-dimensional dexterous manipulation through structured bimanual action representations and paired action refinement. Experiments on LIBERO, LIBERO-Plus, and …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.25982",
+      "title": "DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation",
+      "published": "2026-12-16T06:25:52Z",
+      "updated": "2026-12-16T06:25:52Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.25982",
+        "pdf": "https://arxiv.org/pdf/2612.25982"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… learning algorithms offer complementary capabilities for dexterous manipulation, but fragmented implementations hinder their systematic investigation and integration. We present DextraVerse, a unified …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2612.24999",
       "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
@@ -31,26 +154,6 @@
         {
           "source": "abstract",
           "text": "… have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2612.24998",
-      "title": "Grounding Dexterous World Action Models in Physical Representations",
-      "published": "2026-12-15T18:01:01Z",
-      "updated": "2026-12-15T18:01:01Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.24998",
-        "pdf": "https://arxiv.org/pdf/2612.24998"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object …"
         }
       ],
       "review_status": "pending"
@@ -1942,27 +2045,6 @@
         {
           "source": "abstract",
           "text": "… egocentric HOI benchmark for humanoid whole-body dexterous manipulation, featuring synchronized tactile sensing, egocentric RGB-D, body motion, object trajectories, and hand motion across …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2506.06361",
-      "title": "Tactile MNIST: Benchmarking Active Tactile Perception",
-      "published": "2025-06-03T14:42:16Z",
-      "updated": "2026-11-26T11:12:22Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2506.06361",
-        "pdf": "https://arxiv.org/pdf/2506.06361"
-      },
-      "matched_topics": [
-        "dexterous",
-        "tactile"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… has the potential to significantly enhance dexterous robotic manipulation by providing rich local information that can complement or substitute for other sensory …"
         }
       ],
       "review_status": "pending"

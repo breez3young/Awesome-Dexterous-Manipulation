@@ -30016,6 +30016,400 @@
           }
         }
       }
+    },
+    {
+      "key": "2612.25982|v1|2026-12-16T06:25:52+00:00|dexterous-v1",
+      "digest": "a67e7359893fc783c537fa2bfff1fe02da364303279337af45d213c686e07fa0",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-18T03:26:17Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.25982",
+          "version": 1,
+          "title": "DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation",
+          "authors": [
+            "Xiangyu Chen",
+            "Chuhao Zhou",
+            "Jiaxiao Shi",
+            "Yuxuan Hu",
+            "Yue Yang",
+            "Jianfei Yang"
+          ],
+          "published": "2026-12-16T06:25:52Z",
+          "updated": "2026-12-16T06:25:52Z",
+          "url": "https://arxiv.org/abs/2612.25982v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.25982v1",
+            "https://ntumars.github.io/DextraVerse/",
+            "https://huggingface.co/datasets/ntumars/DextraVerse_OXT"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "平台将双臂多指手遥操作、示范采集和策略学习串联起来。实机扩散策略根据实时指尖力生成动作，符合触觉灵巧操作范围。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.25982v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "平台支持双手触觉仿真、实机示范采集和操作策略评测。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.25982v1",
+            "section": "3.1–3.3.1, Fig. 3(d)",
+            "paraphrase": "操作者控制手腕并触发仿真中训练的抓取和释放技能。实机的指尖传感器测量接触力，扩散策略接收力的大小与方向。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.25982v1",
+            "section": "4.1, Table 2, 4.2.1–4.2.2",
+            "paraphrase": "采集的 264 条示范中保留了 261 条。将方块放入篮子的实机测试共 20 次，成功 5 次。表 2 的触觉消融在仿真中进行。"
+          }
+        ],
+        "paper": {
+          "id": "2612.25982",
+          "title": "DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation",
+          "authors": [
+            "Xiangyu Chen",
+            "Chuhao Zhou",
+            "Jiaxiao Shi",
+            "Yuxuan Hu",
+            "Yue Yang",
+            "Jianfei Yang"
+          ],
+          "date": "2026-12-16",
+          "year": 2026,
+          "scope": "core",
+          "category": "Tactile Dexterous Manipulation",
+          "tags": [
+            "Imitation learning",
+            "Reinforcement learning",
+            "Diffusion / flow policy",
+            "Teleoperation",
+            "Sim-to-real",
+            "Dexterous grasping",
+            "Bimanual coordination",
+            "Tactile feedback",
+            "Vision",
+            "Proprioception",
+            "Dataset / benchmark"
+          ],
+          "tldr": "DextraVerse lets an operator guide both wrists and trigger grasp and release skills learned in simulation. A diffusion policy trained on 261 retained demonstrations used fingertip forces to place a cube in a basket in 5 of 20 physical trials.",
+          "tldr_zh": "DextraVerse 让操作者控制双腕，按需调用在仿真中学到的抓取和释放技能。研究团队用筛选后的 261 条示范训练扩散策略。策略执行时读取指尖力，在 20 次实机测试中有 5 次把方块放进篮子。",
+          "sensing": [
+            "Fingertip vision-based tactile sensors",
+            "RGB images",
+            "Proprioception"
+          ],
+          "hand": [
+            "Two 22-DoF Sharpa hands on Dexmate Vega"
+          ],
+          "task": [
+            "Bimanual manipulation",
+            "Cube placement in a basket"
+          ],
+          "method": [
+            "Shared-control teleoperation",
+            "Reinforcement learning for grasp and release",
+            "Diffusion policy"
+          ],
+          "notes_zh": "触觉消融实验在仿真中进行。实机结果只报告使用触觉的策略表现，无法据此单独估计触觉带来的增益。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.25982",
+            "project": "https://ntumars.github.io/DextraVerse/",
+            "dataset": "https://huggingface.co/datasets/ntumars/DextraVerse_OXT"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": true,
+          "url": "https://arxiv.org/html/2612.25982v1",
+          "paraphrase": "第 3 节图 3(d) 与第 4.2.1 节显示，部署时扩散策略读取 Sharpa 手指尖视触觉传感器估计的力大小和方向，并结合视觉与本体状态预测动作。"
+        }
+      }
+    },
+    {
+      "key": "2612.25986|v1|2026-12-16T06:26:45+00:00|dexterous-v1",
+      "digest": "04414c1a725b39ddedd67ce582de366665f164bd8c610e2d6199287493b00e92",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-18T03:26:17Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.25986",
+          "version": 1,
+          "title": "EffectVLA: Grounding Action Representations through Effect Prediction",
+          "authors": [
+            "Menglin Zou",
+            "Zhirui Sun",
+            "Qin Wan",
+            "Xuetao Xing",
+            "Huaxia Xia"
+          ],
+          "published": "2026-12-16T06:26:45Z",
+          "updated": "2026-12-16T06:26:45Z",
+          "url": "https://arxiv.org/abs/2612.25986v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.25986v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "论文提出动作效果预测训练目标和双手动作解码方法，直接在多指灵巧手单手及双手任务上评测，主要贡献属于策略优化。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.25986v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "通过学习预测动作引起的视觉变化，使动作表征捕捉操作效果。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.25986v1",
+            "section": "3.1–3.4, 4",
+            "paraphrase": "冻结的 DINOv2 编码器给出示范动作前后的视觉特征差，作为训练时的辅助预测目标。双手推理使用交错的动作序列和成对残差细化。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.25986v1",
+            "section": "5.1, Appendix B, Table 9",
+            "paraphrase": "DexJoCo 仿真包含 6 项单手和 5 项双手任务。表 9 的全随机化设置下，双手平均成功率由扁平动作表示的 29.9% 提高到交错加成对细化的 34.3%。"
+          }
+        ],
+        "paper": {
+          "id": "2612.25986",
+          "title": "EffectVLA: Grounding Action Representations through Effect Prediction",
+          "authors": [
+            "Menglin Zou",
+            "Zhirui Sun",
+            "Qin Wan",
+            "Xuetao Xing",
+            "Huaxia Xia"
+          ],
+          "date": "2026-12-16",
+          "year": 2026,
+          "scope": "core",
+          "category": "Policy Optimization",
+          "tags": [
+            "Imitation learning",
+            "Vision-language-action",
+            "Diffusion / flow policy",
+            "Bimanual coordination",
+            "Vision"
+          ],
+          "tldr": "EffectVLA trains an action model to predict how a demonstration changes visual features. On five simulated bimanual tasks with full randomization, interleaving the two hands’ actions and refining them in pairs raised mean success from 29.9% to 34.3% over a flat action vector.",
+          "tldr_zh": "EffectVLA 在训练时让模型预测示范动作前后的视觉特征差。在 5 项全随机化的双手仿真任务中，将双手动作交错排列再成对细化，平均成功率从使用扁平动作向量时的 29.9% 提高到 34.3%。",
+          "sensing": [
+            "RGB images",
+            "Optional proprioception"
+          ],
+          "hand": [
+            "Allegro Hand on Franka Panda (MuJoCo)"
+          ],
+          "task": [
+            "Six single-hand and five bimanual DexJoCo tasks"
+          ],
+          "method": [
+            "Action effect prediction with frozen DINOv2 features",
+            "Interleaved bimanual action decoding",
+            "Paired residual refinement"
+          ],
+          "notes_zh": "上述数字来自双手动作表示和细化模块的消融实验。评测限于仿真，不能将差值全部归因于效果预测目标。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.25986"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2612.25986v1",
+          "paraphrase": "第 3 至 4 节以图像、语言及可选本体状态生成动作。动作效果预测仅用于训练，部署输入未列出触觉。"
+        }
+      }
+    },
+    {
+      "key": "2612.26141|v1|2026-12-16T08:36:03+00:00|dexterous-v1",
+      "digest": "998552262be31fe1ad0dfa22c5afe597837b26e7e4af9b2440603a34b8a3b28c",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-18T03:26:17Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.26141",
+          "version": 1,
+          "title": "asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger",
+          "authors": [
+            "Jinqi Wei",
+            "Zhibin Li",
+            "Mohamad Halwani",
+            "Dunxing Zhang",
+            "Jia Pan",
+            "Fang Wan",
+            "Chaoyang Song"
+          ],
+          "published": "2026-12-16T08:36:03Z",
+          "updated": "2026-12-16T08:36:03Z",
+          "url": "https://arxiv.org/abs/2612.26141v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.26141v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "单指平台把参数化硬件设计与触觉策略实验结合，在实机定向翻转中比较了有无指面压力输入的表现。收录为触觉感知与表征的相关工作。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.26141v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "同一参数化设计可生成单指制造模型、可编辑 CAD 和仿真模型，支持触觉操作实验。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.26141v1",
+            "section": "IV-C, IV-F, V-A",
+            "paraphrase": "无关节单指装在六轴机械臂上。策略结合手腕图像、工具位姿、目标方向和指面 48×48 压力图，根据最近两次观测预测 15 步位姿指令。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.26141v1",
+            "section": "V-C–D, Table II",
+            "paraphrase": "表 II 报告首个随机种子在两档重量、四个方向下的实机测试。无指面压力时成功 74/138 次，加入指面压力后成功 90/140 次。"
+          }
+        ],
+        "paper": {
+          "id": "2612.26141",
+          "title": "asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger",
+          "authors": [
+            "Jinqi Wei",
+            "Zhibin Li",
+            "Mohamad Halwani",
+            "Dunxing Zhang",
+            "Jia Pan",
+            "Fang Wan",
+            "Chaoyang Song"
+          ],
+          "date": "2026-12-16",
+          "year": 2026,
+          "scope": "adjacent",
+          "category": "Tactile Sensing & Representation",
+          "tags": [
+            "Hardware / sensor",
+            "Tactile feedback",
+            "Vision",
+            "Proprioception",
+            "Imitation learning",
+            "Diffusion / flow policy",
+            "Teleoperation"
+          ],
+          "tldr": "asFinger generates fabrication and simulation models of a jointless robot finger from one design. In physical tests across four flip directions and two object weights, a diffusion policy succeeded in 90 of 140 attempts with fingertip pressure maps and 74 of 138 without them.",
+          "tldr_zh": "asFinger 用同一套参数生成无关节单指的制造模型和仿真模型。在覆盖四个方向、两档物体重量的实机翻转测试中，读取指面压力图的扩散策略成功 90/140 次，未读取压力图的策略成功 74/138 次。",
+          "sensing": [
+            "48 × 48 iontronic pressure array at 56 Hz",
+            "Wrist camera",
+            "Tool pose"
+          ],
+          "hand": [
+            "Jointless single finger on a six-axis desktop arm"
+          ],
+          "task": [
+            "Directional object flipping"
+          ],
+          "method": [
+            "Parametric CAD and MJCF generation",
+            "Teleoperated demonstrations",
+            "Diffusion policy with tactile input"
+          ],
+          "notes_zh": "实机结果来自首个训练种子。单指由机械臂带动，未评测多指抓取。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.26141"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": true,
+          "url": "https://arxiv.org/html/2612.26141v1",
+          "paraphrase": "第 IV-F 和 V 节中，实机扩散策略使用指面离子电子皮肤在线采集的压力图预测动作，桌垫的压力数据仅用于记录。"
+        }
+      }
+    },
+    {
+      "key": "2612.26550|v1|2026-12-16T13:22:50+00:00|dexterous-v1",
+      "digest": "15fedd089e0e16975dcd9e567186492d4ec69c9f51dd9b6373646d6655b3ed40",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-18T03:26:17Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.26550",
+          "version": 1,
+          "title": "TLS: Transitional Limit Surface Theory for Modeling Frictional Contact during Incipient Slip",
+          "authors": [
+            "Mingxuan Li",
+            "Tiemin Li",
+            "Yao Jiang"
+          ],
+          "published": "2026-12-16T13:22:50Z",
+          "updated": "2026-12-16T13:22:50Z",
+          "url": "https://arxiv.org/abs/2612.26550v1",
+          "primary_urls": [
+            "https://arxiv.org/pdf/2612.26550v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "论文用真实触觉测量验证局部滑移期间的摩擦极限估计，可用于理解夹持稳定性。实机采用开环提拉，归入触觉感知与表征。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.26550v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "过渡极限曲面描述接触从局部滑移发展到整体滑移时，摩擦力与力矩的边界如何变化。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.26550v1",
+            "section": "VII-A–B, pp. 12–13",
+            "paraphrase": "Franka Emika 机械臂搭载 DexHand 平行夹爪，以固定速度偏心提拉物体。两枚 Tac3D 传感器测量接触力、力矩及黏着和滑移区域。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.26550v1",
+            "section": "VII-E, Tables VI–VII, VIII, pp. 15–16",
+            "paraphrase": "4 个物体的 40 次抓取产生 80 组传感器序列。合并 4,950 个局部滑移观测后，椭球 TLS 对极限摩擦力的相对误差中位数为 10.3%，经典极限曲面为 28.6%。"
+          }
+        ],
+        "paper": {
+          "id": "2612.26550",
+          "title": "TLS: Transitional Limit Surface Theory for Modeling Frictional Contact during Incipient Slip",
+          "authors": [
+            "Mingxuan Li",
+            "Tiemin Li",
+            "Yao Jiang"
+          ],
+          "date": "2026-12-16",
+          "year": 2026,
+          "scope": "adjacent",
+          "category": "Tactile Sensing & Representation",
+          "tags": [
+            "Hardware / sensor"
+          ],
+          "tldr": "TLS uses partial slip at a soft contact to estimate the friction force limit before the object slips completely. Across 4,950 observations from 40 physical grasps, the ellipsoidal model had a median relative error of 10.3%, compared with 28.6% for the classical limit surface.",
+          "tldr_zh": "TLS 根据柔性接触面上的局部滑移，在物体整体滑动前估计极限摩擦力。将 40 次实机抓取中的 4,950 个观测点合并统计，椭球 TLS 的相对误差中位数为 10.3%，经典极限曲面模型为 28.6%。",
+          "sensing": [
+            "Two Tac3D optical tactile sensors",
+            "Contact forces and torques",
+            "Stick and slip areas"
+          ],
+          "hand": [
+            "DexHand parallel gripper on a Franka Emika arm"
+          ],
+          "task": [
+            "Eccentric lifting",
+            "Friction limit estimation during incipient slip"
+          ],
+          "method": [
+            "Transitional limit surfaces",
+            "Ellipsoidal friction model"
+          ],
+          "notes_zh": "模型假设柔性接触区域近似圆形且压力分布对称。提拉轨迹预先设定，未验证利用触觉闭环调节抓力。4,950 个观测点来自连续采样。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.26550"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/pdf/2612.26550v1",
+          "paraphrase": "第 VII、VIII 节说明机器人按预定轨迹开环提拉。传感器读数用于估计摩擦极限，控制器未据此调整抓握，闭环控制留待后续研究。"
+        }
+      }
     }
   ]
 }

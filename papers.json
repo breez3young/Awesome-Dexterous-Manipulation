@@ -1,6 +1,6 @@
 {
   "title": "Dexterous Manipulation",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "date_semantics": "First public arXiv submission, or journal publication for non-arXiv work. Revision dates are not release dates.",
   "coverage": "Curated literature: 44 unique works from 47 supplied BibTeX records, 2 requested additions, and 12 retained complementary seed papers. Adjacent datasets, general methods, and hardware are labeled separately.",
   "papers": [
@@ -19929,6 +19929,229 @@
         "https://arxiv.org/abs/2612.24999v1",
         "https://arxiv.org/html/2612.24999v1",
         "https://sage-physicalai.github.io/dexmanip_survey.github.io/"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.25982",
+      "title": "DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation",
+      "authors": [
+        "Xiangyu Chen",
+        "Chuhao Zhou",
+        "Jiaxiao Shi",
+        "Yuxuan Hu",
+        "Yue Yang",
+        "Jianfei Yang"
+      ],
+      "date": "2026-12-16",
+      "year": 2026,
+      "scope": "core",
+      "category": "Tactile Dexterous Manipulation",
+      "tags": [
+        "Imitation learning",
+        "Reinforcement learning",
+        "Diffusion / flow policy",
+        "Teleoperation",
+        "Sim-to-real",
+        "Dexterous grasping",
+        "Bimanual coordination",
+        "Tactile feedback",
+        "Vision",
+        "Proprioception",
+        "Dataset / benchmark"
+      ],
+      "tldr": "DextraVerse lets an operator guide both wrists and trigger grasp and release skills learned in simulation. A diffusion policy trained on 261 retained demonstrations used fingertip forces to place a cube in a basket in 5 of 20 physical trials.",
+      "tldr_zh": "DextraVerse 让操作者控制双腕，按需调用在仿真中学到的抓取和释放技能。研究团队用筛选后的 261 条示范训练扩散策略。策略执行时读取指尖力，在 20 次实机测试中有 5 次把方块放进篮子。",
+      "sensing": [
+        "Fingertip vision-based tactile sensors",
+        "RGB images",
+        "Proprioception"
+      ],
+      "hand": [
+        "Two 22-DoF Sharpa hands on Dexmate Vega"
+      ],
+      "task": [
+        "Bimanual manipulation",
+        "Cube placement in a basket"
+      ],
+      "method": [
+        "Shared-control teleoperation",
+        "Reinforcement learning for grasp and release",
+        "Diffusion policy"
+      ],
+      "notes_zh": "触觉消融实验在仿真中进行。实机结果只报告使用触觉的策略表现，无法据此单独估计触觉带来的增益。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.25982",
+        "project": "https://ntumars.github.io/DextraVerse/",
+        "dataset": "https://huggingface.co/datasets/ntumars/DextraVerse_OXT"
+      },
+      "arxiv_id": "2612.25982",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-16T06:25:52Z",
+      "source_url": "https://arxiv.org/abs/2612.25982v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.25982v1",
+        "https://arxiv.org/html/2612.25982v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.25986",
+      "title": "EffectVLA: Grounding Action Representations through Effect Prediction",
+      "authors": [
+        "Menglin Zou",
+        "Zhirui Sun",
+        "Qin Wan",
+        "Xuetao Xing",
+        "Huaxia Xia"
+      ],
+      "date": "2026-12-16",
+      "year": 2026,
+      "scope": "core",
+      "category": "Policy Optimization",
+      "tags": [
+        "Imitation learning",
+        "Vision-language-action",
+        "Diffusion / flow policy",
+        "Bimanual coordination",
+        "Vision"
+      ],
+      "tldr": "EffectVLA trains an action model to predict how a demonstration changes visual features. On five simulated bimanual tasks with full randomization, interleaving the two hands’ actions and refining them in pairs raised mean success from 29.9% to 34.3% over a flat action vector.",
+      "tldr_zh": "EffectVLA 在训练时让模型预测示范动作前后的视觉特征差。在 5 项全随机化的双手仿真任务中，将双手动作交错排列再成对细化，平均成功率从使用扁平动作向量时的 29.9% 提高到 34.3%。",
+      "sensing": [
+        "RGB images",
+        "Optional proprioception"
+      ],
+      "hand": [
+        "Allegro Hand on Franka Panda (MuJoCo)"
+      ],
+      "task": [
+        "Six single-hand and five bimanual DexJoCo tasks"
+      ],
+      "method": [
+        "Action effect prediction with frozen DINOv2 features",
+        "Interleaved bimanual action decoding",
+        "Paired residual refinement"
+      ],
+      "notes_zh": "上述数字来自双手动作表示和细化模块的消融实验。评测限于仿真，不能将差值全部归因于效果预测目标。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.25986"
+      },
+      "arxiv_id": "2612.25986",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-16T06:26:45Z",
+      "source_url": "https://arxiv.org/abs/2612.25986v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.25986v1",
+        "https://arxiv.org/html/2612.25986v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.26141",
+      "title": "asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger",
+      "authors": [
+        "Jinqi Wei",
+        "Zhibin Li",
+        "Mohamad Halwani",
+        "Dunxing Zhang",
+        "Jia Pan",
+        "Fang Wan",
+        "Chaoyang Song"
+      ],
+      "date": "2026-12-16",
+      "year": 2026,
+      "scope": "adjacent",
+      "category": "Tactile Sensing & Representation",
+      "tags": [
+        "Hardware / sensor",
+        "Tactile feedback",
+        "Vision",
+        "Proprioception",
+        "Imitation learning",
+        "Diffusion / flow policy",
+        "Teleoperation"
+      ],
+      "tldr": "asFinger generates fabrication and simulation models of a jointless robot finger from one design. In physical tests across four flip directions and two object weights, a diffusion policy succeeded in 90 of 140 attempts with fingertip pressure maps and 74 of 138 without them.",
+      "tldr_zh": "asFinger 用同一套参数生成无关节单指的制造模型和仿真模型。在覆盖四个方向、两档物体重量的实机翻转测试中，读取指面压力图的扩散策略成功 90/140 次，未读取压力图的策略成功 74/138 次。",
+      "sensing": [
+        "48 × 48 iontronic pressure array at 56 Hz",
+        "Wrist camera",
+        "Tool pose"
+      ],
+      "hand": [
+        "Jointless single finger on a six-axis desktop arm"
+      ],
+      "task": [
+        "Directional object flipping"
+      ],
+      "method": [
+        "Parametric CAD and MJCF generation",
+        "Teleoperated demonstrations",
+        "Diffusion policy with tactile input"
+      ],
+      "notes_zh": "实机结果来自首个训练种子。单指由机械臂带动，未评测多指抓取。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.26141"
+      },
+      "arxiv_id": "2612.26141",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-16T08:36:03Z",
+      "source_url": "https://arxiv.org/abs/2612.26141v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.26141v1",
+        "https://arxiv.org/html/2612.26141v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.26550",
+      "title": "TLS: Transitional Limit Surface Theory for Modeling Frictional Contact during Incipient Slip",
+      "authors": [
+        "Mingxuan Li",
+        "Tiemin Li",
+        "Yao Jiang"
+      ],
+      "date": "2026-12-16",
+      "year": 2026,
+      "scope": "adjacent",
+      "category": "Tactile Sensing & Representation",
+      "tags": [
+        "Hardware / sensor"
+      ],
+      "tldr": "TLS uses partial slip at a soft contact to estimate the friction force limit before the object slips completely. Across 4,950 observations from 40 physical grasps, the ellipsoidal model had a median relative error of 10.3%, compared with 28.6% for the classical limit surface.",
+      "tldr_zh": "TLS 根据柔性接触面上的局部滑移，在物体整体滑动前估计极限摩擦力。将 40 次实机抓取中的 4,950 个观测点合并统计，椭球 TLS 的相对误差中位数为 10.3%，经典极限曲面模型为 28.6%。",
+      "sensing": [
+        "Two Tac3D optical tactile sensors",
+        "Contact forces and torques",
+        "Stick and slip areas"
+      ],
+      "hand": [
+        "DexHand parallel gripper on a Franka Emika arm"
+      ],
+      "task": [
+        "Eccentric lifting",
+        "Friction limit estimation during incipient slip"
+      ],
+      "method": [
+        "Transitional limit surfaces",
+        "Ellipsoidal friction model"
+      ],
+      "notes_zh": "模型假设柔性接触区域近似圆形且压力分布对称。提拉轨迹预先设定，未验证利用触觉闭环调节抓力。4,950 个观测点来自连续采样。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.26550"
+      },
+      "arxiv_id": "2612.26550",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-16T13:22:50Z",
+      "source_url": "https://arxiv.org/abs/2612.26550v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.26550v1",
+        "https://arxiv.org/pdf/2612.26550v1"
       ],
       "summary_basis": "Codex review of arXiv fulltext (v1)",
       "date_kind": "First arXiv submission"
