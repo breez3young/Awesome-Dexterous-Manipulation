@@ -1,8 +1,264 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:38:51Z",
+  "updated_at": "2026-12-19T06:47:38Z",
   "rejected_ids": [],
   "items": [
+    {
+      "id": "2612.29351",
+      "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+      "authors": [
+        "Yan Huang",
+        "Linqing Zhong",
+        "Yang Zhao",
+        "Yingqiao Wang",
+        "Xinyue Zhang",
+        "Yuan Xu",
+        "Ziyu Xiong",
+        "Jing Wu",
+        "Renxue Wan",
+        "Bingcheng Peng",
+        "Aogelijiang Niyazi",
+        "Daizhen Lv",
+        "Lianjin Ye",
+        "Zhiwen Hou",
+        "Bowen Jiang",
+        "Kunyu Yu",
+        "Guanghui Ren",
+        "Xuan Hu",
+        "Zhikai Cai",
+        "Geng Xi",
+        "Wenbo Ding",
+        "Maoqing Yao"
+      ],
+      "published": "2026-12-17T18:38:59Z",
+      "updated": "2026-12-17T18:38:59Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.29351",
+        "pdf": "https://arxiv.org/pdf/2612.29351"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… transfer, few-shot adaptation, long-horizon execution, and dexterous manipulation. EgoCraft achieves 58.56% average success rate on RoboCasa365 and 87.08% on RoboCasa GR1 Tabletop, …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-18T07:00:01Z",
+      "last_seen": "2026-12-19T06:47:38Z"
+    },
+    {
+      "id": "2612.29333",
+      "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+      "authors": [
+        "Ziqian Wang",
+        "Haoyang Wu",
+        "Fan Yang",
+        "Dmitry Berenson"
+      ],
+      "published": "2026-12-17T18:31:24Z",
+      "updated": "2026-12-17T18:31:24Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.29333",
+        "pdf": "https://arxiv.org/pdf/2612.29333"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… of a task to control a dexterous hand without being queried at every control step? We introduce WISP (Weight-space Iterative Synthesis of …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-18T07:00:01Z",
+      "last_seen": "2026-12-19T06:47:38Z"
+    },
+    {
+      "id": "2612.28413",
+      "title": "MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos",
+      "authors": [
+        "Yiqing Wang",
+        "Congsheng Xu",
+        "Dongping Chen",
+        "Yi Yang",
+        "Ziheng Xi",
+        "Xiangcheng Liu",
+        "Wei Xiao",
+        "Mingzhe Ye",
+        "Wenchao Yue",
+        "Qi Zhang",
+        "Zhisheng Zheng",
+        "Haonan Wang",
+        "Xiaokang Yang",
+        "Zhijie Deng",
+        "Yao Mu"
+      ],
+      "published": "2026-12-17T11:09:48Z",
+      "updated": "2026-12-17T11:09:48Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.28413",
+        "pdf": "https://arxiv.org/pdf/2612.28413"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… video provides human demonstrations for learning dexterous manipulation at scale. As hands enter or leave the frame, partial visibility can bias 3D …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-18T07:00:01Z",
+      "last_seen": "2026-12-19T06:47:38Z"
+    },
+    {
+      "id": "2612.28344",
+      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+      "authors": [
+        "Wenhui Huang",
+        "Tianyu Li",
+        "Yuman Gao",
+        "Daoyuan Zhu",
+        "Jianfei Yang"
+      ],
+      "published": "2026-12-17T10:24:57Z",
+      "updated": "2026-12-17T10:24:57Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.28344",
+        "pdf": "https://arxiv.org/pdf/2612.28344"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… how far RUA can reach in dexterous manipulation across embodiments. A central challenge is that coordinating multiple fingers for stable manipulation requires …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-18T07:00:01Z",
+      "last_seen": "2026-12-19T06:47:38Z"
+    },
+    {
+      "id": "2612.28310",
+      "title": "PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models",
+      "authors": [
+        "Shengyuan Wang",
+        "Chunjia Zhu",
+        "Fengli Xu",
+        "Wei Wu",
+        "Chen Gao",
+        "Yong Li"
+      ],
+      "published": "2026-12-17T10:06:06Z",
+      "updated": "2026-12-17T10:06:06Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.28310",
+        "pdf": "https://arxiv.org/pdf/2612.28310"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… playing is a demanding test of dexterous manipulation. Reinforcement learning for this task typically trains a separate model-free policy for each piece …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-18T07:00:01Z",
+      "last_seen": "2026-12-19T06:47:38Z"
+    },
+    {
+      "id": "2612.24999",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "authors": [
+        "Yunsong Zhou",
+        "Kailin Li",
+        "Xiaosong Jia",
+        "Xuekun Jiang",
+        "Hangxu Liu",
+        "Chaojian Shi",
+        "Kaipeng Fang",
+        "Jinchuan Shi",
+        "Kaifeng Zhang",
+        "Yunzhe Pan",
+        "Guanqi He",
+        "Letian Wang",
+        "Jianyu Chen",
+        "Lixin Xu",
+        "Hongyang Li",
+        "Dong Wang",
+        "Lue Fan",
+        "Lixin Yang",
+        "Hongzi Zhu",
+        "Minyi Guo",
+        "Cewu Lu",
+        "Junchi Yan",
+        "Yugang Jiang",
+        "Zhaoxiang Zhang",
+        "Bin Zhao",
+        "Weinan Zhang"
+      ],
+      "published": "2026-12-15T18:01:01Z",
+      "updated": "2026-12-17T08:32:07Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.24999",
+        "pdf": "https://arxiv.org/pdf/2612.24999"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-16T12:46:38Z",
+      "last_seen": "2026-12-19T06:47:38Z"
+    },
+    {
+      "id": "2611.39288",
+      "title": "DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations",
+      "authors": [
+        "Han Yang",
+        "Jielin Wu",
+        "Liang Heng",
+        "Xiangrui Jiang",
+        "Siqiao Huang",
+        "Yide Liu",
+        "Guanqi He",
+        "Xiaohan Liu"
+      ],
+      "published": "2026-11-29T03:39:24Z",
+      "updated": "2026-12-17T08:22:24Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.39288",
+        "pdf": "https://arxiv.org/pdf/2611.39288"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… use diverse tools, seamlessly transitioning between in-hand manipulation skills such as rotation, translation, and regrasping. However, learning a dexterous manipulation policy that …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-01T17:56:40Z",
+      "last_seen": "2026-12-19T06:47:38Z"
+    },
     {
       "id": "2612.26550",
       "title": "TLS: Transitional Limit Surface Theory for Modeling Frictional Contact during Incipient Slip",
@@ -28,7 +284,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-17T07:38:51Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.24998",
@@ -62,7 +318,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-16T12:46:38Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.26141",
@@ -94,7 +350,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-17T07:38:51Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2506.06361",
@@ -125,7 +381,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-03T02:38:13Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.25986",
@@ -154,7 +410,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-17T07:38:51Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.25982",
@@ -185,58 +441,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-17T07:38:51Z",
-      "last_seen": "2026-12-17T07:38:51Z"
-    },
-    {
-      "id": "2612.24999",
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "authors": [
-        "Yunsong Zhou",
-        "Kailin Li",
-        "Xiaosong Jia",
-        "Xuekun Jiang",
-        "Hangxu Liu",
-        "Chaojian Shi",
-        "Kaipeng Fang",
-        "Jinchuan Shi",
-        "Kaifeng Zhang",
-        "Yunzhe Pan",
-        "Guanqi He",
-        "Xinyu Chen",
-        "Letian Wang",
-        "Jianyu Chen",
-        "Lixin Xu",
-        "Hongyang Li",
-        "Dong Wang",
-        "Lue Fan",
-        "Lixin Yang",
-        "Hongzi Zhu",
-        "Minyi Guo",
-        "Cewu Lu",
-        "Junchi Yan",
-        "Yugang Jiang",
-        "Zhaoxiang Zhang",
-        "Bin Zhao",
-        "Weinan Zhang"
-      ],
-      "published": "2026-12-15T18:01:01Z",
-      "updated": "2026-12-15T18:01:01Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.24999",
-        "pdf": "https://arxiv.org/pdf/2612.24999"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-12-16T12:46:38Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.10606",
@@ -271,7 +476,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.23888",
@@ -304,7 +509,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-16T12:46:38Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.23722",
@@ -334,7 +539,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-16T12:46:38Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.22931",
@@ -365,7 +570,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2608.20546",
@@ -400,7 +605,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.22349",
@@ -433,7 +638,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.22333",
@@ -462,7 +667,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.22294",
@@ -501,7 +706,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.21599",
@@ -530,7 +735,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.21537",
@@ -564,7 +769,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.20951",
@@ -596,7 +801,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.20185",
@@ -628,7 +833,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.19876",
@@ -654,7 +859,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2606.10244",
@@ -697,7 +902,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-25T02:11:22Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.19799",
@@ -729,7 +934,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.08770",
@@ -764,7 +969,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-08T12:13:42Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-19T06:47:38Z"
     },
     {
       "id": "2612.19531",
@@ -797,7 +1002,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-18T07:00:01Z"
     },
     {
       "id": "2606.27475",
@@ -826,7 +1031,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-14T16:11:21Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-18T07:00:01Z"
     },
     {
       "id": "2612.13359",
@@ -853,7 +1058,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-09T13:22:52Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-18T07:00:01Z"
     },
     {
       "id": "2612.18126",
@@ -886,7 +1091,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-14T16:11:21Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-18T07:00:01Z"
     },
     {
       "id": "2612.18062",
@@ -913,7 +1118,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-14T16:11:21Z",
-      "last_seen": "2026-12-17T07:38:51Z"
+      "last_seen": "2026-12-18T07:00:01Z"
     },
     {
       "id": "2612.17331",
@@ -2940,38 +3145,6 @@
         {
           "source": "abstract",
           "text": "… can accumulate reusable skills, but learning dexterous manipulation from scratch is costly. Egocentric human videos offer interaction priors whose transfer requires interactive …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-12-01T17:56:40Z",
-      "last_seen": "2026-12-05T09:38:11Z"
-    },
-    {
-      "id": "2611.39288",
-      "title": "DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations",
-      "authors": [
-        "Han Yang",
-        "Jielin Wu",
-        "Liang Heng",
-        "Xiangrui Jiang",
-        "Siqiao Huang",
-        "Yide Liu",
-        "Guanqi He",
-        "Xiaohan Liu"
-      ],
-      "published": "2026-11-29T03:39:24Z",
-      "updated": "2026-11-29T03:39:24Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2611.39288",
-        "pdf": "https://arxiv.org/pdf/2611.39288"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… use diverse tools, seamlessly transitioning between in-hand manipulation skills such as rotation, translation, and regrasping. However, learning a dexterous manipulation policy that …"
         }
       ],
       "review_status": "pending",

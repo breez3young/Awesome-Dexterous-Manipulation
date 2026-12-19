@@ -1,20 +1,162 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-12-17T07:38:51Z",
+  "last_checked_at": "2026-12-19T06:47:38Z",
   "lookback_days": 7,
-  "window_start": "2026-12-10T07:38:51Z",
+  "window_start": "2026-12-12T06:47:38Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 233,
-  "recent_match_count": 31,
-  "new_candidate_count": 4,
-  "updated_candidate_count": 2,
+  "candidate_count": 238,
+  "recent_match_count": 29,
+  "new_candidate_count": 0,
+  "updated_candidate_count": 0,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2612.29351",
+      "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+      "published": "2026-12-17T18:38:59Z",
+      "updated": "2026-12-17T18:38:59Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.29351",
+        "pdf": "https://arxiv.org/pdf/2612.29351"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… transfer, few-shot adaptation, long-horizon execution, and dexterous manipulation. EgoCraft achieves 58.56% average success rate on RoboCasa365 and 87.08% on RoboCasa GR1 Tabletop, …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.29333",
+      "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+      "published": "2026-12-17T18:31:24Z",
+      "updated": "2026-12-17T18:31:24Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.29333",
+        "pdf": "https://arxiv.org/pdf/2612.29333"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… of a task to control a dexterous hand without being queried at every control step? We introduce WISP (Weight-space Iterative Synthesis of …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.28413",
+      "title": "MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos",
+      "published": "2026-12-17T11:09:48Z",
+      "updated": "2026-12-17T11:09:48Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.28413",
+        "pdf": "https://arxiv.org/pdf/2612.28413"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… video provides human demonstrations for learning dexterous manipulation at scale. As hands enter or leave the frame, partial visibility can bias 3D …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.28344",
+      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+      "published": "2026-12-17T10:24:57Z",
+      "updated": "2026-12-17T10:24:57Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.28344",
+        "pdf": "https://arxiv.org/pdf/2612.28344"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… how far RUA can reach in dexterous manipulation across embodiments. A central challenge is that coordinating multiple fingers for stable manipulation requires …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.28310",
+      "title": "PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models",
+      "published": "2026-12-17T10:06:06Z",
+      "updated": "2026-12-17T10:06:06Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.28310",
+        "pdf": "https://arxiv.org/pdf/2612.28310"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… playing is a demanding test of dexterous manipulation. Reinforcement learning for this task typically trains a separate model-free policy for each piece …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.24999",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "published": "2026-12-15T18:01:01Z",
+      "updated": "2026-12-17T08:32:07Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.24999",
+        "pdf": "https://arxiv.org/pdf/2612.24999"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.39288",
+      "title": "DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations",
+      "published": "2026-11-29T03:39:24Z",
+      "updated": "2026-12-17T08:22:24Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.39288",
+        "pdf": "https://arxiv.org/pdf/2611.39288"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… use diverse tools, seamlessly transitioning between in-hand manipulation skills such as rotation, translation, and regrasping. However, learning a dexterous manipulation policy that …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2612.26550",
       "title": "TLS: Transitional Limit Surface Theory for Modeling Frictional Contact during Incipient Slip",
@@ -134,26 +276,6 @@
         {
           "source": "abstract",
           "text": "… learning algorithms offer complementary capabilities for dexterous manipulation, but fragmented implementations hinder their systematic investigation and integration. We present DextraVerse, a unified …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2612.24999",
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "published": "2026-12-15T18:01:01Z",
-      "updated": "2026-12-15T18:01:01Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.24999",
-        "pdf": "https://arxiv.org/pdf/2612.24999"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have …"
         }
       ],
       "review_status": "pending"
@@ -1799,26 +1921,6 @@
         {
           "source": "abstract",
           "text": "… can accumulate reusable skills, but learning dexterous manipulation from scratch is costly. Egocentric human videos offer interaction priors whose transfer requires interactive …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2611.39288",
-      "title": "DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations",
-      "published": "2026-11-29T03:39:24Z",
-      "updated": "2026-11-29T03:39:24Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2611.39288",
-        "pdf": "https://arxiv.org/pdf/2611.39288"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… use diverse tools, seamlessly transitioning between in-hand manipulation skills such as rotation, translation, and regrasping. However, learning a dexterous manipulation policy that …"
         }
       ],
       "review_status": "pending"

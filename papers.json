@@ -1,6 +1,6 @@
 {
   "title": "Dexterous Manipulation",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "date_semantics": "First public arXiv submission, or journal publication for non-arXiv work. Revision dates are not release dates.",
   "coverage": "Curated literature: 44 unique works from 47 supplied BibTeX records, 2 requested additions, and 12 retained complementary seed papers. Adjacent datasets, general methods, and hardware are labeled separately.",
   "papers": [
@@ -20152,6 +20152,315 @@
       "sources": [
         "https://arxiv.org/abs/2612.26550v1",
         "https://arxiv.org/pdf/2612.26550v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.28310",
+      "title": "PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models",
+      "authors": [
+        "Shengyuan Wang",
+        "Chunjia Zhu",
+        "Fengli Xu",
+        "Wei Wu",
+        "Chen Gao",
+        "Yong Li"
+      ],
+      "date": "2026-12-17",
+      "year": 2026,
+      "scope": "core",
+      "category": "Policy Optimization",
+      "tags": [
+        "Reinforcement learning",
+        "Bimanual coordination",
+        "Proprioception"
+      ],
+      "tldr": "PianoDream learns a model of how fingers and piano keys move across pieces. It optimizes the playing policy through short predictions and rewards fingers for preparing upcoming notes. In simulation, policies trained separately on 12 pieces averaged 0.785 frame F1, compared with 0.561 for DroQ.",
+      "tldr_zh": "PianoDream 学习不同曲目共用的手指与琴键动力学，用短期预测优化演奏策略，并奖励空闲手指提前就位。在 12 首曲目上分别训练策略后，仿真演奏的平均逐帧 F1 为 0.785，DroQ 为 0.561。",
+      "sensing": [
+        "Simulated hand joint and key positions and velocities",
+        "Simulated fingertip positions"
+      ],
+      "hand": [
+        "Two simulated five-finger hands"
+      ],
+      "task": [
+        "Bimanual piano playing",
+        "Zero-shot performance on held-out scores"
+      ],
+      "method": [
+        "Differentiable dynamics model",
+        "Short-horizon policy gradients",
+        "Fingering-based reward shaping"
+      ],
+      "notes_zh": "使用仿真器状态和人工标注的指法。另一个多曲策略在 10 首未见曲目上的零样本逐帧 F1 为 0.516。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.28310"
+      },
+      "arxiv_id": "2612.28310",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-17T10:06:06Z",
+      "source_url": "https://arxiv.org/abs/2612.28310v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.28310v1",
+        "https://arxiv.org/html/2612.28310v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.28344",
+      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+      "authors": [
+        "Wenhui Huang",
+        "Tianyu Li",
+        "Yuman Gao",
+        "Daoyuan Zhu",
+        "Jianfei Yang"
+      ],
+      "date": "2026-12-17",
+      "year": 2026,
+      "scope": "core",
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "Cross-embodiment",
+        "Dexterous grasping",
+        "Bimanual coordination",
+        "Tool use",
+        "Vision",
+        "Proprioception"
+      ],
+      "tldr": "GrimoDex reuses control routines across hands while searching for grasps that fit each hand’s geometry. The resulting programs run without a language model at test time. They averaged 80.3% success across 26 simulated bimanual tasks and 12 arm–hand configurations in Bench2Dex.",
+      "tldr_zh": "GrimoDex 在不同机械手之间复用控制程序，再根据各只手的几何结构重新寻找抓法。测试时程序独立运行，无需调用语言模型。在 Bench2Dex 的 26 项双手仿真任务、12 种臂手组合上，平均成功率为 80.3%。",
+      "sensing": [
+        "Simulated RGB-D cameras",
+        "Simulated tactile pads",
+        "Proprioception"
+      ],
+      "hand": [
+        "12 simulated arm–hand configurations in Bench2Dex"
+      ],
+      "task": [
+        "Bimanual manipulation",
+        "Jigsaw assembly",
+        "Hammer manipulation"
+      ],
+      "method": [
+        "Code as policy",
+        "Embodiment-specific grasp search",
+        "Cross-task skill reuse"
+      ],
+      "notes_zh": "拼图程序会检查仿真触觉垫和手指位置。论文尚未报告实机触觉控制。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.28344",
+        "project": "https://oscarhuangwind.github.io/GrimoDex/"
+      },
+      "arxiv_id": "2612.28344",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-17T10:24:57Z",
+      "source_url": "https://arxiv.org/abs/2612.28344v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.28344v1",
+        "https://arxiv.org/html/2612.28344v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.28413",
+      "title": "MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos",
+      "authors": [
+        "Yiqing Wang",
+        "Congsheng Xu",
+        "Dongping Chen",
+        "Yi Yang",
+        "Ziheng Xi",
+        "Xiangcheng Liu",
+        "Wei Xiao",
+        "Mingzhe Ye",
+        "Wenchao Yue",
+        "Qi Zhang",
+        "Zhisheng Zheng",
+        "Haonan Wang",
+        "Xiaokang Yang",
+        "Zhijie Deng",
+        "Yao Mu"
+      ],
+      "date": "2026-12-17",
+      "year": 2026,
+      "scope": "adjacent",
+      "category": "Hand–Object Interaction",
+      "tags": [
+        "Vision"
+      ],
+      "tldr": "MetHoR estimates 3D hand motion from first-person video as fingers leave the frame. It trains on paired crops and fills gaps with a motion model. On 46 held-out H2O clips with ground-truth right-hand tracks, mean world-space joint error was 15.7 mm, compared with 37.4 mm for HaWoR.",
+      "tldr_zh": "MetHoR 利用成对裁剪和轨迹补全，从第一视角视频恢复手指进出画面时的三维运动。在未参与训练的 46 段 H2O 视频中，给定右手真值跟踪轨迹后，世界坐标系下的平均关节位置误差为 15.7 毫米，HaWoR 为 37.4 毫米。",
+      "sensing": [
+        "Monocular egocentric video",
+        "Camera intrinsics"
+      ],
+      "hand": [
+        "Human hands"
+      ],
+      "task": [
+        "Metric 3D hand reconstruction",
+        "Hand trajectory completion"
+      ],
+      "method": [
+        "TwinBox crop supervision",
+        "Foreground-masked visual odometry",
+        "CaliFlow trajectory refinement"
+      ],
+      "notes_zh": "该指标基于已标注的跟踪轨迹。世界坐标重建需要离线视觉里程计，论文未验证下游机器人操作成功率。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.28413",
+        "project": "https://yeezie6.github.io/methor/"
+      },
+      "arxiv_id": "2612.28413",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-17T11:09:48Z",
+      "source_url": "https://arxiv.org/abs/2612.28413v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.28413v1",
+        "https://arxiv.org/html/2612.28413v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.29333",
+      "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+      "authors": [
+        "Ziqian Wang",
+        "Haoyang Wu",
+        "Fan Yang",
+        "Dmitry Berenson"
+      ],
+      "date": "2026-12-17",
+      "year": 2026,
+      "scope": "core",
+      "category": "Tactile Dexterous Manipulation",
+      "tags": [
+        "Tactile feedback",
+        "Proprioception",
+        "In-hand manipulation",
+        "Tool use"
+      ],
+      "tldr": "WISP uses a vision-language model to revise a small controller between trials. During each trial, the controller responds to joint states and fingertip forces. Developing a policy took 2 to 13 rollouts per hardware task. Three of six policies succeeded in all 30 evaluation trials each.",
+      "tldr_zh": "WISP 让视觉语言模型在试运行之间改写小型控制网络，执行时由网络根据关节状态和指尖接触力控制灵巧手。六项实机任务各用 2 至 13 次试运行得到策略，其中三项在随后各 30 次测试中全部成功。",
+      "sensing": [
+        "Joint state",
+        "Fingertip contact force sensors",
+        "Side camera for between-trial review"
+      ],
+      "hand": [
+        "Four-finger robotic hand"
+      ],
+      "task": [
+        "In-hand object rotation",
+        "Screwdriver alignment and turning",
+        "Nut threading",
+        "Bottle cap removal"
+      ],
+      "method": [
+        "Vision-language model synthesis of network weights",
+        "Between-rollout policy revision",
+        "Closed-loop neural control"
+      ],
+      "notes_zh": "任务间表现差异较大。螺丝刀对准成功 11/30 次，旋拧成功 26/30 次，转管成功 17/30 次。侧视相机图像用于回合间修订。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.29333"
+      },
+      "arxiv_id": "2612.29333",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-17T18:31:24Z",
+      "source_url": "https://arxiv.org/abs/2612.29333v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.29333v1",
+        "https://arxiv.org/html/2612.29333v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.29351",
+      "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+      "authors": [
+        "Yan Huang",
+        "Linqing Zhong",
+        "Yang Zhao",
+        "Yingqiao Wang",
+        "Xinyue Zhang",
+        "Yuan Xu",
+        "Ziyu Xiong",
+        "Jing Wu",
+        "Renxue Wan",
+        "Bingcheng Peng",
+        "Aogelijiang Niyazi",
+        "Daizhen Lv",
+        "Lianjin Ye",
+        "Zhiwen Hou",
+        "Bowen Jiang",
+        "Kunyu Yu",
+        "Guanghui Ren",
+        "Xuan Hu",
+        "Zhikai Cai",
+        "Geng Xi",
+        "Wenbo Ding",
+        "Maoqing Yao"
+      ],
+      "date": "2026-12-17",
+      "year": 2026,
+      "scope": "core",
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "Vision-language-action",
+        "Foundation policy",
+        "Diffusion / flow policy",
+        "Human motion transfer",
+        "Cross-embodiment",
+        "Imitation learning",
+        "Vision",
+        "Proprioception",
+        "Bimanual coordination",
+        "Tool use",
+        "Long-horizon tasks"
+      ],
+      "tldr": "EgoCraft learns wrist motion from first-person human video and finger control from robot demonstrations. With equal post-training steps, it completed 71.3% of trials across six physical tasks with WUJI hands, compared with 31.3% for π0.5.",
+      "tldr_zh": "EgoCraft 从人类第一视角视频学习腕部运动，用机器人示范学习手指控制。在后训练步数相同的条件下，配备 WUJI 灵巧手的 G02 在六项实机任务中的完整成功率为 71.3%，π0.5 为 31.3%。",
+      "sensing": [
+        "Head camera",
+        "Optional wrist cameras",
+        "Proprioception"
+      ],
+      "hand": [
+        "20-DoF WUJI Hand and WUJI Hand 2 on AgiBot G02"
+      ],
+      "task": [
+        "Bowl stacking",
+        "Whiteboard wiping",
+        "Trash collection and sweeping",
+        "Long-horizon manipulation"
+      ],
+      "method": [
+        "Shared wrist action representation",
+        "Flow matching for action and visual prediction",
+        "Embodied visual question answering"
+      ],
+      "notes_zh": "图 17 统计六项灵巧手任务，每种模型每项测试 25 次。长时序任务另用平行夹爪评测。作者名单和拼写遵循 arXiv v1。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.29351",
+        "project": "https://egocraft-research.github.io/",
+        "code": "https://github.com/AgibotTech/EgoCraft"
+      },
+      "arxiv_id": "2612.29351",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-17T18:38:59Z",
+      "source_url": "https://arxiv.org/abs/2612.29351v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.29351v1",
+        "https://arxiv.org/html/2612.29351v1"
       ],
       "summary_basis": "Codex review of arXiv fulltext (v1)",
       "date_kind": "First arXiv submission"
