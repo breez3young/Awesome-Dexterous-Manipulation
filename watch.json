@@ -1,20 +1,163 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-12-19T06:47:38Z",
+  "last_checked_at": "2026-12-21T07:42:59Z",
   "lookback_days": 7,
-  "window_start": "2026-12-12T06:47:38Z",
+  "window_start": "2026-12-14T07:42:59Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 238,
-  "recent_match_count": 29,
-  "new_candidate_count": 0,
+  "candidate_count": 245,
+  "recent_match_count": 28,
+  "new_candidate_count": 7,
   "updated_candidate_count": 0,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2612.30622",
+      "title": "TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control",
+      "published": "2026-12-18T12:30:04Z",
+      "updated": "2026-12-18T12:30:04Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.30622",
+        "pdf": "https://arxiv.org/pdf/2612.30622"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… precision. However, extending this success to dexterous hand-object tracking remains challenging due to its inherently contact-rich dynamics. Even subtle changes in finger …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2609.24507",
+      "title": "TACIT: Tactile Contact Supervision for Spatial Attention in Dexterous Manipulation",
+      "published": "2026-09-21T12:47:16Z",
+      "updated": "2026-12-18T07:54:11Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.24507",
+        "pdf": "https://arxiv.org/pdf/2609.24507"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "title",
+          "text": "… Contact Supervision for Spatial Attention in Dexterous Manipulation"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.30212",
+      "title": "UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation",
+      "published": "2026-12-18T07:26:56Z",
+      "updated": "2026-12-18T07:26:56Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.30212",
+        "pdf": "https://arxiv.org/pdf/2612.30212"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Transferring human dexterous manipulation to diverse robot hands is challenging because each morphology needs distinct joint trajectories for the same interaction. Departing …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.30207",
+      "title": "Dexterous In-Hand Reorientation via Proprioceptive World Action Model",
+      "published": "2026-12-18T07:23:49Z",
+      "updated": "2026-12-18T07:23:49Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.30207",
+        "pdf": "https://arxiv.org/pdf/2612.30207"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… axes further increases the complexity of dexterous manipulation. Meanwhile, obtaining reliable object poses remains challenging in real-world scenarios. Vision-based pose estimation approaches …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2609.19666",
+      "title": "Towards High-DoF Dexterous Manipulation through VLA Post-Training",
+      "published": "2026-09-17T04:12:21Z",
+      "updated": "2026-12-18T06:53:24Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.19666",
+        "pdf": "https://arxiv.org/pdf/2609.19666"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… VLA foundation models to reliable real-world dexterous manipulation."
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.30130",
+      "title": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
+      "published": "2026-12-18T06:23:17Z",
+      "updated": "2026-12-18T06:23:17Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.30130",
+        "pdf": "https://arxiv.org/pdf/2612.30130"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… for them, least of all for dexterous manipulation. A dexterous hand appears as a list of separate joint sliders, so an agent …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.29869",
+      "title": "DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs",
+      "published": "2026-12-18T01:48:24Z",
+      "updated": "2026-12-18T01:48:24Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.29869",
+        "pdf": "https://arxiv.org/pdf/2612.29869"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Dexterous manipulation requires coordinating arm transport, wrist rotation, and finger articulation through contact, where minor pre-contact errors often cause grasp misses or …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2612.29351",
       "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",

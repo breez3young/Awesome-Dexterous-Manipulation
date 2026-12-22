@@ -1,6 +1,6 @@
 {
   "title": "Dexterous Manipulation",
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "date_semantics": "First public arXiv submission, or journal publication for non-arXiv work. Revision dates are not release dates.",
   "coverage": "Curated literature: 44 unique works from 47 supplied BibTeX records, 2 requested additions, and 12 retained complementary seed papers. Adjacent datasets, general methods, and hardware are labeled separately.",
   "papers": [
@@ -20461,6 +20461,408 @@
       "sources": [
         "https://arxiv.org/abs/2612.29351v1",
         "https://arxiv.org/html/2612.29351v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2609.19666",
+      "title": "Towards High-DoF Dexterous Manipulation through VLA Post-Training",
+      "authors": [
+        "Junlei Zhu",
+        "Shenzhe Yao",
+        "Chaogui Huang",
+        "Wenkai Zhu",
+        "Jingwei Peng",
+        "Guanqi He",
+        "Sören Schwertfeger",
+        "Jiahao Chen",
+        "Yide Liu"
+      ],
+      "date": "2026-09-17",
+      "year": 2026,
+      "scope": "core",
+      "category": "Policy Optimization",
+      "tags": [
+        "Imitation learning",
+        "Reinforcement learning",
+        "Vision-language-action",
+        "Diffusion / flow policy",
+        "Teleoperation",
+        "Human-in-the-loop",
+        "Dexterous grasping",
+        "In-hand manipulation",
+        "Bimanual coordination",
+        "Tool use",
+        "Vision",
+        "Proprioception"
+      ],
+      "tldr": "A learned codec compresses 20 commands per hand into nine dimensions. Human corrections or residual reinforcement learning then adapt π0.5 to each task. The two Wuji hands completed all 20 physical trials on each of five tasks with the same marker.",
+      "tldr_zh": "研究团队将每只手的 20 维指令压缩到 9 维，再按任务用人工纠正或残差强化学习微调 π0.5。两只 Wuji 手围绕同一支记号笔完成五项实机任务，每项 20 次均成功。",
+      "sensing": [
+        "Head and wrist RGB cameras",
+        "Proprioception"
+      ],
+      "hand": [
+        "Two 20-DoF Wuji hands on two 7-DoF Tianji arms"
+      ],
+      "task": [
+        "Marker pickup",
+        "Handover",
+        "In-hand rotation",
+        "Uncapping",
+        "Writing"
+      ],
+      "method": [
+        "Hand action codec",
+        "Supervised fine-tuning of π0.5",
+        "DAgger with human corrections",
+        "Latent residual TD3"
+      ],
+      "notes_zh": "仅传递和手内旋转采用残差强化学习。五项任务分别评测，结果不能推及未见物体或五步连续操作。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.19666",
+        "project": "https://wuji.tech/blog/post-training-0/"
+      },
+      "arxiv_id": "2609.19666",
+      "arxiv_version": 2,
+      "arxiv_updated": "2026-12-18T06:53:24Z",
+      "source_url": "https://arxiv.org/abs/2609.19666v2",
+      "sources": [
+        "https://arxiv.org/abs/2609.19666v2",
+        "https://arxiv.org/html/2609.19666v2"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v2)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2609.24507",
+      "title": "TACIT: Tactile Contact Supervision for Spatial Attention in Dexterous Manipulation",
+      "authors": [
+        "Yanhou Lai",
+        "Fucai Zhu",
+        "Ruiqiang Wang",
+        "Koichi Hashimoto"
+      ],
+      "date": "2026-09-21",
+      "year": 2026,
+      "scope": "core",
+      "category": "Tactile Dexterous Manipulation",
+      "tags": [
+        "Tactile feedback",
+        "Imitation learning",
+        "Diffusion / flow policy",
+        "Teleoperation",
+        "Vision",
+        "Proprioception",
+        "Dexterous grasping"
+      ],
+      "tldr": "TACIT uses later fingertip contacts in demonstrations to guide visual attention in earlier frames. Its diffusion policy also reads touch during execution. With ten demonstrations per task, the robot succeeded in 20 of 30 ball placements and 22 of 30 peg insertions.",
+      "tldr_zh": "TACIT 用示范中后续的指尖接触位置引导策略关注较早画面中的操作区域。实机执行时，扩散策略持续读取触觉。每项使用 10 条示范后，放球成功 20/30 次，插销成功 22/30 次。",
+      "sensing": [
+        "RealSense D455",
+        "Three 9DTact fingertip sensors",
+        "Proprioception"
+      ],
+      "hand": [
+        "LEAP Hand on Franka FR3"
+      ],
+      "task": [
+        "Ball placement",
+        "Peg insertion"
+      ],
+      "method": [
+        "Contact-supervised spatial attention",
+        "Visuotactile point cloud fusion",
+        "Diffusion policy"
+      ],
+      "notes_zh": "实机测试覆盖五个示范区域。训练用的注意力监督目标在推理时移除，三枚指尖传感器仍提供观测。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.24507",
+        "project": "https://laiyanhou.github.io/TACIT-website/"
+      },
+      "arxiv_id": "2609.24507",
+      "arxiv_version": 2,
+      "arxiv_updated": "2026-12-18T07:54:11Z",
+      "source_url": "https://arxiv.org/abs/2609.24507v2",
+      "sources": [
+        "https://arxiv.org/abs/2609.24507v2",
+        "https://arxiv.org/html/2609.24507v2"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v2)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.29869",
+      "title": "DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs",
+      "authors": [
+        "Zhibo Zhang",
+        "Dongming Han",
+        "Changhong He",
+        "Jiahao Xie",
+        "Si Liu",
+        "Huaxia Xia",
+        "Xuetao Xing"
+      ],
+      "date": "2026-12-18",
+      "year": 2026,
+      "scope": "core",
+      "category": "Policy Optimization",
+      "tags": [
+        "Imitation learning",
+        "Vision-language-action",
+        "Diffusion / flow policy",
+        "Bimanual coordination",
+        "Tool use",
+        "Vision",
+        "Proprioception",
+        "Cross-embodiment"
+      ],
+      "tldr": "DexPrism uses future images and object states from demonstrations to teach a policy to anticipate motion and correct its actions. Across 11 simulated DexJoCo tasks with randomized object positions and table heights, mean success rose from 52.0% for π0.5 to 62.6%.",
+      "tldr_zh": "DexPrism 利用示范中的后续画面和物体状态，训练策略预测运动并修正动作。在随机改变物体位置和桌面高度的 11 项 DexJoCo 仿真任务中，平均成功率从 π0.5 的 52.0% 提高到 62.6%。",
+      "sensing": [
+        "RGB vision",
+        "Proprioception"
+      ],
+      "hand": [
+        "LinkerHand L20",
+        "LinkerHand O6"
+      ],
+      "task": [
+        "Single-arm and bimanual DexJoCo tasks",
+        "Tool use"
+      ],
+      "method": [
+        "Latent motion anticipation",
+        "Flow velocity correction",
+        "Privileged supervision during training"
+      ],
+      "notes_zh": "每项仿真任务评测三组，每组 50 次。两种手型分别训练，未验证实机部署或跨手型零样本迁移。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.29869"
+      },
+      "arxiv_id": "2612.29869",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-18T01:48:24Z",
+      "source_url": "https://arxiv.org/abs/2612.29869v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.29869v1",
+        "https://arxiv.org/html/2612.29869v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.30130",
+      "title": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
+      "authors": [
+        "Haoyu Zhao",
+        "Xudong Wang",
+        "Feibo Duan",
+        "Weiguang Zhao",
+        "Chen Gao",
+        "Jianshu Zhou",
+        "Shuicheng Yan"
+      ],
+      "date": "2026-12-18",
+      "year": 2026,
+      "scope": "core",
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "In-hand manipulation",
+        "Proprioception"
+      ],
+      "tldr": "DexSkydive translates text commands into joint trajectories and corrects them at 50 Hz using hand and pen states. In MuJoCo, an agent spun a pen with the Wuji Hand 2 in all 20 trials using the curve model and in none of 20 trials when drawing the curve directly.",
+      "tldr_zh": "DexSkydive 把文字指令转为关节运动曲线，再根据手指和笔的状态以 50 Hz 修正动作。在 MuJoCo 中，智能体通过曲线模型控制 Wuji Hand 2 转笔，20 次全部成功，直接绘制曲线时 20 次均未成功。",
+      "sensing": [
+        "Simulated joint positions and velocities",
+        "Simulated pen shaft state"
+      ],
+      "hand": [
+        "Wuji Hand 2 (simulation)",
+        "Allegro Hand (gesture simulation only)"
+      ],
+      "task": [
+        "Pen spinning",
+        "Gesture control"
+      ],
+      "method": [
+        "Curve dynamics model",
+        "Semantic command interface",
+        "Frozen residual controller"
+      ],
+      "notes_zh": "转笔测试均在仿真中进行。Allegro Hand 的示例仅为手势控制。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.30130"
+      },
+      "arxiv_id": "2612.30130",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-18T06:23:17Z",
+      "source_url": "https://arxiv.org/abs/2612.30130v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.30130v1",
+        "https://arxiv.org/html/2612.30130v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.30207",
+      "title": "Dexterous In-Hand Reorientation via Proprioceptive World Action Model",
+      "authors": [
+        "Zitong Feng",
+        "Jiayi Chen",
+        "Jiangran Lyu",
+        "Li Yi",
+        "He Wang"
+      ],
+      "date": "2026-12-18",
+      "year": 2026,
+      "scope": "core",
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "Reinforcement learning",
+        "Sim-to-real",
+        "In-hand manipulation",
+        "Proprioception"
+      ],
+      "tldr": "PWAM estimates object rotation from joint and action histories so one policy can reorient objects about three axes. A Sharpa hand averaged 89.90% success on four unseen objects in simulation. Hardware demonstrations used proprioception alone on six objects.",
+      "tldr_zh": "PWAM 根据关节与动作历史估计物体旋转，让同一策略控制三个转轴。Sharpa 手在四个未见物体上的仿真平均成功率为 89.90%。实机另展示了仅凭本体感知操作六个物体。",
+      "sensing": [
+        "Proprioception"
+      ],
+      "hand": [
+        "22-DoF five-finger Sharpa hand"
+      ],
+      "task": [
+        "Three-axis in-hand reorientation"
+      ],
+      "method": [
+        "Proximal policy optimization",
+        "ProprioAdapt",
+        "Prediction of rotation increments and joint motion"
+      ],
+      "notes_zh": "定量结果来自 Isaac Gym。六个实物的演示只提供定性证据。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.30207"
+      },
+      "arxiv_id": "2612.30207",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-18T07:23:49Z",
+      "source_url": "https://arxiv.org/abs/2612.30207v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.30207v1",
+        "https://arxiv.org/html/2612.30207v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.30212",
+      "title": "UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation",
+      "authors": [
+        "Zixun Jiao",
+        "Tianqi Shen",
+        "Fuqing Duan",
+        "Ning An"
+      ],
+      "date": "2026-12-18",
+      "year": 2026,
+      "scope": "core",
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "Human motion transfer",
+        "Retargeting",
+        "Cross-embodiment",
+        "Diffusion / flow policy",
+        "Dexterous grasping",
+        "Vision"
+      ],
+      "tldr": "UniHand2Rob uses object motion and changing contact regions to generate joint trajectories for different robot hands. It averaged 68.89% success across six hand designs in SAPIEN, with 30 trials each. A physical Unitree G1 with an Inspire hand demonstrated grasping and lifting three objects.",
+      "tldr_zh": "UniHand2Rob 根据物体运动和接触区域的变化为不同机械手生成关节轨迹。SAPIEN 仿真中，六种手型各测试 30 条轨迹，平均成功率为 68.89%。搭载 Inspire 手的 Unitree G1 另演示了抓起三种实物。",
+      "sensing": [
+        "Initial RGB image for object reconstruction"
+      ],
+      "hand": [
+        "Inspire hand on Unitree G1",
+        "Six simulated robot hand designs"
+      ],
+      "task": [
+        "Cross-morphology hand motion transfer",
+        "Grasping and lifting"
+      ],
+      "method": [
+        "Shared interaction latent space",
+        "Contact-proposal guided flow",
+        "Hand-specific RobotVAE decoders"
+      ],
+      "notes_zh": "实机通过 SAM 3D 处理首帧图像。接触区域由几何信息推导，实机演示未报告成功率。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.30212"
+      },
+      "arxiv_id": "2612.30212",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-18T07:26:56Z",
+      "source_url": "https://arxiv.org/abs/2612.30212v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.30212v1",
+        "https://arxiv.org/html/2612.30212v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.30622",
+      "title": "TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control",
+      "authors": [
+        "Zhaoyang Liu",
+        "Shutong Ding",
+        "Panxin Tao",
+        "Yimiao Zhou",
+        "Jingya Wang",
+        "Ye Shi"
+      ],
+      "date": "2026-12-18",
+      "year": 2026,
+      "scope": "core",
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "Reinforcement learning",
+        "Sim-to-real",
+        "In-hand manipulation",
+        "Vision",
+        "Proprioception"
+      ],
+      "tldr": "TacMimic trains a world model to predict motion and contact forces across 21 hand regions. Across 17 simulated pen starts, mean center and axis errors fell by 52.5% and 39.9% relative to SuperMimic. A Wuji Hand 2 completed 23 consecutive rotations in one physical trial using vision and proprioception.",
+      "tldr_zh": "TacMimic 用手部 21 个区域的模拟接触力训练世界模型预测运动与接触。在 17 种转笔初始条件下，笔中心和轴向的仿真平均误差比 SuperMimic 分别降低 52.5% 和 39.9%。实机仅用视觉和本体感知，单次连续转笔 23 圈。",
+      "sensing": [
+        "ZED 2i camera with AprilTags",
+        "Proprioception"
+      ],
+      "hand": [
+        "Gloved right Wuji Hand 2"
+      ],
+      "task": [
+        "Pen spinning",
+        "Hand-object trajectory tracking"
+      ],
+      "method": [
+        "Structured contact force encoding during training",
+        "Differentiable world model",
+        "Model-based reinforcement learning",
+        "Residual control"
+      ],
+      "notes_zh": "实机每个策略仅测试一次，连续旋转圈数无法衡量重复成功率。部署时不使用触觉或世界模型。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.30622"
+      },
+      "arxiv_id": "2612.30622",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-18T12:30:04Z",
+      "source_url": "https://arxiv.org/abs/2612.30622v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.30622v1",
+        "https://arxiv.org/html/2612.30622v1"
       ],
       "summary_basis": "Codex review of arXiv fulltext (v1)",
       "date_kind": "First arXiv submission"
