@@ -1,6 +1,6 @@
 {
   "title": "Dexterous Manipulation",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "date_semantics": "First public arXiv submission, or journal publication for non-arXiv work. Revision dates are not release dates.",
   "coverage": "Curated literature: 44 unique works from 47 supplied BibTeX records, 2 requested additions, and 12 retained complementary seed papers. Adjacent datasets, general methods, and hardware are labeled separately.",
   "papers": [
@@ -20863,6 +20863,345 @@
       "sources": [
         "https://arxiv.org/abs/2612.30622v1",
         "https://arxiv.org/html/2612.30622v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2606.17511",
+      "title": "MagicSim: A Path to Infinite Data for Embodied AI",
+      "authors": [
+        "Haoran Lu",
+        "Songling Liu",
+        "Mutian Shen",
+        "Yu Xiao",
+        "Yiqi Lyu",
+        "Yihao Tao",
+        "Yanxin Peng",
+        "Shuyang Yu",
+        "Shang Wu",
+        "Chuye Hong",
+        "Guo Ye",
+        "Yue Chen",
+        "Jianshu Zhang",
+        "Ruihai Wu",
+        "Wei Zhan",
+        "Zhaoran Wang",
+        "Han Liu"
+      ],
+      "date": "2026-06-16",
+      "year": 2026,
+      "scope": "adjacent",
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "Dataset / benchmark",
+        "Cross-embodiment",
+        "In-hand manipulation",
+        "Bimanual coordination",
+        "Tool use",
+        "Long-horizon tasks",
+        "Vision",
+        "Proprioception"
+      ],
+      "tldr": "MagicSim plans and verifies simulated robot trajectories without human demonstrations. Dexterous examples include turning a cylinder, flipping a remote and regrasping an object for insertion. The paper measures simulation throughput but gives no success rates for these hand tasks.",
+      "tldr_zh": "MagicSim 无需人工示范即可在仿真中规划并验证机器人轨迹。灵巧手示例包括转动圆柱、翻转遥控器和换抓后插入。论文测量了仿真吞吐量，未报告这些灵巧手任务的成功率。",
+      "sensing": [
+        "Simulated RGB-D",
+        "Simulated joint states",
+        "Optional synthetic tactile images and force maps"
+      ],
+      "hand": [
+        "Sharpa Wave (simulation)",
+        "Wuji Hand (simulation)"
+      ],
+      "task": [
+        "In-hand rotation",
+        "Regrasping and insertion",
+        "Simulated demonstration generation"
+      ],
+      "method": [
+        "Robot-specific motion planning",
+        "Reusable manipulation skills",
+        "Asynchronous trajectory verification"
+      ],
+      "notes_zh": "可选的模拟触觉信号用于记录训练数据。项目页论文链接指向同一 arXiv 编号的 v2，本条审核依据为 v3。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.17511",
+        "project": "https://magicsim.ai/"
+      },
+      "arxiv_id": "2606.17511",
+      "arxiv_version": 3,
+      "arxiv_updated": "2026-12-19T14:12:24Z",
+      "source_url": "https://arxiv.org/abs/2606.17511v3",
+      "sources": [
+        "https://arxiv.org/abs/2606.17511v3",
+        "https://arxiv.org/html/2606.17511v3"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v3)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2606.31037",
+      "title": "Labimus: A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratories",
+      "authors": [
+        "Yuhan Wu",
+        "Yan Xia",
+        "Zhao Jin",
+        "Tao Li",
+        "Yuheng Zhang",
+        "Zhen Zhao",
+        "Pei Ren",
+        "Rui Jian",
+        "Huirong Cai",
+        "Yanyu Nie",
+        "Enwen Hu",
+        "Haowen Wang",
+        "Wuyang Zhang",
+        "Xiaobo Li",
+        "Yanyong Zhang",
+        "Jian Tang",
+        "Zhengping Che"
+      ],
+      "date": "2026-06-30",
+      "year": 2026,
+      "scope": "core",
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "Dataset / benchmark",
+        "Teleoperation",
+        "Imitation learning",
+        "Sim-to-real",
+        "Dexterous grasping",
+        "Tool use",
+        "Bimanual coordination",
+        "Long-horizon tasks",
+        "Vision",
+        "Proprioception"
+      ],
+      "tldr": "Labimus evaluates six policies in simulation and scores task completion separately from precision. On a physical stirrer task with a Revo 3 hand, adding simulated demonstrations raised π0.5’s completion rate from 44% to 80%. The share of trials within the target speed tolerance rose from 8% to 16%.",
+      "tldr_zh": "Labimus 在仿真中评测六种策略，分别统计操作完成率和精度达标率。在 Revo 3 手操作搅拌器的实机测试中，加入仿真示范后，π0.5 的完成率从 44% 提高到 80%，转速达标率从 8% 提高到 16%。",
+      "sensing": [
+        "RGB cameras",
+        "Joint states"
+      ],
+      "hand": [
+        "BrainCo Revo 2 on Tianyi 2.0",
+        "BrainCo Revo 3 on Tianyi 2.0"
+      ],
+      "task": [
+        "Precision instrument operation",
+        "Multistep manipulation",
+        "Bimanual handover"
+      ],
+      "method": [
+        "Teleoperated demonstrations",
+        "Instrument readout and checkpoint scoring",
+        "Combined real and simulated imitation learning"
+      ],
+      "notes_zh": "搅拌器实机对照每组 50 次。混合示范组中有 40 次启动仪器，其中 8 次达到转速要求。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.31037",
+        "project": "https://labimus.github.io/",
+        "code": "https://github.com/Open-X-Humanoid/Labimus"
+      },
+      "arxiv_id": "2606.31037",
+      "arxiv_version": 3,
+      "arxiv_updated": "2026-12-21T13:30:18Z",
+      "source_url": "https://arxiv.org/abs/2606.31037v3",
+      "sources": [
+        "https://arxiv.org/abs/2606.31037v3",
+        "https://arxiv.org/html/2606.31037v3"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v3)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.32233",
+      "title": "Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation",
+      "authors": [
+        "Mohsen Kaboli"
+      ],
+      "date": "2026-12-19",
+      "year": 2026,
+      "scope": "core",
+      "category": "Tactile Sensing & Representation",
+      "tags": [
+        "Survey"
+      ],
+      "tldr": "This review explains how pressing, sliding and lifting complement vision by revealing compliance, friction and mass. It distinguishes errors in estimating these properties from performance in earlier robot studies of in-hand rotation and precision insertion.",
+      "tldr_zh": "这篇综述解释了按压、滑动和提起物体时，触觉如何补充视觉，帮助估计柔顺性、摩擦和质量。作者将物性估计误差与已有研究中手内旋转、精密插装等任务的实际表现分开讨论。",
+      "sensing": [],
+      "hand": [],
+      "task": [
+        "Active visuotactile perception (review)",
+        "Physical property estimation (review)",
+        "Grasp stabilization (review)"
+      ],
+      "method": [
+        "Literature review",
+        "Action-conditioned probabilistic state estimation framework"
+      ],
+      "notes_zh": "表格汇总已有研究和评测建议，未报告新的机器人实验。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.32233"
+      },
+      "arxiv_id": "2612.32233",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-19T14:49:17Z",
+      "source_url": "https://arxiv.org/abs/2612.32233v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.32233v1",
+        "https://arxiv.org/html/2612.32233v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.32297",
+      "title": "Tactile World Models for Robotic Grasping and Manipulation",
+      "authors": [
+        "Mohsen Kaboli"
+      ],
+      "date": "2026-12-19",
+      "year": 2026,
+      "scope": "core",
+      "category": "Tactile Sensing & Representation",
+      "tags": [
+        "Survey"
+      ],
+      "tldr": "This review separates the effects of live touch and contact prediction across 36 comparisons from 27 studies. Eight hardware comparisons tested the role of prediction. The evidence does not establish a general advantage over independently tuned tactile feedback under matched resources.",
+      "tldr_zh": "这篇综述汇总 27 项研究的 36 组对照，区分实时触觉和接触预测对操作的贡献。8 组实机对照考察了预测的作用。现有证据尚不足以证明在同等资源下，预测方法普遍优于单独调优的实时触觉反馈。",
+      "sensing": [],
+      "hand": [],
+      "task": [
+        "Grasp stabilization (review)",
+        "In-hand manipulation (review)",
+        "Contact prediction (review)"
+      ],
+      "method": [
+        "Structured literature review",
+        "Comparison of prediction and feedback controls"
+      ],
+      "notes_zh": "36 组比较来自 27 项研究，不能按 36 项独立研究计算。作者没有新增实机试验。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.32297"
+      },
+      "arxiv_id": "2612.32297",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-19T15:35:36Z",
+      "source_url": "https://arxiv.org/abs/2612.32297v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.32297v1",
+        "https://arxiv.org/html/2612.32297v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.32395",
+      "title": "EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents",
+      "authors": [
+        "Jiadong Pan",
+        "Juncheng Mu",
+        "Boyi Li"
+      ],
+      "date": "2026-12-19",
+      "year": 2026,
+      "scope": "core",
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "Model-based planning",
+        "Dexterous grasping",
+        "In-hand manipulation",
+        "Bimanual coordination",
+        "Tool use",
+        "Vision",
+        "Proprioception",
+        "Cross-embodiment"
+      ],
+      "tldr": "EvoDex plans fingertip contacts from RGB-D images and proprioception, tests candidate actions in simulation and retains verified skills. A physical Franka arm with a five-finger Wuji hand succeeded in 47 of 60 trials across bowl stacking, apple placement and cube stacking.",
+      "tldr_zh": "EvoDex 根据 RGB-D 图像和本体状态规划指尖接触，用物理仿真筛选动作并积累经过验证的技能。搭载 Wuji 五指手的 Franka 机械臂在叠碗、放苹果和叠方块三项实机任务中共成功 47/60 次。",
+      "sensing": [
+        "External Intel RealSense RGB-D camera",
+        "Proprioception"
+      ],
+      "hand": [
+        "Five-finger Wuji hand on Franka arm"
+      ],
+      "task": [
+        "Bowl stacking",
+        "Apple placement",
+        "Cube stacking",
+        "Pen spinning in simulation",
+        "Drawing in simulation"
+      ],
+      "method": [
+        "Fingertip contact planning",
+        "Physics-based action simulation",
+        "Skill acquisition through autonomous exploration"
+      ],
+      "notes_zh": "实机三项任务各测试 20 次，合计成功率 78.3%。仿真中的手内操作未计入实机结果。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.32395",
+        "project": "https://matrix0721.github.io/Evodex_page/"
+      },
+      "arxiv_id": "2612.32395",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-19T16:55:16Z",
+      "source_url": "https://arxiv.org/abs/2612.32395v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.32395v1",
+        "https://arxiv.org/html/2612.32395v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.34384",
+      "title": "AfterImage: Object-Grounded Attention for Vision-Language-Action Policies",
+      "authors": [
+        "Kai Cheng",
+        "Yiyi Liao"
+      ],
+      "date": "2026-12-21",
+      "year": 2026,
+      "scope": "core",
+      "category": "Policy Optimization",
+      "tags": [
+        "Vision-language-action",
+        "Diffusion / flow policy",
+        "Imitation learning",
+        "Vision",
+        "Bimanual coordination"
+      ],
+      "tldr": "AfterImage uses object masks during training to direct a policy’s visual attention toward target objects. It needs no masks at inference. In two simulated DexJoCo tasks, success rose from 85.33% to 88.67% for watering a plant and from 1.33% to 6.67% for taking a photograph with both hands.",
+      "tldr_zh": "AfterImage 在训练时用物体掩码引导策略关注操作目标，推理时无需掩码。在两项 DexJoCo 仿真任务中，浇花成功率从 85.33% 提高到 88.67%，双手拍照从 1.33% 提高到 6.67%。",
+      "sensing": [
+        "Vision"
+      ],
+      "hand": [],
+      "task": [
+        "Watering a plant",
+        "Bimanual photography"
+      ],
+      "method": [
+        "Conditional object-region attention",
+        "Low-frequency rotary adaptation",
+        "Object mask supervision during training"
+      ],
+      "notes_zh": "两项任务每种方法各测试 150 次。双手拍照的绝对成功率仍低。论文另用 11 项任务诊断冻结策略，未报告实机测试。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.34384",
+        "project": "https://cyanhaze.github.io/projects/AfterImage/",
+        "code": "https://github.com/CyanHaze/AfterImage"
+      },
+      "arxiv_id": "2612.34384",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-21T09:35:03Z",
+      "source_url": "https://arxiv.org/abs/2612.34384v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.34384v1",
+        "https://arxiv.org/html/2612.34384v1"
       ],
       "summary_basis": "Codex review of arXiv fulltext (v1)",
       "date_kind": "First arXiv submission"

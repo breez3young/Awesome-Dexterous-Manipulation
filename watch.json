@@ -1,20 +1,183 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-12-21T07:42:59Z",
+  "last_checked_at": "2026-12-22T07:49:43Z",
   "lookback_days": 7,
-  "window_start": "2026-12-14T07:42:59Z",
+  "window_start": "2026-12-15T07:49:43Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 245,
-  "recent_match_count": 28,
-  "new_candidate_count": 7,
-  "updated_candidate_count": 0,
+  "candidate_count": 251,
+  "recent_match_count": 29,
+  "new_candidate_count": 6,
+  "updated_candidate_count": 2,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2606.31037",
+      "title": "Labimus: A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratories",
+      "published": "2026-06-30T02:14:28Z",
+      "updated": "2026-12-21T13:30:18Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.31037",
+        "pdf": "https://arxiv.org/pdf/2606.31037"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… simulation platform and benchmark for humanoid dexterous manipulation in chemical laboratories. Labimus reconstructs laboratory scenes and 110 assets from real workstations with …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.34384",
+      "title": "AfterImage: Object-Grounded Attention for Vision-Language-Action Policies",
+      "published": "2026-12-21T09:35:03Z",
+      "updated": "2026-12-21T09:35:03Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.34384",
+        "pdf": "https://arxiv.org/pdf/2612.34384"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… in visual features. Across tabletop and dexterous manipulation, we further identify a low-frequency rotary subspace in which disabling positional rotations has little …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2611.39251",
+      "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
+      "published": "2026-11-29T02:30:38Z",
+      "updated": "2026-12-19T21:21:29Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.39251",
+        "pdf": "https://arxiv.org/pdf/2611.39251"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… agent is all you need for dexterous manipulation if it learns as people do, by abstracting physical schemas from embodied experience instead …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.32395",
+      "title": "EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents",
+      "published": "2026-12-19T16:55:16Z",
+      "updated": "2026-12-19T16:55:16Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.32395",
+        "pdf": "https://arxiv.org/pdf/2612.32395"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… models (MLLMs) and coding agents, complex dexterous manipulation remains challenging due to intricate contact dynamics and multi-finger coordination. We introduce EvoDex, a …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.32297",
+      "title": "Tactile World Models for Robotic Grasping and Manipulation",
+      "published": "2026-12-19T15:35:36Z",
+      "updated": "2026-12-19T15:35:36Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.32297",
+        "pdf": "https://arxiv.org/pdf/2612.32297"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… examined across grasp acquisition and stabilization, in-hand manipulation, non-prehensile interactions and whole-body contact. Particular attention is given to the distinction between mechanical …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.29351",
+      "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+      "published": "2026-12-17T18:38:59Z",
+      "updated": "2026-12-19T14:55:18Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.29351",
+        "pdf": "https://arxiv.org/pdf/2612.29351"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… transfer, few-shot adaptation, long-horizon execution, and dexterous manipulation. EgoCraft achieves 58.56% average success rate on RoboCasa365 and 87.08% on RoboCasa GR1 Tabletop, …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.32233",
+      "title": "Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation",
+      "published": "2026-12-19T14:49:17Z",
+      "updated": "2026-12-19T14:49:17Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.32233",
+        "pdf": "https://arxiv.org/pdf/2612.32233"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… context of grasp stabilization, slip prevention, dexterous manipulation, precision assembly and the manipulation of rigid, articulated and deformable objects. The chapter highlights …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2606.17511",
+      "title": "MagicSim: A Path to Infinite Data for Embodied AI",
+      "published": "2026-06-16T04:42:43Z",
+      "updated": "2026-12-19T14:12:24Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.17511",
+        "pdf": "https://arxiv.org/pdf/2606.17511"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… from contact-rich assembly with parallel grippers, in-hand manipulation with dexterous hands, and mobile and loco-manipulation for home assistance to interaction between robots …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2612.30622",
       "title": "TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control",
@@ -154,26 +317,6 @@
         {
           "source": "abstract",
           "text": "Dexterous manipulation requires coordinating arm transport, wrist rotation, and finger articulation through contact, where minor pre-contact errors often cause grasp misses or …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2612.29351",
-      "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
-      "published": "2026-12-17T18:38:59Z",
-      "updated": "2026-12-17T18:38:59Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.29351",
-        "pdf": "https://arxiv.org/pdf/2612.29351"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… transfer, few-shot adaptation, long-horizon execution, and dexterous manipulation. EgoCraft achieves 58.56% average success rate on RoboCasa365 and 87.08% on RoboCasa GR1 Tabletop, …"
         }
       ],
       "review_status": "pending"
@@ -2064,26 +2207,6 @@
         {
           "source": "abstract",
           "text": "… can accumulate reusable skills, but learning dexterous manipulation from scratch is costly. Egocentric human videos offer interaction priors whose transfer requires interactive …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2611.39251",
-      "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
-      "published": "2026-11-29T02:30:38Z",
-      "updated": "2026-11-29T02:30:38Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2611.39251",
-        "pdf": "https://arxiv.org/pdf/2611.39251"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… agent is all you need for dexterous manipulation if it learns as people do, by abstracting physical schemas from embodied experience instead …"
         }
       ],
       "review_status": "pending"
