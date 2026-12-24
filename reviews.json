@@ -32273,6 +32273,699 @@
           "paraphrase": "物体掩码仅在训练时使用。闭环测试在仿真中进行，未报告实机触觉输入。"
         }
       }
+    },
+    {
+      "key": "2610.10855|v3|2026-12-21T17:26:25+00:00|dexterous-v1",
+      "digest": "2d292781c20dcb25c88d18c45fb45212a375d89571e190789d32ce40dd370366",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-24T02:15:00Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2610.10855",
+          "version": 3,
+          "title": "OmniHOI: Dexterous Hand-Object Interaction from Monocular Human Video",
+          "authors": [
+            "Ting Mao",
+            "Yanming Shao",
+            "Ziheng Wang",
+            "Haoyu Liu",
+            "Yiqun Wang",
+            "Xuanye Wu",
+            "Yao Mu"
+          ],
+          "published": "2026-10-07T19:59:12Z",
+          "updated": "2026-12-21T17:26:25Z",
+          "url": "https://arxiv.org/abs/2610.10855v3",
+          "primary_urls": [
+            "https://arxiv.org/html/2610.10855v3",
+            "https://hydrofoooil.github.io/OmniHOI/"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "研究如何把人手与物体之间的接触关系从单目视频迁移到不同结构的多指手，包含仿真评测和双臂实机演示。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2610.10855v3",
+            "section": "Abstract, Submission history",
+            "paraphrase": "从一段 RGB 视频重建手和物体的运动，并在无需特定任务策略训练的情况下生成机器人轨迹。"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.10855v3",
+            "section": "§§3.1–3.2",
+            "paraphrase": "重建模块区分遮挡和接触。重定向时保留各手指在物体上的接触区域，再用 CMA-ES 在 MuJoCo 中优化手部关键帧，使物体运动接近示范。"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.10855v3",
+            "section": "§§4.2–4.4, Tables 2–3, Fig. 8, §5",
+            "paraphrase": "在 60 段低遮挡视频上，仿真 XHand 按物体轨迹误差判定的成功率为 53%，VideoManip 为 28%。实机双臂另演示 7 条轨迹。"
+          }
+        ],
+        "paper": {
+          "id": "2610.10855",
+          "title": "OmniHOI: Dexterous Hand-Object Interaction from Monocular Human Video",
+          "authors": [
+            "Ting Mao",
+            "Yanming Shao",
+            "Ziheng Wang",
+            "Haoyu Liu",
+            "Yiqun Wang",
+            "Xuanye Wu",
+            "Yao Mu"
+          ],
+          "date": "2026-10-07",
+          "year": 2026,
+          "scope": "core",
+          "category": "Hand–Object Interaction",
+          "tags": [
+            "Human motion transfer",
+            "Retargeting",
+            "Cross-embodiment",
+            "Vision",
+            "Dexterous grasping",
+            "Bimanual coordination",
+            "Sim-to-real"
+          ],
+          "tldr": "OmniHOI reconstructs hand and object poses from monocular video, preserves fingertip contact regions and refines robot motion in simulation. On 60 low-occlusion clips, a simulated XHand met the object trajectory criteria in 53% of cases, compared with 28% for VideoManip.",
+          "tldr_zh": "OmniHOI 从单目视频重建手和物体的姿态，保留各手指的接触区域，再用仿真优化机器人轨迹。在 60 段低遮挡视频上，仿真 XHand 的物体轨迹达标率为 53%，VideoManip 为 28%。",
+          "sensing": [
+            "Monocular RGB video"
+          ],
+          "hand": [
+            "XHand on two UR5e arms",
+            "Inspire Hand, Wuji Hand, SharpaWave and Shadow Hand in simulation"
+          ],
+          "task": [
+            "Hand-object motion reconstruction",
+            "Cross-hand motion transfer",
+            "Bimanual manipulation"
+          ],
+          "method": [
+            "Keyframe reconstruction",
+            "Contact-preserving retargeting",
+            "Physics-based trajectory refinement with CMA-ES"
+          ],
+          "notes_zh": "另用五种手型各测试 150 条动捕轨迹。双臂实机开环回放了 7 条代表性轨迹，论文未报告实机成功率。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2610.10855",
+            "project": "https://hydrofoooil.github.io/OmniHOI/"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2610.10855v3",
+          "paraphrase": "第 4.4 节和第 5 节说明实机开环回放轨迹，接触力用于仿真优化，没有执行时的触觉反馈。"
+        }
+      }
+    },
+    {
+      "key": "2612.35449|v1|2026-12-21T18:44:21+00:00|dexterous-v1",
+      "digest": "c07722fbd898bb21c7ce39f783d5195717b1403fce6bb60d4b78045617d848d5",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-24T02:15:00Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.35449",
+          "version": 1,
+          "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+          "authors": [
+            "Sharpa",
+            "Shuai Chen",
+            "Yiming Chen",
+            "Yiyang Chen",
+            "Zhongxi Chen",
+            "Zhijie Deng",
+            "Xiaoyang Du",
+            "Haotian He",
+            "Xiao Huang",
+            "Jiachun Jin",
+            "Jiacheng Li",
+            "Yaping Li",
+            "Zhanhui Lin",
+            "Xiangcheng Liu",
+            "Zhihong Liu",
+            "Haonan Wang",
+            "Yiqing Wang",
+            "Xiaoqian Wu",
+            "Ziheng Xi",
+            "Xiao Xia",
+            "Wei Xiao",
+            "Congsheng Xu",
+            "Yi Yang",
+            "Mingzhe Ye",
+            "Wenchao Yue",
+            "Qi Zhang",
+            "Zhisheng Zheng",
+            "Jianbo Zhou",
+            "Zetong Zhou"
+          ],
+          "published": "2026-12-21T18:44:21Z",
+          "updated": "2026-12-21T18:44:21Z",
+          "url": "https://arxiv.org/abs/2612.35449v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.35449v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "多模态策略在实机运行中读取十指光学触觉，并单独测试遮蔽全部相机后依靠触觉寻找并取出目标的能力。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.35449v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "视觉语言模型负责语义推理，DexWLA 负责实时动作控制。arXiv 署名区分别链接 Sharpa 和 28 位个人，冒号位于链接之间。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.35449v1",
+            "section": "§3.3.1, Fig. 7, §5.4, Fig. 12, Appendix A",
+            "paraphrase": "接触编码器提取十指的触觉特征，动作模块结合当前接触和未来接触预测生成动作。实机默认输入为三路 RGB、关节角和十指触觉。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.35449v1",
+            "section": "§§5.4.1, 5.4.4, Table 2, Fig. 15, Appendix E.4",
+            "paraphrase": "十项零样本实机任务各测试 10 次，共成功 65 次。另经微调后进行 100 次遮蔽相机的盲抓试验，97 次首次抓对并识别目标，75 次将其完整取出。"
+          }
+        ],
+        "paper": {
+          "id": "2612.35449",
+          "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+          "authors": [
+            "Sharpa",
+            "Shuai Chen",
+            "Yiming Chen",
+            "Yiyang Chen",
+            "Zhongxi Chen",
+            "Zhijie Deng",
+            "Xiaoyang Du",
+            "Haotian He",
+            "Xiao Huang",
+            "Jiachun Jin",
+            "Jiacheng Li",
+            "Yaping Li",
+            "Zhanhui Lin",
+            "Xiangcheng Liu",
+            "Zhihong Liu",
+            "Haonan Wang",
+            "Yiqing Wang",
+            "Xiaoqian Wu",
+            "Ziheng Xi",
+            "Xiao Xia",
+            "Wei Xiao",
+            "Congsheng Xu",
+            "Yi Yang",
+            "Mingzhe Ye",
+            "Wenchao Yue",
+            "Qi Zhang",
+            "Zhisheng Zheng",
+            "Jianbo Zhou",
+            "Zetong Zhou"
+          ],
+          "date": "2026-12-21",
+          "year": 2026,
+          "scope": "core",
+          "category": "Tactile Dexterous Manipulation",
+          "tags": [
+            "Tactile feedback",
+            "Foundation policy",
+            "Vision-language-action",
+            "Diffusion / flow policy",
+            "Imitation learning",
+            "Teleoperation",
+            "Cross-embodiment",
+            "Vision",
+            "Proprioception",
+            "Dexterous grasping",
+            "Bimanual coordination",
+            "Long-horizon tasks"
+          ],
+          "tldr": "DexWLA combines three camera views, joint angles and touch from ten fingertips to control two hands. Sharpa North succeeded in 65 of 100 zero-shot trials across ten tasks. In a separate test after fine-tuning, it retrieved the target from a box in 75 of 100 trials with all cameras masked.",
+          "tldr_zh": "DexWLA 融合三路视觉、关节角和十指触觉控制双手。Sharpa North 在十项实机任务的 100 次零样本测试中成功 65 次。另经微调并遮蔽全部相机后，机器人在 100 次盲抓测试中有 75 次将目标取出箱外。",
+          "sensing": [
+            "Head and wrist RGB cameras",
+            "Joint angles",
+            "Optical tactile sensors on ten fingertips"
+          ],
+          "hand": [
+            "Two 22-DoF Sharpa W01 hands on Sharpa North"
+          ],
+          "task": [
+            "Bimanual manipulation",
+            "Blind object retrieval",
+            "Connector insertion",
+            "Articulated object manipulation"
+          ],
+          "method": [
+            "Hierarchical vision-language planning and control",
+            "Flow matching",
+            "Visuotactile contact encoding",
+            "Future contact prediction"
+          ],
+          "notes_zh": "按 arXiv 署名链接保留团队 Sharpa 和 28 位个人。盲抓试验经过专项微调，首次识别成功与实际取出目标分开统计。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.35449"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": true,
+          "url": "https://arxiv.org/html/2612.35449v1",
+          "paraphrase": "第 5.4 节图 12 明确 Sharpa North 在执行中融合十指光学传感器读数。第 5.4.4 节图 15 遮蔽三路相机后，机器人依靠指尖接触信号调整探寻动作。"
+        }
+      }
+    },
+    {
+      "key": "2612.35975|v1|2026-12-21T22:53:08+00:00|dexterous-v1",
+      "digest": "a8acef3106d0b74cf101500a116204c671a29ebd39137e349142aadb607a5350",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-24T02:15:00Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.35975",
+          "version": 1,
+          "title": "FOVI-Dex: Foveation enables efficient perceptive learning of dexterous manipulation in simulation",
+          "authors": [
+            "Nicholas M. Blauch",
+            "Nicolas Moenne-Loccoz",
+            "Jayjun Lee",
+            "Patrick Yin",
+            "Asif Rana",
+            "Mohak Bhardwaj",
+            "Jessica Yin",
+            "Sam Mady",
+            "Marilyn Reeb",
+            "Karl Van Wyk",
+            "Nathan Ratliff",
+            "Jae-Hyun Jung",
+            "Ruth Rosenholtz",
+            "Ankur Handa",
+            "Gavriel State"
+          ],
+          "published": "2026-12-21T22:53:08Z",
+          "updated": "2026-12-21T22:53:08Z",
+          "url": "https://arxiv.org/abs/2612.35975v1",
+          "primary_urls": [
+            "https://arxiv.org/pdf/2612.35975v1",
+            "https://fovi-dex.github.io/"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "在灵巧手抓取任务中研究主动注视如何减少视觉计算，实机策略同时使用指尖触觉、本体感知和视觉。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.35975v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "策略在仿真中学习按语言指令从杂物中找到并抓起目标，把更多视觉采样分配到注视点附近。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.35975v1",
+            "section": "§§3.1–3.2, Fig. 2C, Appendix E, Fig. S3",
+            "paraphrase": "仿真按注视点分布光线，实机从固定鱼眼相机画面重采样。策略把指尖触觉、视觉和本体状态共同输入循环网络。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.35975v1",
+            "section": "Figs. 3A and 4D, Appendix E",
+            "paraphrase": "八卡训练吞吐量为固定高分辨率对照的 4.4 倍。每个模型用同一组 50 次实机测试，主动注视策略成功率为 78%，均匀低分辨率主动和固定高分辨率对照分别为 26% 和 24%。"
+          }
+        ],
+        "paper": {
+          "id": "2612.35975",
+          "title": "FOVI-Dex: Foveation enables efficient perceptive learning of dexterous manipulation in simulation",
+          "authors": [
+            "Nicholas M. Blauch",
+            "Nicolas Moenne-Loccoz",
+            "Jayjun Lee",
+            "Patrick Yin",
+            "Asif Rana",
+            "Mohak Bhardwaj",
+            "Jessica Yin",
+            "Sam Mady",
+            "Marilyn Reeb",
+            "Karl Van Wyk",
+            "Nathan Ratliff",
+            "Jae-Hyun Jung",
+            "Ruth Rosenholtz",
+            "Ankur Handa",
+            "Gavriel State"
+          ],
+          "date": "2026-12-21",
+          "year": 2026,
+          "scope": "core",
+          "category": "Tactile Dexterous Manipulation",
+          "tags": [
+            "Reinforcement learning",
+            "Sim-to-real",
+            "Dexterous grasping",
+            "Tactile feedback",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "FOVI-Dex learns where to concentrate visual sampling and combines fingertip touch with proprioception to grasp a named object. On eight GPUs it trained at 4.4 times the throughput of fixed high-resolution vision. It succeeded in 39 of 50 zero-shot robot trials, compared with 12 for that baseline.",
+          "tldr_zh": "FOVI-Dex 学习把视觉采样集中在注视点附近，并结合指尖触觉与本体感知抓取指定物体。八卡训练吞吐量为固定高分辨率对照的 4.4 倍。零样本实机测试中，50 次抓取成功 39 次，对照成功 12 次。",
+          "sensing": [
+            "Fixed Basler Dart fisheye camera",
+            "Fingertip tactile sensors",
+            "Proprioception"
+          ],
+          "hand": [
+            "Sharpa Wave W02 on Flexiv Rizon 4s"
+          ],
+          "task": [
+            "Language-guided target selection",
+            "Grasping in clutter"
+          ],
+          "method": [
+            "Foveated ray tracing",
+            "Active gaze control",
+            "Recurrent visuotactile policy",
+            "Proximal policy optimization"
+          ],
+          "notes_zh": "实机从五件物体中抓取指定目标。每个模型用一个固定检查点测试 50 次，仿真与部署使用相同权重。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.35975",
+            "project": "https://fovi-dex.github.io/"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": true,
+          "url": "https://arxiv.org/pdf/2612.35975v1",
+          "paraphrase": "第 3.2 节和图 2C 给出 Sharpa 手指尖触觉经编码后进入策略 LSTM 的路径。附录 E 图 S3 展示同一策略实机执行时的触觉反馈与视觉输入。"
+        }
+      }
+    },
+    {
+      "key": "2612.36161|v1|2026-12-22T02:56:33+00:00|dexterous-v1",
+      "digest": "a41e3bcc04346c30587b30f201fda642a8837f5f36afc604d62da2ca52426bd2",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-24T02:15:00Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.36161",
+          "version": 1,
+          "title": "DexDual: Coordination-Aware and Contact-Guided Action Generation for High-DoF Bimanual Dexterous Manipulation",
+          "authors": [
+            "Di Wu",
+            "Hongqing Liu",
+            "Jiahao Zhu",
+            "Wei Chai",
+            "Xuetao Xing",
+            "Huaxia Xia"
+          ],
+          "published": "2026-12-22T02:56:33Z",
+          "updated": "2026-12-22T02:56:33Z",
+          "url": "https://arxiv.org/abs/2612.36161v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.36161v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "建模双手分工及手指接触时序，并用双手实机任务检验高自由度动作生成。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.36161v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "方法根据双手协作模式和各手指未来接触物体的概率，调整不同关节的动作生成过程。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.36161v1",
+            "section": "§§III-B, III-D–E, Fig. 2",
+            "paraphrase": "预测五种协作模式的概率，并以逐指接触预测调整流匹配损失权重和去噪顺序。仿真标签来自物理引擎，实机训练标签由视觉语言模型生成并经人工核对。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.36161v1",
+            "section": "§§IV-B, IV-G, Tables I and IV",
+            "paraphrase": "五项 DexJoCo 双手任务中，物体随机化和全随机化平均成功率为 56.67% 和 41.73%。实机玩具装箱成功 16/30 次，叠杯成功 25/30 次。"
+          }
+        ],
+        "paper": {
+          "id": "2612.36161",
+          "title": "DexDual: Coordination-Aware and Contact-Guided Action Generation for High-DoF Bimanual Dexterous Manipulation",
+          "authors": [
+            "Di Wu",
+            "Hongqing Liu",
+            "Jiahao Zhu",
+            "Wei Chai",
+            "Xuetao Xing",
+            "Huaxia Xia"
+          ],
+          "date": "2026-12-22",
+          "year": 2026,
+          "scope": "core",
+          "category": "Dexterous Manipulation",
+          "tags": [
+            "Bimanual coordination",
+            "Diffusion / flow policy",
+            "Imitation learning",
+            "Vision",
+            "Cross-embodiment",
+            "Dexterous grasping"
+          ],
+          "tldr": "DexDual estimates each hand’s role and uses predicted finger contacts to adjust training weights and action denoising. In physical trials, it packed toys in 16 of 30 attempts and stacked cups in 25 of 30. The corresponding counts for π0.5 were 5 and 8.",
+          "tldr_zh": "DexDual 预测双手分工与各手指接触物体的概率，据此调整训练权重和动作去噪进度。实机玩具装箱成功 16/30 次，叠杯成功 25/30 次，π0.5 分别成功 5 次和 8 次。",
+          "sensing": [
+            "Vision"
+          ],
+          "hand": [
+            "LinkerHand in DexJoCo-X simulation"
+          ],
+          "task": [
+            "Bimanual toy packing",
+            "Cup stacking"
+          ],
+          "method": [
+            "Bimanual coordination embeddings",
+            "Per-finger contact prediction",
+            "Asynchronous flow matching"
+          ],
+          "notes_zh": "实机手型号未明确。接触标签用于训练，执行时依靠接触预测。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.36161"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2612.36161v1",
+          "paraphrase": "第 III-D–E 节用预测的手指接触概率调节动作生成。第 IV-G 节未报告实机执行时读取触觉传感器。"
+        }
+      }
+    },
+    {
+      "key": "2612.37032|v1|2026-12-22T13:29:08+00:00|dexterous-v1",
+      "digest": "7ea4e1d065fe711f3b454db96dc7be8a5dea13ffe63626c62f59b495f6ff81dc",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-24T02:15:00Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.37032",
+          "version": 1,
+          "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+          "authors": [
+            "Yifan Yang",
+            "Yanlin Jin",
+            "Bowen Yang",
+            "Yunliang Wang",
+            "Zishuo Li",
+            "Zhaowen Zhou",
+            "Changtao Miao",
+            "Zhao Zhang",
+            "Qun Zhang",
+            "Yingtian Xu",
+            "Bo Zhang",
+            "Zhe Li",
+            "Kai Zhu"
+          ],
+          "published": "2026-12-22T13:29:08Z",
+          "updated": "2026-12-22T13:29:08Z",
+          "url": "https://arxiv.org/abs/2612.37032v1",
+          "primary_urls": [
+            "https://arxiv.org/pdf/2612.37032v1",
+            "https://ant-research.github.io/Touch-AoE/",
+            "https://github.com/ant-research/Touch-AoE"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "把人手的几何与触觉响应统一到手部网格上，并用三套真实机械手的留出记录评测触觉预测迁移。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.37032v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "作者用同步的手套测量和动作捕捉监督第一视角视频中的接触与触觉响应预测。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.37032v1",
+            "section": "§§III, IV-A–C, Fig. 3",
+            "paraphrase": "FeelFormer 从连续四帧 RGB 和相机内参估计双手姿态、手部表面与物体的空间关系、接触及相对触觉响应。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.37032v1",
+            "section": "§§V-B–C, Table II, Fig. 9",
+            "paraphrase": "相较基础模型，完整模型在真实手套视频上的对齐关节误差从 20.93 降至 18.91 毫米。在相同微调预算下，使用人类视频标注预训练后，三套机器人留出记录上的活跃传感点预测误差均降低。"
+          }
+        ],
+        "paper": {
+          "id": "2612.37032",
+          "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+          "authors": [
+            "Yifan Yang",
+            "Yanlin Jin",
+            "Bowen Yang",
+            "Yunliang Wang",
+            "Zishuo Li",
+            "Zhaowen Zhou",
+            "Changtao Miao",
+            "Zhao Zhang",
+            "Qun Zhang",
+            "Yingtian Xu",
+            "Bo Zhang",
+            "Zhe Li",
+            "Kai Zhu"
+          ],
+          "date": "2026-12-22",
+          "year": 2026,
+          "scope": "core",
+          "category": "Tactile Sensing & Representation",
+          "tags": [
+            "Vision",
+            "Dataset / benchmark"
+          ],
+          "tldr": "FeelFormer predicts hand pose, surface proximity, contact and tactile response from four egocentric frames and camera intrinsics. Pretraining on annotated human videos reduced tactile prediction errors on held-out recordings from three robot-hand datasets. The study did not test closed-loop control.",
+          "tldr_zh": "FeelFormer 从四帧第一视角画面与相机内参预测双手姿态、手物距离、接触和触觉响应。用人类视频标注预训练后，模型在三套真实机械手留出记录上的触觉预测误差均降低。研究未评测实时触觉控制。",
+          "sensing": [
+            "Egocentric RGB video",
+            "Motion capture and tactile gloves for supervision"
+          ],
+          "hand": [
+            "Sharpa Wave (recordings)",
+            "Inspire RH56DFX (recordings)",
+            "Inspire FTP (recordings)"
+          ],
+          "task": [
+            "Hand-object interaction estimation",
+            "Contact detection",
+            "Tactile response forecasting"
+          ],
+          "method": [
+            "Shared hand surface representation",
+            "FeelFormer",
+            "Bidirectional appearance pairing",
+            "Regional contrastive learning"
+          ],
+          "notes_zh": "三套机械手数据分别为 SharpaDex、Xp-Teleop 和 MedTac。各模型在相同机器人示范上微调 1,000 步，评测采用留出记录。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.37032",
+            "project": "https://ant-research.github.io/Touch-AoE/",
+            "code": "https://github.com/ant-research/Touch-AoE"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/pdf/2612.37032v1",
+          "paraphrase": "第 V-C 节用已录制的机器人示范评测预测误差。指尖和掌部测量用于监督及评测，没有验证在线读取触觉来控制机器人动作。"
+        }
+      }
+    },
+    {
+      "key": "2612.37123|v1|2026-12-22T14:09:53+00:00|dexterous-v1",
+      "digest": "c523d8486547ddec009e7f5572a5a6ab2a058a3fcfa6679cb3cb431aeb240721",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-24T02:15:00Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.37123",
+          "version": 1,
+          "title": "Linker-IRIS: Imagined References for Interaction Synthesis",
+          "authors": [
+            "Tongyu Wei",
+            "Siyuan Zhang",
+            "Xuetao Xing",
+            "Huaxia Xia"
+          ],
+          "published": "2026-12-22T14:09:53Z",
+          "updated": "2026-12-22T14:09:53Z",
+          "url": "https://arxiv.org/abs/2612.37123v1",
+          "primary_urls": [
+            "https://arxiv.org/pdf/2612.37123v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "从生成图像中提取多指手姿态与接触位置，通过物理约束和场景观测规划操作，并在七项实机任务中评测。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.37123v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "作者以生成的任务关键帧连接高层规划与机械手动作，结合标定后的场景信息选择接触方案。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.37123v1",
+            "section": "§§3.2–3.4",
+            "paraphrase": "生成图像提供手势和接触位置的候选。系统根据场景几何、逆运动学、碰撞及接触稳定性筛选，再生成对应机械臂和手的动作序列。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.37123v1",
+            "section": "§4.2, Table 2, Fig. 9",
+            "paraphrase": "实机平台为 ROKAE AR5 和可替换的 LinkerHand。七项任务各测 10 次，共成功 56 次，其中抽纸 9 次、插销 8 次。"
+          }
+        ],
+        "paper": {
+          "id": "2612.37123",
+          "title": "Linker-IRIS: Imagined References for Interaction Synthesis",
+          "authors": [
+            "Tongyu Wei",
+            "Siyuan Zhang",
+            "Xuetao Xing",
+            "Huaxia Xia"
+          ],
+          "date": "2026-12-22",
+          "year": 2026,
+          "scope": "core",
+          "category": "Dexterous Manipulation",
+          "tags": [
+            "Model-based planning",
+            "Dexterous grasping",
+            "Vision",
+            "Proprioception",
+            "Cross-embodiment"
+          ],
+          "tldr": "Linker-IRIS proposes hand poses and contact locations from generated keyframes, then checks their feasibility against RGB-D scene geometry. With its contact controller disabled, the robot succeeded in 56 of 70 trials across seven grasping and insertion tasks.",
+          "tldr_zh": "Linker-IRIS 从生成的关键帧中提取手势和接触位置，再根据 RGB-D 场景几何筛选可执行动作。实机测试关闭了实时接触控制器，在七项抓取和插入任务中共成功 56/70 次。",
+          "sensing": [
+            "Fixed ZED 2i RGB-D camera",
+            "Arm joint states",
+            "Tool center point pose"
+          ],
+          "hand": [
+            "LinkerHand O6 or O30 on ROKAE AR5"
+          ],
+          "task": [
+            "General and functional grasping",
+            "Tissue extraction",
+            "Peg insertion"
+          ],
+          "method": [
+            "Task keyframe generation",
+            "Geometric contact search",
+            "Kinematic feasibility checks",
+            "Replanning after action chunks"
+          ],
+          "notes_zh": "表 2 的七项实机任务各评测 10 次。表 1 的仿真过程评分和实机成功率采用不同指标。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.37123"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/pdf/2612.37123v1",
+          "paraphrase": "实机试验停用 System0 接触控制器。每段动作后重新获取 RGB-D 观测，手部回读仅用于检查动作是否执行到位。"
+        }
+      }
     }
   ]
 }

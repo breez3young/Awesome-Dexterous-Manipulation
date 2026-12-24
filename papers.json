@@ -1,6 +1,6 @@
 {
   "title": "Dexterous Manipulation",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "date_semantics": "First public arXiv submission, or journal publication for non-arXiv work. Revision dates are not release dates.",
   "coverage": "Curated literature: 44 unique works from 47 supplied BibTeX records, 2 requested additions, and 12 retained complementary seed papers. Adjacent datasets, general methods, and hardware are labeled separately.",
   "papers": [
@@ -21202,6 +21202,399 @@
       "sources": [
         "https://arxiv.org/abs/2612.34384v1",
         "https://arxiv.org/html/2612.34384v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2610.10855",
+      "title": "OmniHOI: Dexterous Hand-Object Interaction from Monocular Human Video",
+      "authors": [
+        "Ting Mao",
+        "Yanming Shao",
+        "Ziheng Wang",
+        "Haoyu Liu",
+        "Yiqun Wang",
+        "Xuanye Wu",
+        "Yao Mu"
+      ],
+      "date": "2026-10-07",
+      "year": 2026,
+      "scope": "core",
+      "category": "Hand–Object Interaction",
+      "tags": [
+        "Human motion transfer",
+        "Retargeting",
+        "Cross-embodiment",
+        "Vision",
+        "Dexterous grasping",
+        "Bimanual coordination",
+        "Sim-to-real"
+      ],
+      "tldr": "OmniHOI reconstructs hand and object poses from monocular video, preserves fingertip contact regions and refines robot motion in simulation. On 60 low-occlusion clips, a simulated XHand met the object trajectory criteria in 53% of cases, compared with 28% for VideoManip.",
+      "tldr_zh": "OmniHOI 从单目视频重建手和物体的姿态，保留各手指的接触区域，再用仿真优化机器人轨迹。在 60 段低遮挡视频上，仿真 XHand 的物体轨迹达标率为 53%，VideoManip 为 28%。",
+      "sensing": [
+        "Monocular RGB video"
+      ],
+      "hand": [
+        "XHand on two UR5e arms",
+        "Inspire Hand, Wuji Hand, SharpaWave and Shadow Hand in simulation"
+      ],
+      "task": [
+        "Hand-object motion reconstruction",
+        "Cross-hand motion transfer",
+        "Bimanual manipulation"
+      ],
+      "method": [
+        "Keyframe reconstruction",
+        "Contact-preserving retargeting",
+        "Physics-based trajectory refinement with CMA-ES"
+      ],
+      "notes_zh": "另用五种手型各测试 150 条动捕轨迹。双臂实机开环回放了 7 条代表性轨迹，论文未报告实机成功率。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.10855",
+        "project": "https://hydrofoooil.github.io/OmniHOI/"
+      },
+      "arxiv_id": "2610.10855",
+      "arxiv_version": 3,
+      "arxiv_updated": "2026-12-21T17:26:25Z",
+      "source_url": "https://arxiv.org/abs/2610.10855v3",
+      "sources": [
+        "https://arxiv.org/abs/2610.10855v3",
+        "https://arxiv.org/html/2610.10855v3"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v3)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.35449",
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "authors": [
+        "Sharpa",
+        "Shuai Chen",
+        "Yiming Chen",
+        "Yiyang Chen",
+        "Zhongxi Chen",
+        "Zhijie Deng",
+        "Xiaoyang Du",
+        "Haotian He",
+        "Xiao Huang",
+        "Jiachun Jin",
+        "Jiacheng Li",
+        "Yaping Li",
+        "Zhanhui Lin",
+        "Xiangcheng Liu",
+        "Zhihong Liu",
+        "Haonan Wang",
+        "Yiqing Wang",
+        "Xiaoqian Wu",
+        "Ziheng Xi",
+        "Xiao Xia",
+        "Wei Xiao",
+        "Congsheng Xu",
+        "Yi Yang",
+        "Mingzhe Ye",
+        "Wenchao Yue",
+        "Qi Zhang",
+        "Zhisheng Zheng",
+        "Jianbo Zhou",
+        "Zetong Zhou"
+      ],
+      "date": "2026-12-21",
+      "year": 2026,
+      "scope": "core",
+      "category": "Tactile Dexterous Manipulation",
+      "tags": [
+        "Tactile feedback",
+        "Foundation policy",
+        "Vision-language-action",
+        "Diffusion / flow policy",
+        "Imitation learning",
+        "Teleoperation",
+        "Cross-embodiment",
+        "Vision",
+        "Proprioception",
+        "Dexterous grasping",
+        "Bimanual coordination",
+        "Long-horizon tasks"
+      ],
+      "tldr": "DexWLA combines three camera views, joint angles and touch from ten fingertips to control two hands. Sharpa North succeeded in 65 of 100 zero-shot trials across ten tasks. In a separate test after fine-tuning, it retrieved the target from a box in 75 of 100 trials with all cameras masked.",
+      "tldr_zh": "DexWLA 融合三路视觉、关节角和十指触觉控制双手。Sharpa North 在十项实机任务的 100 次零样本测试中成功 65 次。另经微调并遮蔽全部相机后，机器人在 100 次盲抓测试中有 75 次将目标取出箱外。",
+      "sensing": [
+        "Head and wrist RGB cameras",
+        "Joint angles",
+        "Optical tactile sensors on ten fingertips"
+      ],
+      "hand": [
+        "Two 22-DoF Sharpa W01 hands on Sharpa North"
+      ],
+      "task": [
+        "Bimanual manipulation",
+        "Blind object retrieval",
+        "Connector insertion",
+        "Articulated object manipulation"
+      ],
+      "method": [
+        "Hierarchical vision-language planning and control",
+        "Flow matching",
+        "Visuotactile contact encoding",
+        "Future contact prediction"
+      ],
+      "notes_zh": "按 arXiv 署名链接保留团队 Sharpa 和 28 位个人。盲抓试验经过专项微调，首次识别成功与实际取出目标分开统计。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.35449"
+      },
+      "arxiv_id": "2612.35449",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-21T18:44:21Z",
+      "source_url": "https://arxiv.org/abs/2612.35449v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.35449v1",
+        "https://arxiv.org/html/2612.35449v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.35975",
+      "title": "FOVI-Dex: Foveation enables efficient perceptive learning of dexterous manipulation in simulation",
+      "authors": [
+        "Nicholas M. Blauch",
+        "Nicolas Moenne-Loccoz",
+        "Jayjun Lee",
+        "Patrick Yin",
+        "Asif Rana",
+        "Mohak Bhardwaj",
+        "Jessica Yin",
+        "Sam Mady",
+        "Marilyn Reeb",
+        "Karl Van Wyk",
+        "Nathan Ratliff",
+        "Jae-Hyun Jung",
+        "Ruth Rosenholtz",
+        "Ankur Handa",
+        "Gavriel State"
+      ],
+      "date": "2026-12-21",
+      "year": 2026,
+      "scope": "core",
+      "category": "Tactile Dexterous Manipulation",
+      "tags": [
+        "Reinforcement learning",
+        "Sim-to-real",
+        "Dexterous grasping",
+        "Tactile feedback",
+        "Vision",
+        "Proprioception"
+      ],
+      "tldr": "FOVI-Dex learns where to concentrate visual sampling and combines fingertip touch with proprioception to grasp a named object. On eight GPUs it trained at 4.4 times the throughput of fixed high-resolution vision. It succeeded in 39 of 50 zero-shot robot trials, compared with 12 for that baseline.",
+      "tldr_zh": "FOVI-Dex 学习把视觉采样集中在注视点附近，并结合指尖触觉与本体感知抓取指定物体。八卡训练吞吐量为固定高分辨率对照的 4.4 倍。零样本实机测试中，50 次抓取成功 39 次，对照成功 12 次。",
+      "sensing": [
+        "Fixed Basler Dart fisheye camera",
+        "Fingertip tactile sensors",
+        "Proprioception"
+      ],
+      "hand": [
+        "Sharpa Wave W02 on Flexiv Rizon 4s"
+      ],
+      "task": [
+        "Language-guided target selection",
+        "Grasping in clutter"
+      ],
+      "method": [
+        "Foveated ray tracing",
+        "Active gaze control",
+        "Recurrent visuotactile policy",
+        "Proximal policy optimization"
+      ],
+      "notes_zh": "实机从五件物体中抓取指定目标。每个模型用一个固定检查点测试 50 次，仿真与部署使用相同权重。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.35975",
+        "project": "https://fovi-dex.github.io/"
+      },
+      "arxiv_id": "2612.35975",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-21T22:53:08Z",
+      "source_url": "https://arxiv.org/abs/2612.35975v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.35975v1",
+        "https://arxiv.org/pdf/2612.35975v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.36161",
+      "title": "DexDual: Coordination-Aware and Contact-Guided Action Generation for High-DoF Bimanual Dexterous Manipulation",
+      "authors": [
+        "Di Wu",
+        "Hongqing Liu",
+        "Jiahao Zhu",
+        "Wei Chai",
+        "Xuetao Xing",
+        "Huaxia Xia"
+      ],
+      "date": "2026-12-22",
+      "year": 2026,
+      "scope": "core",
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "Bimanual coordination",
+        "Diffusion / flow policy",
+        "Imitation learning",
+        "Vision",
+        "Cross-embodiment",
+        "Dexterous grasping"
+      ],
+      "tldr": "DexDual estimates each hand’s role and uses predicted finger contacts to adjust training weights and action denoising. In physical trials, it packed toys in 16 of 30 attempts and stacked cups in 25 of 30. The corresponding counts for π0.5 were 5 and 8.",
+      "tldr_zh": "DexDual 预测双手分工与各手指接触物体的概率，据此调整训练权重和动作去噪进度。实机玩具装箱成功 16/30 次，叠杯成功 25/30 次，π0.5 分别成功 5 次和 8 次。",
+      "sensing": [
+        "Vision"
+      ],
+      "hand": [
+        "LinkerHand in DexJoCo-X simulation"
+      ],
+      "task": [
+        "Bimanual toy packing",
+        "Cup stacking"
+      ],
+      "method": [
+        "Bimanual coordination embeddings",
+        "Per-finger contact prediction",
+        "Asynchronous flow matching"
+      ],
+      "notes_zh": "实机手型号未明确。接触标签用于训练，执行时依靠接触预测。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.36161"
+      },
+      "arxiv_id": "2612.36161",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-22T02:56:33Z",
+      "source_url": "https://arxiv.org/abs/2612.36161v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.36161v1",
+        "https://arxiv.org/html/2612.36161v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.37032",
+      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "authors": [
+        "Yifan Yang",
+        "Yanlin Jin",
+        "Bowen Yang",
+        "Yunliang Wang",
+        "Zishuo Li",
+        "Zhaowen Zhou",
+        "Changtao Miao",
+        "Zhao Zhang",
+        "Qun Zhang",
+        "Yingtian Xu",
+        "Bo Zhang",
+        "Zhe Li",
+        "Kai Zhu"
+      ],
+      "date": "2026-12-22",
+      "year": 2026,
+      "scope": "core",
+      "category": "Tactile Sensing & Representation",
+      "tags": [
+        "Vision",
+        "Dataset / benchmark"
+      ],
+      "tldr": "FeelFormer predicts hand pose, surface proximity, contact and tactile response from four egocentric frames and camera intrinsics. Pretraining on annotated human videos reduced tactile prediction errors on held-out recordings from three robot-hand datasets. The study did not test closed-loop control.",
+      "tldr_zh": "FeelFormer 从四帧第一视角画面与相机内参预测双手姿态、手物距离、接触和触觉响应。用人类视频标注预训练后，模型在三套真实机械手留出记录上的触觉预测误差均降低。研究未评测实时触觉控制。",
+      "sensing": [
+        "Egocentric RGB video",
+        "Motion capture and tactile gloves for supervision"
+      ],
+      "hand": [
+        "Sharpa Wave (recordings)",
+        "Inspire RH56DFX (recordings)",
+        "Inspire FTP (recordings)"
+      ],
+      "task": [
+        "Hand-object interaction estimation",
+        "Contact detection",
+        "Tactile response forecasting"
+      ],
+      "method": [
+        "Shared hand surface representation",
+        "FeelFormer",
+        "Bidirectional appearance pairing",
+        "Regional contrastive learning"
+      ],
+      "notes_zh": "三套机械手数据分别为 SharpaDex、Xp-Teleop 和 MedTac。各模型在相同机器人示范上微调 1,000 步，评测采用留出记录。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.37032",
+        "project": "https://ant-research.github.io/Touch-AoE/",
+        "code": "https://github.com/ant-research/Touch-AoE"
+      },
+      "arxiv_id": "2612.37032",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-22T13:29:08Z",
+      "source_url": "https://arxiv.org/abs/2612.37032v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.37032v1",
+        "https://arxiv.org/pdf/2612.37032v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.37123",
+      "title": "Linker-IRIS: Imagined References for Interaction Synthesis",
+      "authors": [
+        "Tongyu Wei",
+        "Siyuan Zhang",
+        "Xuetao Xing",
+        "Huaxia Xia"
+      ],
+      "date": "2026-12-22",
+      "year": 2026,
+      "scope": "core",
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "Model-based planning",
+        "Dexterous grasping",
+        "Vision",
+        "Proprioception",
+        "Cross-embodiment"
+      ],
+      "tldr": "Linker-IRIS proposes hand poses and contact locations from generated keyframes, then checks their feasibility against RGB-D scene geometry. With its contact controller disabled, the robot succeeded in 56 of 70 trials across seven grasping and insertion tasks.",
+      "tldr_zh": "Linker-IRIS 从生成的关键帧中提取手势和接触位置，再根据 RGB-D 场景几何筛选可执行动作。实机测试关闭了实时接触控制器，在七项抓取和插入任务中共成功 56/70 次。",
+      "sensing": [
+        "Fixed ZED 2i RGB-D camera",
+        "Arm joint states",
+        "Tool center point pose"
+      ],
+      "hand": [
+        "LinkerHand O6 or O30 on ROKAE AR5"
+      ],
+      "task": [
+        "General and functional grasping",
+        "Tissue extraction",
+        "Peg insertion"
+      ],
+      "method": [
+        "Task keyframe generation",
+        "Geometric contact search",
+        "Kinematic feasibility checks",
+        "Replanning after action chunks"
+      ],
+      "notes_zh": "表 2 的七项实机任务各评测 10 次。表 1 的仿真过程评分和实机成功率采用不同指标。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.37123"
+      },
+      "arxiv_id": "2612.37123",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-22T14:09:53Z",
+      "source_url": "https://arxiv.org/abs/2612.37123v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.37123v1",
+        "https://arxiv.org/pdf/2612.37123v1"
       ],
       "summary_basis": "Codex review of arXiv fulltext (v1)",
       "date_kind": "First arXiv submission"
