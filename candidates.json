@@ -1,8 +1,284 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T07:42:17Z",
+  "updated_at": "2026-12-24T07:45:36Z",
   "rejected_ids": [],
   "items": [
+    {
+      "id": "2612.39744",
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "authors": [
+        "Lennart Röstel",
+        "Johannes Pitz",
+        "Leon Sievers",
+        "Berthold Bäuml"
+      ],
+      "published": "2026-12-23T18:53:43Z",
+      "updated": "2026-12-23T18:53:43Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.39744",
+        "pdf": "https://arxiv.org/pdf/2612.39744"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-24T07:45:36Z",
+      "last_seen": "2026-12-24T07:45:36Z"
+    },
+    {
+      "id": "2612.39639",
+      "title": "TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation",
+      "authors": [
+        "Xingting Li",
+        "Yifan Han",
+        "Yue Yuan",
+        "Wei Hou",
+        "Han Liu",
+        "Congsheng Xu",
+        "Chuqiao Lyu",
+        "Shoujie Li",
+        "Wenbo Ding"
+      ],
+      "published": "2026-12-23T18:05:30Z",
+      "updated": "2026-12-23T18:05:30Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.39639",
+        "pdf": "https://arxiv.org/pdf/2612.39639"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Contact-rich dexterous manipulation requires accurate geometric alignment and fine-grained multi-finger force regulation, yet single-view 3D policies suffer from hand self-occlusion and lack …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-24T07:45:36Z",
+      "last_seen": "2026-12-24T07:45:36Z"
+    },
+    {
+      "id": "2609.03199",
+      "title": "RoboTok: A Scalable Data Engine for Internet Demonstration Video Retrieval and Dexterous Manipulation Learning",
+      "authors": [
+        "Howard Qian",
+        "Yiting Chen",
+        "Yunfei Xie",
+        "Kejia Ren",
+        "Podshara Chanrungmaneekul",
+        "Gaotian Wang",
+        "Bowen Wen",
+        "Chen Wei",
+        "Kaiyu Hang"
+      ],
+      "published": "2026-09-02T22:31:43Z",
+      "updated": "2026-12-23T17:57:16Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.03199",
+        "pdf": "https://arxiv.org/pdf/2609.03199"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… retrieve manipulation-relevant internet demonstrations for training dexterous robot policies. Specifically, we learn a latent motion space from 3D hand trajectories expressed in …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-24T07:45:36Z",
+      "last_seen": "2026-12-24T07:45:36Z"
+    },
+    {
+      "id": "2611.26855",
+      "title": "Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies",
+      "authors": [
+        "Miguel Saavedra-Ruiz",
+        "Anqi Li",
+        "Claudia D'Arpino",
+        "Alperen Degirmenci",
+        "Tucker Hermans",
+        "Fabio Ramos"
+      ],
+      "published": "2026-11-19T22:17:33Z",
+      "updated": "2026-12-23T17:21:39Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.26855",
+        "pdf": "https://arxiv.org/pdf/2611.26855"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… results ranging from long-horizon planning to dexterous manipulation. However, they provide no measure of whether their predicted commands can be trusted, particularly …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-11-23T09:34:42Z",
+      "last_seen": "2026-12-24T07:45:36Z"
+    },
+    {
+      "id": "2612.39492",
+      "title": "FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation",
+      "authors": [
+        "Jiaju Yin",
+        "Ke Zhang",
+        "Jie Tan",
+        "Lixin Xu",
+        "Renjing Xu"
+      ],
+      "published": "2026-12-23T16:50:57Z",
+      "updated": "2026-12-23T16:50:57Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.39492",
+        "pdf": "https://arxiv.org/pdf/2612.39492"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Dexterous in-hand manipulation policies enable robots to reorient objects without setting them down, a skill needed in everyday tasks such as flipping …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-24T07:45:36Z",
+      "last_seen": "2026-12-24T07:45:36Z"
+    },
+    {
+      "id": "2612.39252",
+      "title": "Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents",
+      "authors": [
+        "Qingyu Fan",
+        "Yong Wang",
+        "Lei Zhou",
+        "Jinkun Hao",
+        "Tianyu Wang",
+        "Yanhong Zeng",
+        "Kecheng Zheng",
+        "Xing Zhu",
+        "Yujun Shen",
+        "Zuxuan Wu"
+      ],
+      "published": "2026-12-23T14:52:14Z",
+      "updated": "2026-12-23T14:52:14Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.39252",
+        "pdf": "https://arxiv.org/pdf/2612.39252"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Collecting robot demonstrations for dexterous manipulation at scale is costly. Egocentric human demonstrations capture diverse hand-object interactions and provide scalable supervision for …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-24T07:45:36Z",
+      "last_seen": "2026-12-24T07:45:36Z"
+    },
+    {
+      "id": "2612.01678",
+      "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation",
+      "authors": [
+        "Tengjie Zhu",
+        "Guanzhu Ren",
+        "Tianshuo Yang",
+        "Fulong Liu",
+        "Yuyao Zhu",
+        "Jiancong Ma",
+        "Jiacheng Yang",
+        "Guanyu Cai",
+        "Quanbao Lin",
+        "Zhongshan Liu",
+        "Ru Ying",
+        "Ping Luo",
+        "Xiaokang Yang",
+        "Liang Xu",
+        "Yichao Yan",
+        "Yao Mu"
+      ],
+      "published": "2026-12-01T12:27:04Z",
+      "updated": "2026-12-23T07:57:59Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.01678",
+        "pdf": "https://arxiv.org/pdf/2612.01678"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… intelligence, requiring the integration of locomotion, dexterous manipulation, and adaptive posture control. However, existing datasets and benchmarks offer limited coverage of these …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-02T23:12:12Z",
+      "last_seen": "2026-12-24T07:45:36Z"
+    },
+    {
+      "id": "2612.38303",
+      "title": "DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success",
+      "authors": [
+        "Langyong Shi",
+        "Pengfei Wang",
+        "Runru Zhang",
+        "Chengjin Pi",
+        "Yulong Zhao",
+        "Zhengxu Hou",
+        "Shuo Gao",
+        "Wenli Li",
+        "Lingfei Liao",
+        "Qiangang Zhu",
+        "Wei Cheng",
+        "Chaojie Dong",
+        "Xinyi Quan",
+        "Zixin Ye",
+        "Yongchao Huang",
+        "Chunle Gao",
+        "Yi He",
+        "Yuhang Li",
+        "Tongyu Wei",
+        "Zhiyu Sun",
+        "Huaxia Xia",
+        "Xiaoxiao Hu"
+      ],
+      "published": "2026-12-23T04:33:31Z",
+      "updated": "2026-12-23T04:33:31Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.38303",
+        "pdf": "https://arxiv.org/pdf/2612.38303"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… benchmark for evaluating vision-tactile-language-action policies in dexterous manipulation. Seven tasks cover single-hand control, bimanual coordination, and manipulation of deformable objects. We provide …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-24T07:45:36Z",
+      "last_seen": "2026-12-24T07:45:36Z"
+    },
     {
       "id": "2610.22342",
       "title": "Spark-0: Scaling Spatially Aligned Tactile Pretraining for Robot Dexterous Manipulation",
@@ -48,7 +324,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-10-16T06:12:26Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.37123",
@@ -76,7 +352,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.37032",
@@ -114,7 +390,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.22294",
@@ -153,7 +429,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.36161",
@@ -183,7 +459,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.35975",
@@ -222,7 +498,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.35449",
@@ -277,7 +553,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2610.10855",
@@ -308,7 +584,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2606.31037",
@@ -349,7 +625,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-22T07:49:43Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.34384",
@@ -375,7 +651,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-22T07:49:43Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2611.39251",
@@ -410,7 +686,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-01T17:56:40Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.32395",
@@ -437,7 +713,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-22T07:49:43Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.32297",
@@ -463,7 +739,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-22T07:49:43Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.29351",
@@ -510,7 +786,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-18T07:00:01Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.32233",
@@ -536,7 +812,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-22T07:49:43Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2606.17511",
@@ -578,7 +854,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-22T07:49:43Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.30622",
@@ -609,7 +885,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-21T07:42:59Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2609.24507",
@@ -638,7 +914,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-21T07:42:59Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.30212",
@@ -666,7 +942,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-21T07:42:59Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.30207",
@@ -696,7 +972,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-21T07:42:59Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2609.19666",
@@ -729,7 +1005,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-21T07:42:59Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.30130",
@@ -760,7 +1036,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-21T07:42:59Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.29869",
@@ -791,7 +1067,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-21T07:42:59Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.29333",
@@ -820,7 +1096,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-18T07:00:01Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.28413",
@@ -859,7 +1135,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-18T07:00:01Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.28344",
@@ -889,7 +1165,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-18T07:00:01Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.28310",
@@ -969,7 +1245,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-16T12:46:38Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2611.39288",
@@ -1001,7 +1277,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-01T17:56:40Z",
-      "last_seen": "2026-12-23T07:42:17Z"
+      "last_seen": "2026-12-24T07:45:36Z"
     },
     {
       "id": "2612.26550",
@@ -3129,46 +3405,6 @@
       "last_seen": "2026-12-09T13:22:52Z"
     },
     {
-      "id": "2612.01678",
-      "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation",
-      "authors": [
-        "Tengjie Zhu",
-        "Guanzhu Ren",
-        "Tianshuo Yang",
-        "Fulong Liu",
-        "Yuyao Zhu",
-        "Jiancong Ma",
-        "Jiacheng Yang",
-        "Guanyu Cai",
-        "Quanbao Lin",
-        "Zhongshan Liu",
-        "Ru Ying",
-        "Ping Luo",
-        "Xiaokang Yang",
-        "Liang Xu",
-        "Yichao Yan",
-        "Yao Mu"
-      ],
-      "published": "2026-12-01T12:27:04Z",
-      "updated": "2026-12-02T16:44:24Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.01678",
-        "pdf": "https://arxiv.org/pdf/2612.01678"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… intelligence, requiring the integration of locomotion, dexterous manipulation, and adaptive posture control. However, existing datasets and benchmarks offer limited coverage of these …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-12-02T23:12:12Z",
-      "last_seen": "2026-12-09T13:22:52Z"
-    },
-    {
       "id": "2612.03948",
       "title": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands",
       "authors": [
@@ -4747,36 +4983,6 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-19T09:14:19Z",
-      "last_seen": "2026-11-26T09:55:15Z"
-    },
-    {
-      "id": "2611.26855",
-      "title": "Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies",
-      "authors": [
-        "Miguel Saavedra-Ruiz",
-        "Anqi Li",
-        "Claudia D'Arpino",
-        "Alperen Degirmenci",
-        "Tucker Hermans",
-        "Fabio Ramos"
-      ],
-      "published": "2026-11-19T22:17:33Z",
-      "updated": "2026-11-19T22:17:33Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2611.26855",
-        "pdf": "https://arxiv.org/pdf/2611.26855"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… results ranging from long-horizon planning to dexterous manipulation. However, they provide no measure of whether their predicted commands can be trusted, particularly …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-11-23T09:34:42Z",
       "last_seen": "2026-11-26T09:55:15Z"
     },
     {

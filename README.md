@@ -55,12 +55,12 @@ Each paper has one primary area. Tags add five complementary views: **Policy & l
 
 ## At a glance
 
-<p align="center"><b>350 papers</b> · <b>56 tactile dexterity papers</b> · <b>75 code links</b> · 6 research areas · <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/">browse the collection</a></p>
+<p align="center"><b>356 papers</b> · <b>57 tactile dexterity papers</b> · <b>78 code links</b> · 6 research areas · <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/">browse the collection</a></p>
 
 | Research area | Papers |
 |:--|--:|
-| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Dexterous%20Manipulation">Dexterous Manipulation</a> | 191 |
-| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Tactile%20Dexterous%20Manipulation">Tactile Dexterous Manipulation</a> | 56 |
+| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Dexterous%20Manipulation">Dexterous Manipulation</a> | 196 |
+| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Tactile%20Dexterous%20Manipulation">Tactile Dexterous Manipulation</a> | 57 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Tactile%20Sensing%20%26%20Representation">Tactile Sensing &amp; Representation</a> | 48 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Hand%E2%80%93Object%20Interaction">Hand–Object Interaction</a> | 20 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Grasp%20Synthesis">Grasp Synthesis</a> | 4 |
@@ -88,14 +88,14 @@ The most recent first releases in the curated catalog. Dates below are publicati
 
 | First released | Paper | Research area | Resources |
 |:--|:--|:--|:--|
+| 2026-12-23 | <b>DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.38303">Paper</a> |
+| 2026-12-23 | <b>Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.39252">Paper</a> · <a href="https://robbyant-research.github.io/Ego2Dex/">Project</a> · <a href="https://github.com/robbyant-research/Ego2Dex">Code</a> |
+| 2026-12-23 | <b>FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.39492">Paper</a> · <a href="https://fastwhirl.github.io/">Project</a> · <a href="https://github.com/JiajuYin/FastWhirl">Code</a> |
+| 2026-12-23 | <b>TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation</b> | Tactile Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.39639">Paper</a> · <a href="https://tacspace2026.github.io/">Project</a> |
+| 2026-12-23 | <b>Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.39744">Paper</a> · <a href="https://aidx-lab.org/belief-in-hand/">Project</a> |
 | 2026-12-22 | <b>DexDual: Coordination-Aware and Contact-Guided Action Generation for High-DoF Bimanual Dexterous Manipulation</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.36161">Paper</a> |
 | 2026-12-22 | <b>Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation</b> | Tactile Sensing &amp; Representation | <a href="https://arxiv.org/abs/2612.37032">Paper</a> · <a href="https://ant-research.github.io/Touch-AoE/">Project</a> · <a href="https://github.com/ant-research/Touch-AoE">Code</a> |
 | 2026-12-22 | <b>Linker-IRIS: Imagined References for Interaction Synthesis</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.37123">Paper</a> |
-| 2026-12-21 | <b>AfterImage: Object-Grounded Attention for Vision-Language-Action Policies</b> | Policy Optimization | <a href="https://arxiv.org/abs/2612.34384">Paper</a> · <a href="https://cyanhaze.github.io/projects/AfterImage/">Project</a> · <a href="https://github.com/CyanHaze/AfterImage">Code</a> |
-| 2026-12-21 | <b>DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation</b> | Tactile Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.35449">Paper</a> |
-| 2026-12-21 | <b>FOVI-Dex: Foveation enables efficient perceptive learning of dexterous manipulation in simulation</b> | Tactile Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.35975">Paper</a> · <a href="https://fovi-dex.github.io/">Project</a> |
-| 2026-12-19 | <b>Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation</b> | Tactile Sensing &amp; Representation | <a href="https://arxiv.org/abs/2612.32233">Paper</a> |
-| 2026-12-19 | <b>Tactile World Models for Robotic Grasping and Manipulation</b> | Tactile Sensing &amp; Representation | <a href="https://arxiv.org/abs/2612.32297">Paper</a> |
 
 [View the full catalog](https://breez3young.github.io/Awesome-Dexterous-Manipulation/) for summaries, evaluation context, and combinations of learning, sensing, and task tags.
 <!-- END GENERATED CATALOG -->
