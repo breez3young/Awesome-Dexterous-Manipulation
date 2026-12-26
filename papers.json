@@ -1,6 +1,6 @@
 {
   "title": "Dexterous Manipulation",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "date_semantics": "First public arXiv submission, or journal publication for non-arXiv work. Revision dates are not release dates.",
   "coverage": "Curated literature: 44 unique works from 47 supplied BibTeX records, 2 requested additions, and 12 retained complementary seed papers. Adjacent datasets, general methods, and hardware are labeled separately.",
   "papers": [
@@ -21969,6 +21969,246 @@
       "sources": [
         "https://arxiv.org/abs/2612.39744v1",
         "https://arxiv.org/pdf/2612.39744v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.40583",
+      "title": "LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?",
+      "authors": [
+        "Mingrui Yu",
+        "Yufei Jia",
+        "Hao-Fang Cheng",
+        "Changhao Wang",
+        "Yongpeng Jiang",
+        "Shuqi Zhao",
+        "Yixiao Wang",
+        "Masayoshi Tomizuka"
+      ],
+      "date": "2026-12-24",
+      "year": 2026,
+      "scope": "core",
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "Human motion transfer",
+        "Retargeting",
+        "Reinforcement learning",
+        "Cross-embodiment",
+        "Bimanual coordination",
+        "In-hand manipulation",
+        "Articulated objects"
+      ],
+      "tldr": "LeanRetarget aligns fingertips with the object and compensates for actuator dynamics before learning residual corrections. Simulated Sharpa Wave hands achieved 100% object-tracking success on 50 DexRetargetBench sequences.",
+      "tldr_zh": "LeanRetarget 先对齐指尖与物体的相对位置，补偿执行器动力学带来的偏差，再用强化学习修正动作。仿真 Sharpa Wave 手在 DexRetargetBench 的 50 条序列上取得 100% 的物体跟踪成功率。",
+      "sensing": [
+        "Simulated robot and object states"
+      ],
+      "hand": [
+        "Sharpa Wave (simulation)"
+      ],
+      "task": [
+        "Human-to-robot motion retargeting",
+        "Bimanual manipulation",
+        "In-hand manipulation"
+      ],
+      "method": [
+        "Collision-constrained kinematic retargeting",
+        "Inverse dynamics and iLQR",
+        "Residual FlashSAC"
+      ],
+      "notes_zh": "每条轨迹单独训练策略。成功要求所有帧的物体表面平均距离误差不超过 5 厘米，部件方向和铰链角误差不超过 30 度。论文仅报告仿真评测。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.40583",
+        "project": "https://lean-retarget.github.io/"
+      },
+      "arxiv_id": "2612.40583",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-24T08:39:12Z",
+      "source_url": "https://arxiv.org/abs/2612.40583v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.40583v1",
+        "https://arxiv.org/html/2612.40583v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.40788",
+      "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
+      "authors": [
+        "Haoxuan Xu",
+        "Yinghao Liu",
+        "Chengfeng Zhao",
+        "Haoran Xu",
+        "Yao Sun",
+        "Liang Pan",
+        "Yuan Liu"
+      ],
+      "date": "2026-12-24",
+      "year": 2026,
+      "scope": "core",
+      "category": "Tactile Dexterous Manipulation",
+      "tags": [
+        "Tactile feedback",
+        "Proprioception",
+        "Reinforcement learning",
+        "Human motion transfer",
+        "Retargeting",
+        "Sim-to-real",
+        "Tool use",
+        "Dexterous grasping"
+      ],
+      "tldr": "DexTrust shifts the training reward from approaching an object to tracking its motion once the fingers make contact. On a physical Wuji Hand, policies used fingertip forces to correct noisy video-derived references and succeeded in 76 of 100 trials across ten tasks.",
+      "tldr_zh": "DexTrust 根据指尖接触状态，把训练奖励的重点从接近物体转向跟踪物体运动。实机策略利用指尖力修正单目视频提供的参考动作，在 Wuji Hand 的十项任务、共 100 次实机试验中成功 76 次。",
+      "sensing": [
+        "Fingertip contact forces",
+        "Robot proprioception"
+      ],
+      "hand": [
+        "First-generation Wuji Hand on a Tianji arm"
+      ],
+      "task": [
+        "Dexterous grasping",
+        "Tool use",
+        "Object placement",
+        "Liquid pouring"
+      ],
+      "method": [
+        "Monocular demonstration retargeting",
+        "Contact-gated reward switching",
+        "Residual PPO",
+        "Pre-contact state replay"
+      ],
+      "notes_zh": "单目视频用于生成参考轨迹，每项任务在仿真中单独训练策略。实机每项测试 10 次，任务成功次数介于 5 至 9 次。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.40788",
+        "project": "https://haoxuanxu1024.github.io/DexTrust/"
+      },
+      "arxiv_id": "2612.40788",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-24T11:12:40Z",
+      "source_url": "https://arxiv.org/abs/2612.40788v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.40788v1",
+        "https://arxiv.org/html/2612.40788v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.41132",
+      "title": "COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback",
+      "authors": [
+        "Xing Liu",
+        "Jun Wan",
+        "Haochen Liu",
+        "Zhenyu Zou",
+        "Yunlong Dong"
+      ],
+      "date": "2026-12-24",
+      "year": 2026,
+      "scope": "core",
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "Reinforcement learning",
+        "Sim-to-real",
+        "Human-in-the-loop",
+        "Long-horizon tasks",
+        "Dexterous grasping"
+      ],
+      "tldr": "COLD uses operator comments and robot recordings to edit a simulated policy’s trajectory between physical trials. Seven edits across 40 runs led to one documented 52-second table-leg assembly. The study does not establish an end-to-end success rate.",
+      "tldr_zh": "COLD 在两次实机运行之间，根据操作员反馈与机器人记录修正仿真策略生成的轨迹。经过 40 次运行和 7 轮修改，机器人完成了一次约 52 秒的桌腿装配。现有试验无法估计整项任务的成功率。",
+      "sensing": [
+        "RGB-D recordings between trials",
+        "Recorded joint angles and motor currents"
+      ],
+      "hand": [
+        "GEX GX4M four-finger hand on a 7-DoF arm"
+      ],
+      "task": [
+        "Table-leg assembly",
+        "Grasping",
+        "Insertion",
+        "Screwing"
+      ],
+      "method": [
+        "Open-loop trajectory replay",
+        "Human feedback between trials",
+        "LLM-assisted trajectory editing",
+        "Motion constraint checks"
+      ],
+      "notes_zh": "研究仅覆盖一次实验中的单个任务、单个物体和一名操作员。论文中从 0/5 提升至 3/3 的数据只对应插入阶段。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.41132",
+        "project": "https://prevalenter.github.io/COLD/"
+      },
+      "arxiv_id": "2612.41132",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-24T15:33:52Z",
+      "source_url": "https://arxiv.org/abs/2612.41132v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.41132v1",
+        "https://arxiv.org/html/2612.41132v1"
+      ],
+      "summary_basis": "Codex review of arXiv fulltext (v1)",
+      "date_kind": "First arXiv submission"
+    },
+    {
+      "id": "2612.41434",
+      "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+      "authors": [
+        "Sooyoung Kim",
+        "Nicolas Dickenmann",
+        "Sai Haneesh Allu",
+        "Daniel Wu",
+        "Jack Xu",
+        "Ankit Goyal"
+      ],
+      "date": "2026-12-24",
+      "year": 2026,
+      "scope": "core",
+      "category": "Dexterous Manipulation",
+      "tags": [
+        "Bimanual coordination",
+        "Dexterous grasping",
+        "Vision",
+        "Proprioception",
+        "Dataset / benchmark"
+      ],
+      "tldr": "ProDigi prepares perception and planning tools before seeing a task, then uses three cameras and joint angles to coordinate 57 joints. It solved 110 of 120 simulated tasks under the original scoring and succeeded in 12 of 15 zero-shot trials on a physical Proception 1.",
+      "tldr_zh": "ProDigi 先准备感知与规划工具，再根据三路图像和关节角协调 57 个关节。按原始评分，仿真完成 120 项任务中的 110 项。在 Proception 1 实机上，15 次零样本试验成功 12 次。",
+      "sensing": [
+        "Head camera",
+        "Two wrist cameras",
+        "Joint angles"
+      ],
+      "hand": [
+        "Two ProHands on Proception 1"
+      ],
+      "task": [
+        "Bimanual manipulation",
+        "Waste sorting",
+        "Bowl stacking",
+        "Shape sorting"
+      ],
+      "method": [
+        "LLM-based planning",
+        "Task-independent tool preparation",
+        "Motion verification",
+        "Visual feedback"
+      ],
+      "notes_zh": "仿真每项任务测试一次。作者修正三项计分后报告 113/120。实机测试五项任务，每项三次，推理期间机器人需等待下一段动作。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.41434"
+      },
+      "arxiv_id": "2612.41434",
+      "arxiv_version": 1,
+      "arxiv_updated": "2026-12-24T18:57:01Z",
+      "source_url": "https://arxiv.org/abs/2612.41434v1",
+      "sources": [
+        "https://arxiv.org/abs/2612.41434v1",
+        "https://arxiv.org/html/2612.41434v1"
       ],
       "summary_basis": "Codex review of arXiv fulltext (v1)",
       "date_kind": "First arXiv submission"

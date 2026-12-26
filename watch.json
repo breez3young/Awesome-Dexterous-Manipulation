@@ -1,20 +1,143 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-12-24T07:45:36Z",
+  "last_checked_at": "2026-12-25T07:57:12Z",
   "lookback_days": 7,
-  "window_start": "2026-12-17T07:45:36Z",
+  "window_start": "2026-12-18T07:57:12Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 263,
-  "recent_match_count": 38,
-  "new_candidate_count": 6,
-  "updated_candidate_count": 2,
+  "candidate_count": 268,
+  "recent_match_count": 32,
+  "new_candidate_count": 5,
+  "updated_candidate_count": 1,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2612.41434",
+      "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+      "published": "2026-12-24T18:57:01Z",
+      "updated": "2026-12-24T18:57:01Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.41434",
+        "pdf": "https://arxiv.org/pdf/2612.41434"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.41132",
+      "title": "COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback",
+      "published": "2026-12-24T15:33:52Z",
+      "updated": "2026-12-24T15:33:52Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.41132",
+        "pdf": "https://arxiv.org/pdf/2612.41132"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… problem of reinforcement learning in long-horizon dexterous manipulation."
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.40788",
+      "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
+      "published": "2026-12-24T11:12:40Z",
+      "updated": "2026-12-24T11:12:40Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.40788",
+        "pdf": "https://arxiv.org/pdf/2612.40788"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Learning dexterous manipulation from human videos is important for scaling robot skills. A common approach estimates the hand and object poses from …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.40755",
+      "title": "A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing",
+      "published": "2026-12-24T10:55:09Z",
+      "updated": "2026-12-24T10:55:09Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.40755",
+        "pdf": "https://arxiv.org/pdf/2612.40755"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… processor for low-latency reaction with scalable dexterous-hand sensing, supporting vision-based and taxel-array inputs. It features morphology-aware pruning for 1kHz contact monitoring, reconfigurable …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.37032",
+      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "published": "2026-12-22T13:29:08Z",
+      "updated": "2026-12-24T10:33:24Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.37032",
+        "pdf": "https://arxiv.org/pdf/2612.37032"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.40583",
+      "title": "LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?",
+      "published": "2026-12-24T08:39:12Z",
+      "updated": "2026-12-24T08:39:12Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.40583",
+        "pdf": "https://arxiv.org/pdf/2612.40583"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… interactions, enabling scalable data generation for dexterous manipulation. To address the high-dimensional, nonconvex optimization problem of contact-rich hand-object interactions, existing methods have …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2612.39744",
       "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
@@ -215,27 +338,6 @@
         {
           "source": "abstract",
           "text": "Training System1 for dexterous manipulation requires substantial robot interaction data, and generalization to unfamiliar tasks remains challenging. However, removing System1 would place …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2612.37032",
-      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-      "published": "2026-12-22T13:29:08Z",
-      "updated": "2026-12-22T13:29:08Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.37032",
-        "pdf": "https://arxiv.org/pdf/2612.37032"
-      },
-      "matched_topics": [
-        "dexterous",
-        "tactile"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in …"
         }
       ],
       "review_status": "pending"
