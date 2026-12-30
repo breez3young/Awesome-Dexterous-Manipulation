@@ -1,8 +1,394 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T07:57:12Z",
+  "updated_at": "2026-12-29T08:43:25Z",
   "rejected_ids": [],
   "items": [
+    {
+      "id": "2610.26854",
+      "title": "Physical Words: A Vocabulary for Structuring Latent Reasoning in Robot Manipulation",
+      "authors": [
+        "Jiaming Liu",
+        "Xinghao Zhu",
+        "Yiming Zhang",
+        "Shanghang Zhang",
+        "Yinxi Wang",
+        "Yichu Yang",
+        "Zhuoyang Liu",
+        "Dantong Niu",
+        "Soha Pouya",
+        "Juekun Li",
+        "Yan Chang"
+      ],
+      "published": "2026-10-19T17:59:54Z",
+      "updated": "2026-12-28T16:42:27Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.26854",
+        "pdf": "https://arxiv.org/pdf/2610.26854"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… real-world tasks using bimanual grippers and dexterous hands. Further evaluations demonstrate that our structured latent reasoning framework generalizes to unseen scenarios and …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-10-20T06:23:48Z",
+      "last_seen": "2026-12-29T08:43:25Z"
+    },
+    {
+      "id": "2612.44851",
+      "title": "MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents",
+      "authors": [
+        "Yang Li",
+        "Wenyuan Sheng",
+        "Hao Zhou",
+        "Zhehan Li",
+        "Feng Yan",
+        "Lin Ma",
+        "Chao Yang"
+      ],
+      "published": "2026-12-28T13:42:29Z",
+      "updated": "2026-12-28T13:42:29Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.44851",
+        "pdf": "https://arxiv.org/pdf/2612.44851"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "A dexterous intent never specifies how the fingers should contact the object, often omits the finger motion, and is accompanied by an …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-29T08:43:25Z",
+      "last_seen": "2026-12-29T08:43:25Z"
+    },
+    {
+      "id": "2612.44304",
+      "title": "Paidex: Dense Interaction Caption is All You Need",
+      "authors": [
+        "Primotion Team",
+        "Shiyi Liang",
+        "Xinpan Meng",
+        "Tong Lin",
+        "Haisen He",
+        "Yifan Bai",
+        "Zihao Liu",
+        "Siyi Lang",
+        "Yiming Mao",
+        "Zhijie Kang",
+        "Chi Zhang",
+        "Chunsen Huang",
+        "Hanqi Zhang",
+        "Gangcheng Zhang",
+        "Xinyuan Chang",
+        "Zhiheng Ma"
+      ],
+      "published": "2026-12-28T05:58:43Z",
+      "updated": "2026-12-28T05:58:43Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.44304",
+        "pdf": "https://arxiv.org/pdf/2612.44304"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "What limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task description can span many hand movements, allowing …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-29T08:43:25Z",
+      "last_seen": "2026-12-29T08:43:25Z"
+    },
+    {
+      "id": "2612.44148",
+      "title": "EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid",
+      "authors": [
+        "Junhang Wei",
+        "Wenjia Li",
+        "Chaofan Zhang",
+        "Ziming Dou",
+        "Wenkai Xie",
+        "Zhentao Fu",
+        "Xingyu Zhang",
+        "Shengxuan Fan",
+        "Ziyi Wang",
+        "Wenxuan Ma",
+        "Chao Xue",
+        "Xin Hu",
+        "Shuo Wang",
+        "Bibo Fei",
+        "Shaowei Cui"
+      ],
+      "published": "2026-12-28T02:55:20Z",
+      "updated": "2026-12-28T02:55:20Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.44148",
+        "pdf": "https://arxiv.org/pdf/2612.44148"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Egocentric human video scales dexterous manipulation data collection yet lacks the high-dimensional tactile sensing needed for contact-rich tasks. Parallel-jaw grippers and bulky …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-29T08:43:25Z",
+      "last_seen": "2026-12-29T08:43:25Z"
+    },
+    {
+      "id": "2502.09960",
+      "title": "AlloTele: Control Authority Allocation for Robotic Teleoperation",
+      "authors": [
+        "Jianshu Zhou",
+        "Junyuan Xue",
+        "Boyuan Liang",
+        "Yitong Li",
+        "Jian Liu",
+        "Wenyu Liang",
+        "Tong Heng Lee",
+        "Masayoshi Tomizuka"
+      ],
+      "published": "2025-02-14T07:36:26Z",
+      "updated": "2026-12-27T06:30:14Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2502.09960",
+        "pdf": "https://arxiv.org/pdf/2502.09960"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… three systems demonstrate precision-critical, bimanual, and dexterous manipulation. In the temporal-allocation comparisons, mean completion times among successful trials are lower for most …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-29T08:43:25Z",
+      "last_seen": "2026-12-29T08:43:25Z"
+    },
+    {
+      "id": "2612.43260",
+      "title": "DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling",
+      "authors": [
+        "Yibiao Hu",
+        "Haoyu Zhao",
+        "Xudong Wang",
+        "Weiguang Zhao",
+        "Xun Xu",
+        "Ziyi Ye",
+        "Hong Han",
+        "Zuxuan Wu",
+        "Shuicheng Yan"
+      ],
+      "published": "2026-12-27T05:47:32Z",
+      "updated": "2026-12-27T05:47:32Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.43260",
+        "pdf": "https://arxiv.org/pdf/2612.43260"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… a visuotactile framework for long-horizon bimanual dexterous manipulation that uses touch to correct grasps and track task progress. The Visuotactile Action Policy …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-29T08:43:25Z",
+      "last_seen": "2026-12-29T08:43:25Z"
+    },
+    {
+      "id": "2412.10694",
+      "title": "Grasp What You Want: Embodied Dexterous Grasping System Driven by Your Voice",
+      "authors": [
+        "Kai Ye",
+        "Junliang Li",
+        "Haolan Kang",
+        "Mingxuan Liang",
+        "Yuhang Wu",
+        "Zhenhua Liu",
+        "Huiping Zhuang",
+        "Rui Huang",
+        "Yongquan Chen"
+      ],
+      "published": "2024-12-14T05:54:32Z",
+      "updated": "2026-12-26T17:02:40Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2412.10694",
+        "pdf": "https://arxiv.org/pdf/2412.10694"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… incorporating principles like the thumb-object axis, multi-finger wrapping, and fingertip interaction with an object's contact mechanics. We also design experiments to assess …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-29T08:43:25Z",
+      "last_seen": "2026-12-29T08:43:25Z"
+    },
+    {
+      "id": "2612.42851",
+      "title": "Feel2Improve: Understanding RL Refinement of Visuotactile Diffusion Policies",
+      "authors": [
+        "Temitope Ibrahim Amosa",
+        "Md Rakibul Islam Prince",
+        "Quan Khanh Luu",
+        "Yu She"
+      ],
+      "published": "2026-12-26T14:50:08Z",
+      "updated": "2026-12-26T14:50:08Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.42851",
+        "pdf": "https://arxiv.org/pdf/2612.42851"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… images better support surface-property perception and in-hand geometric reasoning. However, RL cannot compensate for missing sensory information, as vision-only ball sorting remains …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-29T08:43:25Z",
+      "last_seen": "2026-12-29T08:43:25Z"
+    },
+    {
+      "id": "2612.37123",
+      "title": "Linker-DREAM: Drafted Reference keyframes for Embodied Action Mapping",
+      "authors": [
+        "Tongyu Wei",
+        "Siyuan Zhang",
+        "Xuetao Xing",
+        "Huaxia Xia"
+      ],
+      "published": "2026-12-22T14:09:53Z",
+      "updated": "2026-12-26T06:23:56Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.37123",
+        "pdf": "https://arxiv.org/pdf/2612.37123"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Training System1 for dexterous manipulation requires substantial robot interaction data, and generalization to unfamiliar tasks remains challenging. However, removing System1 would place …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-23T07:42:17Z",
+      "last_seen": "2026-12-29T08:43:25Z"
+    },
+    {
+      "id": "2612.42549",
+      "title": "Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation",
+      "authors": [
+        "Zhenchen Dong",
+        "Qiuyou Lian",
+        "Zaiyang Liu",
+        "Yide Liu"
+      ],
+      "published": "2026-12-26T05:46:59Z",
+      "updated": "2026-12-26T05:46:59Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.42549",
+        "pdf": "https://arxiv.org/pdf/2612.42549"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… lets the model perform highly dynamic dexterous manipulation."
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-29T08:43:25Z",
+      "last_seen": "2026-12-29T08:43:25Z"
+    },
+    {
+      "id": "2612.42300",
+      "title": "DexHarness: Harness Learning for Dexterous Manipulation",
+      "authors": [
+        "Dongjae Jeon",
+        "Hyunseung Kim",
+        "Kangwook Lee"
+      ],
+      "published": "2026-12-25T17:37:37Z",
+      "updated": "2026-12-25T17:37:37Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.42300",
+        "pdf": "https://arxiv.org/pdf/2612.42300"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… studies have reported limited success on dexterous manipulation tasks that require fine coordination of multiple fingers. In this work, we investigate whether …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-29T08:43:25Z",
+      "last_seen": "2026-12-29T08:43:25Z"
+    },
+    {
+      "id": "2612.41909",
+      "title": "DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement",
+      "authors": [
+        "Changhong He",
+        "Xuetao Xing",
+        "Zhibo Zhang"
+      ],
+      "published": "2026-12-25T08:03:51Z",
+      "updated": "2026-12-25T08:03:51Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.41909",
+        "pdf": "https://arxiv.org/pdf/2612.41909"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "In contact-rich dexterous manipulation, world models enable action refinement before execution by predicting action consequences. However, existing world models primarily rely on …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-29T08:43:25Z",
+      "last_seen": "2026-12-29T08:43:25Z"
+    },
     {
       "id": "2612.41434",
       "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
@@ -31,7 +417,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2612.41132",
@@ -60,7 +446,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2612.40788",
@@ -92,7 +478,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2612.40755",
@@ -128,7 +514,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2612.37032",
@@ -166,7 +552,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2612.40583",
@@ -198,7 +584,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2612.39744",
@@ -227,7 +613,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-24T07:45:36Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2612.39639",
@@ -261,7 +647,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-24T07:45:36Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2609.03199",
@@ -294,7 +680,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-24T07:45:36Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2611.26855",
@@ -324,7 +710,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-23T09:34:42Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2612.39492",
@@ -353,7 +739,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-24T07:45:36Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2612.39252",
@@ -387,7 +773,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-24T07:45:36Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2612.01678",
@@ -427,7 +813,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-02T23:12:12Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2612.38303",
@@ -474,7 +860,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-24T07:45:36Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2610.22342",
@@ -521,35 +907,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-10-16T06:12:26Z",
-      "last_seen": "2026-12-25T07:57:12Z"
-    },
-    {
-      "id": "2612.37123",
-      "title": "Linker-IRIS: Imagined References for Interaction Synthesis",
-      "authors": [
-        "Tongyu Wei",
-        "Siyuan Zhang",
-        "Xuetao Xing",
-        "Huaxia Xia"
-      ],
-      "published": "2026-12-22T14:09:53Z",
-      "updated": "2026-12-22T14:09:53Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.37123",
-        "pdf": "https://arxiv.org/pdf/2612.37123"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "Training System1 for dexterous manipulation requires substantial robot interaction data, and generalization to unfamiliar tasks remains challenging. However, removing System1 would place …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2612.22294",
@@ -588,7 +946,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-15T20:46:43Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-29T08:43:25Z"
     },
     {
       "id": "2612.36161",
@@ -618,7 +976,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-28T08:40:59Z"
     },
     {
       "id": "2612.35975",
@@ -657,7 +1015,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-28T08:40:59Z"
     },
     {
       "id": "2612.35449",
@@ -712,7 +1070,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-28T08:40:59Z"
     },
     {
       "id": "2610.10855",
@@ -743,7 +1101,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-28T08:40:59Z"
     },
     {
       "id": "2606.31037",
@@ -784,7 +1142,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-22T07:49:43Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-28T08:40:59Z"
     },
     {
       "id": "2612.34384",
@@ -810,7 +1168,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-22T07:49:43Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-28T08:40:59Z"
     },
     {
       "id": "2611.39251",
@@ -845,7 +1203,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-01T17:56:40Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-26T07:40:23Z"
     },
     {
       "id": "2612.32395",
@@ -872,7 +1230,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-22T07:49:43Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-26T07:40:23Z"
     },
     {
       "id": "2612.32297",
@@ -898,7 +1256,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-22T07:49:43Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-26T07:40:23Z"
     },
     {
       "id": "2612.29351",
@@ -945,7 +1303,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-18T07:00:01Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-26T07:40:23Z"
     },
     {
       "id": "2612.32233",
@@ -971,7 +1329,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-22T07:49:43Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-26T07:40:23Z"
     },
     {
       "id": "2606.17511",
@@ -1013,7 +1371,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-22T07:49:43Z",
-      "last_seen": "2026-12-25T07:57:12Z"
+      "last_seen": "2026-12-26T07:40:23Z"
     },
     {
       "id": "2612.30622",
@@ -7853,42 +8211,6 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-10-15T06:16:26Z",
-      "last_seen": "2026-10-28T07:12:27Z"
-    },
-    {
-      "id": "2610.26854",
-      "title": "Physical Words: A Vocabulary for Structuring Latent Reasoning in Robot Manipulation",
-      "authors": [
-        "Jiaming Liu",
-        "Xinghao Zhu",
-        "Yiming Zhang",
-        "Shanghang Zhang",
-        "Yinxi Wang",
-        "Yichu Yang",
-        "Zhuoyang Liu",
-        "Dantong Niu",
-        "Soha Pouya",
-        "Juekun Li",
-        "Yan Chang"
-      ],
-      "published": "2026-10-19T17:59:54Z",
-      "updated": "2026-10-21T14:35:08Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2610.26854",
-        "pdf": "https://arxiv.org/pdf/2610.26854"
-      },
-      "matched_topics": [
-        "dexterous",
-        "tactile"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… real-world tasks using bimanual grippers and dexterous hands. Further evaluations demonstrate that our structured latent reasoning framework generalizes to unseen scenarios and …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-10-20T06:23:48Z",
       "last_seen": "2026-10-28T07:12:27Z"
     },
     {

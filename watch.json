@@ -1,20 +1,265 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-12-25T07:57:12Z",
+  "last_checked_at": "2026-12-29T08:43:25Z",
   "lookback_days": 7,
-  "window_start": "2026-12-18T07:57:12Z",
+  "window_start": "2026-12-22T08:43:25Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 268,
-  "recent_match_count": 32,
-  "new_candidate_count": 5,
-  "updated_candidate_count": 1,
+  "candidate_count": 278,
+  "recent_match_count": 29,
+  "new_candidate_count": 10,
+  "updated_candidate_count": 2,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2610.26854",
+      "title": "Physical Words: A Vocabulary for Structuring Latent Reasoning in Robot Manipulation",
+      "published": "2026-10-19T17:59:54Z",
+      "updated": "2026-12-28T16:42:27Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.26854",
+        "pdf": "https://arxiv.org/pdf/2610.26854"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… real-world tasks using bimanual grippers and dexterous hands. Further evaluations demonstrate that our structured latent reasoning framework generalizes to unseen scenarios and …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.44851",
+      "title": "MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents",
+      "published": "2026-12-28T13:42:29Z",
+      "updated": "2026-12-28T13:42:29Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.44851",
+        "pdf": "https://arxiv.org/pdf/2612.44851"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "A dexterous intent never specifies how the fingers should contact the object, often omits the finger motion, and is accompanied by an …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.44304",
+      "title": "Paidex: Dense Interaction Caption is All You Need",
+      "published": "2026-12-28T05:58:43Z",
+      "updated": "2026-12-28T05:58:43Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.44304",
+        "pdf": "https://arxiv.org/pdf/2612.44304"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "What limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task description can span many hand movements, allowing …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.44148",
+      "title": "EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid",
+      "published": "2026-12-28T02:55:20Z",
+      "updated": "2026-12-28T02:55:20Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.44148",
+        "pdf": "https://arxiv.org/pdf/2612.44148"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Egocentric human video scales dexterous manipulation data collection yet lacks the high-dimensional tactile sensing needed for contact-rich tasks. Parallel-jaw grippers and bulky …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2502.09960",
+      "title": "AlloTele: Control Authority Allocation for Robotic Teleoperation",
+      "published": "2025-02-14T07:36:26Z",
+      "updated": "2026-12-27T06:30:14Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2502.09960",
+        "pdf": "https://arxiv.org/pdf/2502.09960"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… three systems demonstrate precision-critical, bimanual, and dexterous manipulation. In the temporal-allocation comparisons, mean completion times among successful trials are lower for most …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.43260",
+      "title": "DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling",
+      "published": "2026-12-27T05:47:32Z",
+      "updated": "2026-12-27T05:47:32Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.43260",
+        "pdf": "https://arxiv.org/pdf/2612.43260"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… a visuotactile framework for long-horizon bimanual dexterous manipulation that uses touch to correct grasps and track task progress. The Visuotactile Action Policy …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2412.10694",
+      "title": "Grasp What You Want: Embodied Dexterous Grasping System Driven by Your Voice",
+      "published": "2024-12-14T05:54:32Z",
+      "updated": "2026-12-26T17:02:40Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2412.10694",
+        "pdf": "https://arxiv.org/pdf/2412.10694"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… incorporating principles like the thumb-object axis, multi-finger wrapping, and fingertip interaction with an object's contact mechanics. We also design experiments to assess …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.42851",
+      "title": "Feel2Improve: Understanding RL Refinement of Visuotactile Diffusion Policies",
+      "published": "2026-12-26T14:50:08Z",
+      "updated": "2026-12-26T14:50:08Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.42851",
+        "pdf": "https://arxiv.org/pdf/2612.42851"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… images better support surface-property perception and in-hand geometric reasoning. However, RL cannot compensate for missing sensory information, as vision-only ball sorting remains …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.37123",
+      "title": "Linker-DREAM: Drafted Reference keyframes for Embodied Action Mapping",
+      "published": "2026-12-22T14:09:53Z",
+      "updated": "2026-12-26T06:23:56Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.37123",
+        "pdf": "https://arxiv.org/pdf/2612.37123"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Training System1 for dexterous manipulation requires substantial robot interaction data, and generalization to unfamiliar tasks remains challenging. However, removing System1 would place …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.42549",
+      "title": "Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation",
+      "published": "2026-12-26T05:46:59Z",
+      "updated": "2026-12-26T05:46:59Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.42549",
+        "pdf": "https://arxiv.org/pdf/2612.42549"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… lets the model perform highly dynamic dexterous manipulation."
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.42300",
+      "title": "DexHarness: Harness Learning for Dexterous Manipulation",
+      "published": "2026-12-25T17:37:37Z",
+      "updated": "2026-12-25T17:37:37Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.42300",
+        "pdf": "https://arxiv.org/pdf/2612.42300"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… studies have reported limited success on dexterous manipulation tasks that require fine coordination of multiple fingers. In this work, we investigate whether …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.41909",
+      "title": "DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement",
+      "published": "2026-12-25T08:03:51Z",
+      "updated": "2026-12-25T08:03:51Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.41909",
+        "pdf": "https://arxiv.org/pdf/2612.41909"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "In contact-rich dexterous manipulation, world models enable action refinement before execution by predicting action consequences. However, existing world models primarily rely on …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2612.41434",
       "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
@@ -318,26 +563,6 @@
         {
           "source": "abstract",
           "text": "… pretraining but often struggle with contact-rich dexterous manipulation, where force, compliance, and incipient slip are hard to observe from images. We present …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2612.37123",
-      "title": "Linker-IRIS: Imagined References for Interaction Synthesis",
-      "published": "2026-12-22T14:09:53Z",
-      "updated": "2026-12-22T14:09:53Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.37123",
-        "pdf": "https://arxiv.org/pdf/2612.37123"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "Training System1 for dexterous manipulation requires substantial robot interaction data, and generalization to unfamiliar tasks remains challenging. However, removing System1 would place …"
         }
       ],
       "review_status": "pending"
@@ -4856,27 +5081,6 @@
         {
           "source": "abstract",
           "text": "… especially for fine articulation necessary for dexterous manipulation. We present the design, fabrication, modeling, and testing of a personalized pneumatically-actuated soft robotic …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2610.26854",
-      "title": "Physical Words: A Vocabulary for Structuring Latent Reasoning in Robot Manipulation",
-      "published": "2026-10-19T17:59:54Z",
-      "updated": "2026-10-21T14:35:08Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2610.26854",
-        "pdf": "https://arxiv.org/pdf/2610.26854"
-      },
-      "matched_topics": [
-        "dexterous",
-        "tactile"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… real-world tasks using bimanual grippers and dexterous hands. Further evaluations demonstrate that our structured latent reasoning framework generalizes to unseen scenarios and …"
         }
       ],
       "review_status": "pending"

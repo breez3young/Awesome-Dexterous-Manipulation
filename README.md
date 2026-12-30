@@ -55,15 +55,15 @@ Each paper has one primary area. Tags add five complementary views: **Policy & l
 
 ## At a glance
 
-<p align="center"><b>360 papers</b> · <b>58 tactile dexterity papers</b> · <b>78 code links</b> · 6 research areas · <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/">browse the collection</a></p>
+<p align="center"><b>370 papers</b> · <b>59 tactile dexterity papers</b> · <b>80 code links</b> · 6 research areas · <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/">browse the collection</a></p>
 
 | Research area | Papers |
 |:--|--:|
-| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Dexterous%20Manipulation">Dexterous Manipulation</a> | 199 |
-| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Tactile%20Dexterous%20Manipulation">Tactile Dexterous Manipulation</a> | 58 |
-| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Tactile%20Sensing%20%26%20Representation">Tactile Sensing &amp; Representation</a> | 48 |
+| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Dexterous%20Manipulation">Dexterous Manipulation</a> | 206 |
+| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Tactile%20Dexterous%20Manipulation">Tactile Dexterous Manipulation</a> | 59 |
+| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Tactile%20Sensing%20%26%20Representation">Tactile Sensing &amp; Representation</a> | 49 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Hand%E2%80%93Object%20Interaction">Hand–Object Interaction</a> | 20 |
-| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Grasp%20Synthesis">Grasp Synthesis</a> | 4 |
+| <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Grasp%20Synthesis">Grasp Synthesis</a> | 5 |
 | <a href="https://breez3young.github.io/Awesome-Dexterous-Manipulation/?area=Policy%20Optimization">Policy Optimization</a> | 31 |
 
 Counts describe this curated collection. Code links may cover data tools, simulation, or hardware rather than a complete policy implementation. Explore release trends and tag distributions in [Stats](https://breez3young.github.io/Awesome-Dexterous-Manipulation/#stats).
@@ -88,14 +88,14 @@ The most recent first releases in the curated catalog. Dates below are publicati
 
 | First released | Paper | Research area | Resources |
 |:--|:--|:--|:--|
-| 2026-12-24 | <b>LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.40583">Paper</a> · <a href="https://lean-retarget.github.io/">Project</a> |
-| 2026-12-24 | <b>DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos</b> | Tactile Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.40788">Paper</a> · <a href="https://haoxuanxu1024.github.io/DexTrust/">Project</a> |
-| 2026-12-24 | <b>COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.41132">Paper</a> · <a href="https://prevalenter.github.io/COLD/">Project</a> |
-| 2026-12-24 | <b>ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.41434">Paper</a> |
-| 2026-12-23 | <b>DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.38303">Paper</a> |
-| 2026-12-23 | <b>Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.39252">Paper</a> · <a href="https://robbyant-research.github.io/Ego2Dex/">Project</a> · <a href="https://github.com/robbyant-research/Ego2Dex">Code</a> |
-| 2026-12-23 | <b>FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.39492">Paper</a> · <a href="https://fastwhirl.github.io/">Project</a> · <a href="https://github.com/JiajuYin/FastWhirl">Code</a> |
-| 2026-12-23 | <b>TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation</b> | Tactile Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.39639">Paper</a> · <a href="https://tacspace2026.github.io/">Project</a> |
+| 2026-12-28 | <b>EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid</b> | Tactile Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.44148">Paper</a> · <a href="https://dev.imprintx.cn/egotui">Project</a> |
+| 2026-12-28 | <b>Paidex: Dense Interaction Caption is All You Need</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.44304">Paper</a> · <a href="https://primotion-ai.github.io/Paidex/">Project</a> · <a href="https://github.com/primotion-ai/Paidex">Code</a> |
+| 2026-12-28 | <b>MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.44851">Paper</a> |
+| 2026-12-27 | <b>DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.43260">Paper</a> · <a href="https://hybdxxw.github.io/DexTacMimic/">Project</a> |
+| 2026-12-26 | <b>Bringing $\pi_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.42549">Paper</a> |
+| 2026-12-26 | <b>Feel2Improve: Understanding RL Refinement of Visuotactile Diffusion Policies</b> | Tactile Sensing &amp; Representation | <a href="https://arxiv.org/abs/2612.42851">Paper</a> |
+| 2026-12-25 | <b>DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.41909">Paper</a> |
+| 2026-12-25 | <b>DexHarness: Harness Learning for Dexterous Manipulation</b> | Dexterous Manipulation | <a href="https://arxiv.org/abs/2612.42300">Paper</a> · <a href="https://krafton.ai/blog/dexharness/">Project</a> · <a href="https://github.com/krafton-ai/DexHarness">Code</a> |
 
 [View the full catalog](https://breez3young.github.io/Awesome-Dexterous-Manipulation/) for summaries, evaluation context, and combinations of learning, sensing, and task tags.
 <!-- END GENERATED CATALOG -->
