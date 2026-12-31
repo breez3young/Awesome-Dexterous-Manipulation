@@ -1,20 +1,101 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-12-29T08:43:25Z",
+  "last_checked_at": "2026-12-30T08:22:39Z",
   "lookback_days": 7,
-  "window_start": "2026-12-22T08:43:25Z",
+  "window_start": "2026-12-23T08:22:39Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 278,
-  "recent_match_count": 29,
-  "new_candidate_count": 10,
-  "updated_candidate_count": 2,
+  "candidate_count": 282,
+  "recent_match_count": 28,
+  "new_candidate_count": 4,
+  "updated_candidate_count": 0,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2612.47051",
+      "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+      "published": "2026-12-29T17:55:06Z",
+      "updated": "2026-12-29T17:55:06Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.47051",
+        "pdf": "https://arxiv.org/pdf/2612.47051"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.46069",
+      "title": "V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming",
+      "published": "2026-12-29T06:58:53Z",
+      "updated": "2026-12-29T06:58:53Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.46069",
+        "pdf": "https://arxiv.org/pdf/2612.46069"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Vision-guided precision dexterous manipulation demands tight coupling between open-world visual perception and geometrically accurate closed-loop control. Recent weight-space programming methods enable foundation …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2607.28391",
+      "title": "TacWAM: Anchor-Guided World Action Model with Mechanics-Aware Tactile Prediction",
+      "published": "2026-07-30T15:47:01Z",
+      "updated": "2026-12-29T06:29:03Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.28391",
+        "pdf": "https://arxiv.org/pdf/2607.28391"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… grasping, sustained surface contact, and dynamic in-hand manipulation. TacWAM achieves an average success rate of 75.0%, exceeding the strongest evaluated baseline by …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.45982",
+      "title": "One Action Protocol for All Robots",
+      "published": "2026-12-29T05:50:23Z",
+      "updated": "2026-12-29T05:50:23Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.45982",
+        "pdf": "https://arxiv.org/pdf/2612.45982"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… retargeting, and substep feedback. Across arms, multifingered hands, mobile manipulators, quadrupeds, and humanoids in simulation and on hardware, one protocol executes multi-robot …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2610.26854",
       "title": "Physical Words: A Vocabulary for Structuring Latent Reasoning in Robot Manipulation",

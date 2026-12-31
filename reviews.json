@@ -35262,6 +35262,431 @@
           "paraphrase": "第 4 节说明解码器在仿真每步读取模拟触觉。第 6 节明确所有结果来自仿真，未验证实机触觉部署。"
         }
       }
+    },
+    {
+      "key": "2607.28391|v3|2026-12-29T06:29:03+00:00|dexterous-v1",
+      "digest": "a322b72a6a99e3cc28552b0c2045bf849bff16275ad753b548adfa4cf9d7efb5",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-31T05:26:57Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2607.28391",
+          "version": 3,
+          "title": "TacWAM: Anchor-Guided World Action Model with Mechanics-Aware Tactile Prediction",
+          "authors": [
+            "Lei Jin",
+            "Yiding Ma",
+            "Xin Zhang",
+            "Chen Gao",
+            "Wei Wu",
+            "Yong Li"
+          ],
+          "published": "2026-07-30T15:47:01Z",
+          "updated": "2026-12-29T06:29:03Z",
+          "url": "https://arxiv.org/abs/2607.28391v3",
+          "primary_urls": [
+            "https://arxiv.org/html/2607.28391v3",
+            "https://github.com/tsinghua-fib-lab/TacWAM"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "论文提出触觉表征和历史编码方法，实机策略直接读取夹爪两侧的接触信息。评测使用夹爪，作为触觉感知与表征方向的相关研究收录。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2607.28391v3",
+            "section": "Abstract, Submission history",
+            "paraphrase": "TacWAM 联合学习动作生成与未来触觉预测，将当前可测信号和未来预测目标分开。第 3 版沿用 2026 年 7 月的初投日期。"
+          },
+          {
+            "url": "https://arxiv.org/html/2607.28391v3",
+            "section": "§§3.1, 3.3–3.6, Table 1, Appendix A.6",
+            "paraphrase": "将双侧触觉图像、稠密力场和形变流编码为当前接触表征，并融合截至当前的 32 帧触觉历史。注意力掩码阻止动作分支直接读取未来的视觉和触觉信息。"
+          },
+          {
+            "url": "https://arxiv.org/html/2607.28391v3",
+            "section": "§§4.1–4.2, Table 2",
+            "paraphrase": "薯片抓取、樱桃抓取、白板擦拭及转笔放置各测试 20 次，成功率依次为 90%、70%、75% 和 65%。四项平均为 75%，VT-WAM 为 37.5%。"
+          }
+        ],
+        "paper": {
+          "id": "2607.28391",
+          "title": "TacWAM: Anchor-Guided World Action Model with Mechanics-Aware Tactile Prediction",
+          "authors": [
+            "Lei Jin",
+            "Yiding Ma",
+            "Xin Zhang",
+            "Chen Gao",
+            "Wei Wu",
+            "Yong Li"
+          ],
+          "date": "2026-07-30",
+          "year": 2026,
+          "scope": "adjacent",
+          "category": "Tactile Sensing & Representation",
+          "tags": [
+            "Imitation learning",
+            "Diffusion / flow policy",
+            "Tactile feedback",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "TacWAM uses live touch from both sides of a gripper and recent contact history to generate actions. Predicting future touch provides training supervision. Across four physical grasping, wiping and pen-reorientation tasks, TacWAM succeeded in 60 of 80 trials, compared with 30 for VT-WAM.",
+          "tldr_zh": "TacWAM 结合夹爪两侧的实时触觉和近期接触历史生成动作，并用未来触觉预测辅助训练。在抓取、擦拭和转笔放置等四项实机任务中，TacWAM 在 80 次试验中成功 60 次，VT-WAM 成功 30 次。",
+          "sensing": [
+            "Two Xense G1-WS tactile sensors",
+            "Overhead and wrist cameras",
+            "Joint positions"
+          ],
+          "hand": [
+            "PiPER gripper"
+          ],
+          "task": [
+            "Fragile object grasping",
+            "Whiteboard wiping",
+            "Pen reorientation and placement"
+          ],
+          "method": [
+            "Spatially aligned tactile fusion",
+            "Tactile history encoding",
+            "Anchor-guided tri-modal attention",
+            "Flow matching"
+          ],
+          "notes_zh": "每项任务采集 300 段示教，测试 20 次。转笔时夹爪借助盒边调整笔的朝向，再将笔放入笔筒。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2607.28391",
+            "code": "https://github.com/tsinghua-fib-lab/TacWAM"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": true,
+          "url": "https://arxiv.org/html/2607.28391v3",
+          "paraphrase": "第 3.5–3.6、4.1 节及附录 A.6 表明，PiPER 夹爪两侧各有一个 Xense G1-WS。机器人执行一段动作后重新采样，用实测的当前触觉与视觉表征生成下一段动作。未来触觉用于训练监督和分析。"
+        }
+      }
+    },
+    {
+      "key": "2612.45982|v1|2026-12-29T05:50:23+00:00|dexterous-v1",
+      "digest": "ca90664731bada7bafe3bfeb2f7a621f30cc12f17e3883ecbc737ce3d4802e7b",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-31T05:26:57Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.45982",
+          "version": 1,
+          "title": "One Action Protocol for All Robots",
+          "authors": [
+            "Fengxiaoxiao Li",
+            "Chao Liang",
+            "Xu Huang",
+            "Yufeng Sun",
+            "Ke Chen",
+            "Jianhuan Lai",
+            "Tianyi Ding",
+            "Jiawen Chen",
+            "Zhipeng Zhang"
+          ],
+          "published": "2026-12-29T05:50:23Z",
+          "updated": "2026-12-29T05:50:23Z",
+          "url": "https://arxiv.org/abs/2612.45982v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.45982v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "统一动作协议显式描述多指手姿，作者用四种手型展示工具操作、手内转笔、双手传递及跨手型示教迁移。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.45982v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "US0 用统一的 111 维动作接口表达目标，再为不同机器人求解可执行的关节指令。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.45982v1",
+            "section": "§§3.1–3.2, Table 2, Appendix A.2",
+            "paraphrase": "每只手使用 22 个标准关节角。控制器按目标手标定指间和指掌向量，在关节耦合约束下求解平滑的手指动作。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.45982v1",
+            "section": "§4.1.2, Figure 5",
+            "paraphrase": "Revo2 用镊子夹放直径 6 毫米的小球，Shadow Hand 在掌内转笔，Fourier 双手传罐，两只 Revo2 手复现 Inspire 手的合盒示教。图 5 展示动作过程，未给出这组任务的成功率。"
+          }
+        ],
+        "paper": {
+          "id": "2612.45982",
+          "title": "One Action Protocol for All Robots",
+          "authors": [
+            "Fengxiaoxiao Li",
+            "Chao Liang",
+            "Xu Huang",
+            "Yufeng Sun",
+            "Ke Chen",
+            "Jianhuan Lai",
+            "Tianyi Ding",
+            "Jiawen Chen",
+            "Zhipeng Zhang"
+          ],
+          "date": "2026-12-29",
+          "year": 2026,
+          "scope": "core",
+          "category": "Dexterous Manipulation",
+          "tags": [
+            "Retargeting",
+            "Cross-embodiment",
+            "Human motion transfer",
+            "Teleoperation",
+            "In-hand manipulation",
+            "Bimanual coordination",
+            "Tool use"
+          ],
+          "tldr": "US0 encodes 22 canonical joint angles per hand in a 111-dimensional action protocol. It maps these targets to different hand geometries for tasks including pen rotation and tweezer use. Two Revo2 hands also replayed a box-closing demonstration from Inspire hands.",
+          "tldr_zh": "US0 在 111 维动作接口中为每只手编码 22 个标准关节角，再按不同手型重定向。作者展示了掌内转笔、用镊子夹放小球，以及两只 Revo2 手复现 Inspire 手的合盒示教。",
+          "sensing": [],
+          "hand": [
+            "Revo2",
+            "Shadow Hand",
+            "Fourier hands",
+            "Inspire hands (source demonstration)"
+          ],
+          "task": [
+            "Tweezer use",
+            "In-hand pen rotation",
+            "Bimanual can transfer",
+            "Box closing"
+          ],
+          "method": [
+            "Unified 111D action interface",
+            "Geometric hand retargeting",
+            "Constrained joint optimization"
+          ],
+          "notes_zh": "论文同时包含仿真和硬件实验。多指手部分为定性展示，RoboTwin 与 BEHAVIOR-1K 的汇总分数衡量跨机器人策略迁移。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.45982"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2612.45982v1",
+          "paraphrase": "第 3.2 节及附录 A.2 根据手部几何和关节约束重定向手姿。文中描述的底座位姿反馈不能证明手指控制器在执行中读取触觉。"
+        }
+      }
+    },
+    {
+      "key": "2612.46069|v1|2026-12-29T06:58:53+00:00|dexterous-v1",
+      "digest": "e541e44bacbb376665514129c224739abe77aae8dea64d2f991c5b2dc7c2d618",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-31T05:26:57Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.46069",
+          "version": 1,
+          "title": "V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming",
+          "authors": [
+            "Haochen Liu",
+            "Xing Liu",
+            "Yaowen Hu",
+            "Zhenyu Zou",
+            "Shichuang Wang",
+            "Cheng Cheng"
+          ],
+          "published": "2026-12-29T06:58:53Z",
+          "updated": "2026-12-29T06:58:53Z",
+          "url": "https://arxiv.org/abs/2612.46069v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.46069v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "主要贡献是根据实机失败轨迹迭代改写闭环策略的权重、结构和记忆，用于改进接触对准与遮挡恢复。按策略优化相关方法收录，证据限于平行夹爪的单项插接任务。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.46069v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "V2W 从三维视觉几何和机器人运动学合成神经控制器，再根据实机执行记录在轮次之间修订策略。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.46069v1",
+            "section": "§§IV-B–D, Algorithm 1",
+            "paraphrase": "基础模型离线诊断偏移、朝向错误和遮挡，直接改写权重与记忆结构。每轮执行时控制器固定，使用腕部 RGB-D 几何和本体状态闭环控制。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.46069v1",
+            "section": "§§V-A–C, Table I, §VI",
+            "paraphrase": "AgileX PiPER 配平行夹爪，在随机摆放的三脚插头与插座上进行盲测。以机械臂松开并撤回后插头仍就位为成功，第 5 轮成功率 80.0%，第 14 轮 95.5%。"
+          }
+        ],
+        "paper": {
+          "id": "2612.46069",
+          "title": "V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming",
+          "authors": [
+            "Haochen Liu",
+            "Xing Liu",
+            "Yaowen Hu",
+            "Zhenyu Zou",
+            "Shichuang Wang",
+            "Cheng Cheng"
+          ],
+          "date": "2026-12-29",
+          "year": 2026,
+          "scope": "adjacent",
+          "category": "Policy Optimization",
+          "tags": [
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "V2W revises a neural controller’s weights and memory between physical trials using video and robot state traces. On a single three-prong plug insertion task with a parallel gripper, blind-test success rose from 80% at round five to 95.5% at round fourteen.",
+          "tldr_zh": "V2W 在实机试验之间根据视频和机器人状态记录改写控制器的权重与记忆结构。在平行夹爪插入三脚插头的单项任务中，盲测成功率由第 5 轮的 80% 升至第 14 轮的 95.5%。",
+          "sensing": [
+            "Wrist-mounted RealSense D405 RGB-D camera",
+            "Proprioception"
+          ],
+          "hand": [
+            "Parallel gripper"
+          ],
+          "task": [
+            "Three-prong plug insertion"
+          ],
+          "method": [
+            "Visual landmark tracking",
+            "Weight-space policy synthesis",
+            "Offline controller revision"
+          ],
+          "notes_zh": "只验证了平行夹爪的插接，未评测多指手。V2W 使用随机插座位姿，表 I 的示教基线使用固定插座位姿。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.46069"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2612.46069v1",
+          "paraphrase": "第 IV-D、V-A 和 VI 节列出的执行观测为腕部相机和本体状态。离线分析中的接触线索不足以证明部署时读取触觉。"
+        }
+      }
+    },
+    {
+      "key": "2612.47051|v1|2026-12-29T17:55:06+00:00|dexterous-v1",
+      "digest": "7b0f19c4828b2cc54638bb07ea9a9be192644ef1ff0a6a228595fa9def61ba18",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2026-12-31T05:26:57Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.47051",
+          "version": 1,
+          "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+          "authors": [
+            "Longyan Wu",
+            "Jieji Ren",
+            "Jun Jiang",
+            "Chenghang Jiang",
+            "Xinyu Yang",
+            "Junxi Zhou",
+            "Ziye Wang",
+            "Bangjun Wang",
+            "Ran Huang",
+            "Ningbin Zhang",
+            "Zhenjie Yang",
+            "Hongyang Li",
+            "Guoying Gu"
+          ],
+          "published": "2026-12-29T17:55:06Z",
+          "updated": "2026-12-29T17:55:06Z",
+          "url": "https://arxiv.org/abs/2612.47051v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.47051v1",
+            "https://opendrivelab.com/SoftSkill",
+            "https://github.com/OpenDriveLab/SoftSkill"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "五指气动软手通过运动原语协调多指，关键接触阶段以实机在线强化学习修正动作，并比较了不同台面上适应前后的抓取效果。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.47051v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "SoftSkill 让软手的被动顺应性与基于示教和真实交互的策略学习配合，验证抓取、翻页和食材清洗。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.47051v1",
+            "section": "Framework for adaptive dexterous manipulation, Soft hand design and integration",
+            "paraphrase": "以预设的九路气动时序和两个拇指基部转角实现动作原语。微调后的 π₀.₅ 生成参考动作，在指定阶段由强化学习策略修正，在线适应时保持视觉语言动作模型冻结。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.47051v1",
+            "section": "Adaptive grasping, Tables S5 and S7",
+            "paraphrase": "六种新台面分别从同一微调模型开始适应，每种增加 15 至 20 段交互。适应前后每个台面各测 30 次，抓取共由 77/180 提高至 180/180，其中适应后的 90 次使用留出物体。"
+          }
+        ],
+        "paper": {
+          "id": "2612.47051",
+          "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+          "authors": [
+            "Longyan Wu",
+            "Jieji Ren",
+            "Jun Jiang",
+            "Chenghang Jiang",
+            "Xinyu Yang",
+            "Junxi Zhou",
+            "Ziye Wang",
+            "Bangjun Wang",
+            "Ran Huang",
+            "Ningbin Zhang",
+            "Zhenjie Yang",
+            "Hongyang Li",
+            "Guoying Gu"
+          ],
+          "date": "2026-12-29",
+          "year": 2026,
+          "scope": "core",
+          "category": "Dexterous Manipulation",
+          "tags": [
+            "Reinforcement learning",
+            "Imitation learning",
+            "Vision-language-action",
+            "Dexterous grasping",
+            "Long-horizon tasks",
+            "Vision",
+            "Proprioception",
+            "Hardware / sensor"
+          ],
+          "tldr": "SoftSkill coordinates a five-finger pneumatic hand with motion primitives and uses online reinforcement learning to refine actions during critical contact phases. Across six new surfaces, the robot succeeded in 77 of 180 grasps before adapting separately to each surface and all 180 afterward.",
+          "tldr_zh": "SoftSkill 用运动原语协调五指气动软手，在关键接触阶段用在线强化学习修正动作。机器人在六种新台面上分别适应前，180 次抓取成功 77 次，适应后 180 次全部成功。",
+          "sensing": [
+            "External and wrist RGB cameras",
+            "Robot state"
+          ],
+          "hand": [
+            "SoftSkill five-finger pneumatic hand"
+          ],
+          "task": [
+            "Adaptive grasping",
+            "Bookmark-aware page turning",
+            "Ingredient rinsing"
+          ],
+          "method": [
+            "Motion primitives",
+            "Supervised fine-tuning of π₀.₅",
+            "Stage-specific online reinforcement learning"
+          ],
+          "notes_zh": "每种新台面都从同一微调模型开始在线适应，不能将全部抓取成功率解读为跨环境零样本表现。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.47051",
+            "project": "https://opendrivelab.com/SoftSkill",
+            "code": "https://github.com/OpenDriveLab/SoftSkill"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2612.47051v1",
+          "paraphrase": "方法部分列出的执行输入包括第三视角与腕部图像、任务指令、机器人状态和参考动作。补充材料中的测力计与薄膜压力传感器用于固定手指的台架测试，未向执行策略提供实时触觉。"
+        }
+      }
     }
   ]
 }

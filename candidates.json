@@ -1,8 +1,139 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T08:43:25Z",
+  "updated_at": "2026-12-30T08:22:39Z",
   "rejected_ids": [],
   "items": [
+    {
+      "id": "2612.47051",
+      "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+      "authors": [
+        "Longyan Wu",
+        "Jieji Ren",
+        "Jun Jiang",
+        "Chenghang Jiang",
+        "Xinyu Yang",
+        "Junxi Zhou",
+        "Ziye Wang",
+        "Bangjun Wang",
+        "Ran Huang",
+        "Ningbin Zhang",
+        "Zhenjie Yang",
+        "Hongyang Li",
+        "Guoying Gu"
+      ],
+      "published": "2026-12-29T17:55:06Z",
+      "updated": "2026-12-29T17:55:06Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.47051",
+        "pdf": "https://arxiv.org/pdf/2612.47051"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-30T08:22:39Z",
+      "last_seen": "2026-12-30T08:22:39Z"
+    },
+    {
+      "id": "2612.46069",
+      "title": "V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming",
+      "authors": [
+        "Haochen Liu",
+        "Xing Liu",
+        "Yaowen Hu",
+        "Zhenyu Zou",
+        "Shichuang Wang",
+        "Cheng Cheng"
+      ],
+      "published": "2026-12-29T06:58:53Z",
+      "updated": "2026-12-29T06:58:53Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.46069",
+        "pdf": "https://arxiv.org/pdf/2612.46069"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Vision-guided precision dexterous manipulation demands tight coupling between open-world visual perception and geometrically accurate closed-loop control. Recent weight-space programming methods enable foundation …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-30T08:22:39Z",
+      "last_seen": "2026-12-30T08:22:39Z"
+    },
+    {
+      "id": "2607.28391",
+      "title": "TacWAM: Anchor-Guided World Action Model with Mechanics-Aware Tactile Prediction",
+      "authors": [
+        "Lei Jin",
+        "Yiding Ma",
+        "Xin Zhang",
+        "Chen Gao",
+        "Wei Wu",
+        "Yong Li"
+      ],
+      "published": "2026-07-30T15:47:01Z",
+      "updated": "2026-12-29T06:29:03Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.28391",
+        "pdf": "https://arxiv.org/pdf/2607.28391"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… grasping, sustained surface contact, and dynamic in-hand manipulation. TacWAM achieves an average success rate of 75.0%, exceeding the strongest evaluated baseline by …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-30T08:22:39Z",
+      "last_seen": "2026-12-30T08:22:39Z"
+    },
+    {
+      "id": "2612.45982",
+      "title": "One Action Protocol for All Robots",
+      "authors": [
+        "Fengxiaoxiao Li",
+        "Chao Liang",
+        "Xu Huang",
+        "Yufeng Sun",
+        "Ke Chen",
+        "Jianhuan Lai",
+        "Tianyi Ding",
+        "Jiawen Chen",
+        "Zhipeng Zhang"
+      ],
+      "published": "2026-12-29T05:50:23Z",
+      "updated": "2026-12-29T05:50:23Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.45982",
+        "pdf": "https://arxiv.org/pdf/2612.45982"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… retargeting, and substep feedback. Across arms, multifingered hands, mobile manipulators, quadrupeds, and humanoids in simulation and on hardware, one protocol executes multi-robot …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-30T08:22:39Z",
+      "last_seen": "2026-12-30T08:22:39Z"
+    },
     {
       "id": "2610.26854",
       "title": "Physical Words: A Vocabulary for Structuring Latent Reasoning in Robot Manipulation",
@@ -37,7 +168,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-10-20T06:23:48Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.44851",
@@ -69,7 +200,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.44304",
@@ -109,7 +240,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.44148",
@@ -149,7 +280,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2502.09960",
@@ -181,7 +312,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.43260",
@@ -215,7 +346,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2412.10694",
@@ -248,7 +379,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.42851",
@@ -277,7 +408,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.37123",
@@ -305,7 +436,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.42549",
@@ -333,7 +464,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.42300",
@@ -360,7 +491,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.41909",
@@ -387,7 +518,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.41434",
@@ -417,7 +548,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.41132",
@@ -446,7 +577,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.40788",
@@ -478,7 +609,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.40755",
@@ -514,7 +645,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.37032",
@@ -552,7 +683,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.40583",
@@ -584,7 +715,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.39744",
@@ -613,7 +744,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-24T07:45:36Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.39639",
@@ -647,7 +778,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-24T07:45:36Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2609.03199",
@@ -680,7 +811,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-24T07:45:36Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2611.26855",
@@ -710,7 +841,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-11-23T09:34:42Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.39492",
@@ -739,7 +870,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-24T07:45:36Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.39252",
@@ -773,7 +904,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-24T07:45:36Z",
-      "last_seen": "2026-12-29T08:43:25Z"
+      "last_seen": "2026-12-30T08:22:39Z"
     },
     {
       "id": "2612.01678",
