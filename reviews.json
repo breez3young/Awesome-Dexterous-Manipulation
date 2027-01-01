@@ -35687,6 +35687,56 @@
           "paraphrase": "方法部分列出的执行输入包括第三视角与腕部图像、任务指令、机器人状态和参考动作。补充材料中的测力计与薄膜压力传感器用于固定手指的台架测试，未向执行策略提供实时触觉。"
         }
       }
+    },
+    {
+      "key": "2612.47654|v1|2026-12-30T03:18:23+00:00|dexterous-v1",
+      "digest": "52e5dbae5c4cde5d0f82b246009baef743b480a9f475830c983a4a8c509f6588",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2027-01-01T02:11:14Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.47654",
+          "version": 1,
+          "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation",
+          "authors": [
+            "Jingsheng Shi",
+            "Yakun Shi"
+          ],
+          "published": "2026-12-30T03:18:23Z",
+          "updated": "2026-12-30T03:18:23Z",
+          "url": "https://arxiv.org/abs/2612.47654v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.47654v1",
+            "https://arxiv.org/pdf/2612.47654v1"
+          ]
+        },
+        "decision": "defer",
+        "review_depth": "fulltext",
+        "reason_zh": "arXiv v1 摘要页列出 Jingsheng Shi 和 Yakun Shi，PDF 首页与 HTML 正文均只署名 Jingsheng Shi。论文包含多指双手操作评测，但作者名单不一致，暂缓收录，待署名澄清后复查。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.47654v1",
+            "section": "Authors, Abstract, Submission history",
+            "paraphrase": "v1 的作者栏列出两人。研究用视觉语言流匹配策略协调人形机器人的行走与双手操作。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.47654v1",
+            "section": "p. 1, byline",
+            "paraphrase": "首页标题与摘要页一致，标题下仅列 Jingsheng Shi，单位为 Dobot。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.47654v1",
+            "section": "Byline, §§3.1, 3.5–3.6, Algorithm 1",
+            "paraphrase": "HTML 也仅署名 Jingsheng Shi。五指手策略以六种手型和残差协调双手，结合头部图像、语言和本体状态，开启触觉时按接触阈值引入模拟压力图及其帧间变化。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.47654v1",
+            "section": "§§4, 5.1–5.2, Tables 2–3, §7",
+            "paraphrase": "评测全部在 HumanoidDojo 仿真中完成。Main-40 成功 186/800 次。Wuji Tac-4 开关模拟触觉各测 4 次，两组均只完成双手清扫任务，未验证实机触觉反馈。"
+          }
+        ]
+      }
     }
   ]
 }

@@ -1,20 +1,62 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "last_checked_at": "2026-12-30T08:22:39Z",
+  "last_checked_at": "2026-12-31T08:25:32Z",
   "lookback_days": 7,
-  "window_start": "2026-12-23T08:22:39Z",
+  "window_start": "2026-12-24T08:25:32Z",
   "source": "arXiv API",
   "source_url": "https://export.arxiv.org/api/query",
   "query": "(all:\"dexterous manipulation\" OR all:\"in-hand manipulation\" OR all:\"in hand manipulation\" OR all:multifinger OR all:\"multi-finger\" OR all:\"multi finger\" OR (all:tactile AND (all:dexterous OR all:\"in-hand\" OR all:multifinger OR all:\"multi-finger\")))",
   "review_required": true,
-  "candidate_count": 282,
-  "recent_match_count": 28,
-  "new_candidate_count": 4,
-  "updated_candidate_count": 0,
+  "candidate_count": 283,
+  "recent_match_count": 23,
+  "new_candidate_count": 1,
+  "updated_candidate_count": 1,
   "trimmed_count": 0,
   "retention_days": 180,
   "items": [
+    {
+      "id": "2612.44851",
+      "title": "MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents",
+      "published": "2026-12-28T13:42:29Z",
+      "updated": "2026-12-30T12:00:58Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.44851",
+        "pdf": "https://arxiv.org/pdf/2612.44851"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "A dexterous intent never specifies how the fingers should contact the object, often omits the finger motion, and is accompanied by an …"
+        }
+      ],
+      "review_status": "pending"
+    },
+    {
+      "id": "2612.47654",
+      "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation",
+      "published": "2026-12-30T03:18:23Z",
+      "updated": "2026-12-30T03:18:23Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.47654",
+        "pdf": "https://arxiv.org/pdf/2612.47654"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… coordinating bipedal balance, bimanual reaching, and multi-finger contact over 180 s (50 Hz) without wrist cameras or privileged poses. Frontier humanoid VLAs …"
+        }
+      ],
+      "review_status": "pending"
+    },
     {
       "id": "2612.47051",
       "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
@@ -113,27 +155,6 @@
         {
           "source": "abstract",
           "text": "… real-world tasks using bimanual grippers and dexterous hands. Further evaluations demonstrate that our structured latent reasoning framework generalizes to unseen scenarios and …"
-        }
-      ],
-      "review_status": "pending"
-    },
-    {
-      "id": "2612.44851",
-      "title": "MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents",
-      "published": "2026-12-28T13:42:29Z",
-      "updated": "2026-12-28T13:42:29Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.44851",
-        "pdf": "https://arxiv.org/pdf/2612.44851"
-      },
-      "matched_topics": [
-        "dexterous",
-        "tactile"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "A dexterous intent never specifies how the fingers should contact the object, often omits the finger motion, and is accompanied by an …"
         }
       ],
       "review_status": "pending"

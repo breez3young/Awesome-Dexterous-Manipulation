@@ -1,8 +1,67 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T08:22:39Z",
+  "updated_at": "2026-12-31T08:25:32Z",
   "rejected_ids": [],
   "items": [
+    {
+      "id": "2612.44851",
+      "title": "MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents",
+      "authors": [
+        "Yang Li",
+        "Wenyuan Sheng",
+        "Hao Zhou",
+        "Zhehan Li",
+        "Feng Yan",
+        "Lin Ma",
+        "Chao Yang"
+      ],
+      "published": "2026-12-28T13:42:29Z",
+      "updated": "2026-12-30T12:00:58Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.44851",
+        "pdf": "https://arxiv.org/pdf/2612.44851"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "A dexterous intent never specifies how the fingers should contact the object, often omits the finger motion, and is accompanied by an …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-29T08:43:25Z",
+      "last_seen": "2026-12-31T08:25:32Z"
+    },
+    {
+      "id": "2612.47654",
+      "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation",
+      "authors": [
+        "Jingsheng Shi",
+        "Yakun Shi"
+      ],
+      "published": "2026-12-30T03:18:23Z",
+      "updated": "2026-12-30T03:18:23Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.47654",
+        "pdf": "https://arxiv.org/pdf/2612.47654"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… coordinating bipedal balance, bimanual reaching, and multi-finger contact over 180 s (50 Hz) without wrist cameras or privileged poses. Frontier humanoid VLAs …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-31T08:25:32Z",
+      "last_seen": "2026-12-31T08:25:32Z"
+    },
     {
       "id": "2612.47051",
       "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
@@ -38,7 +97,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-30T08:22:39Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.46069",
@@ -68,7 +127,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-30T08:22:39Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2607.28391",
@@ -99,7 +158,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-30T08:22:39Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.45982",
@@ -132,7 +191,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-30T08:22:39Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2610.26854",
@@ -168,39 +227,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-10-20T06:23:48Z",
-      "last_seen": "2026-12-30T08:22:39Z"
-    },
-    {
-      "id": "2612.44851",
-      "title": "MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents",
-      "authors": [
-        "Yang Li",
-        "Wenyuan Sheng",
-        "Hao Zhou",
-        "Zhehan Li",
-        "Feng Yan",
-        "Lin Ma",
-        "Chao Yang"
-      ],
-      "published": "2026-12-28T13:42:29Z",
-      "updated": "2026-12-28T13:42:29Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.44851",
-        "pdf": "https://arxiv.org/pdf/2612.44851"
-      },
-      "matched_topics": [
-        "dexterous",
-        "tactile"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "A dexterous intent never specifies how the fingers should contact the object, often omits the finger motion, and is accompanied by an …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.44304",
@@ -240,7 +267,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.44148",
@@ -280,7 +307,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2502.09960",
@@ -312,7 +339,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.43260",
@@ -346,7 +373,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2412.10694",
@@ -379,7 +406,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.42851",
@@ -408,7 +435,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.37123",
@@ -436,7 +463,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.42549",
@@ -464,7 +491,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.42300",
@@ -491,7 +518,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.41909",
@@ -518,7 +545,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.41434",
@@ -548,7 +575,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.41132",
@@ -577,7 +604,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.40788",
@@ -609,7 +636,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.40755",
@@ -645,7 +672,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.37032",
@@ -683,7 +710,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.40583",
@@ -715,7 +742,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-30T08:22:39Z"
+      "last_seen": "2026-12-31T08:25:32Z"
     },
     {
       "id": "2612.39744",
