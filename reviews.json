@@ -35737,6 +35737,588 @@
           }
         ]
       }
+    },
+    {
+      "key": "2612.40755|v2|2026-12-31T07:42:16+00:00|dexterous-v1",
+      "digest": "f3ef4dba075ed3cdfb4e19b614631adf3115e8edf85620c90fb073e6acdbb0bb",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2027-01-02T02:11:34Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.40755",
+          "version": 2,
+          "title": "A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing",
+          "authors": [
+            "Shuyuan Zhang",
+            "Xizhu Chen",
+            "Tengxun Ye",
+            "Yuan Yin",
+            "Yixuan Li",
+            "Hanqing Lu",
+            "Keyu Guo",
+            "Huazhong Yang",
+            "Yongpan Liu",
+            "Jiancheng Lai",
+            "Hongyang Jia"
+          ],
+          "published": "2026-12-24T10:55:09Z",
+          "updated": "2026-12-31T07:42:16Z",
+          "url": "https://arxiv.org/abs/2612.40755v2",
+          "primary_urls": [
+            "https://arxiv.org/pdf/2612.40755v2"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "v2 的摘要页和论文首页均将第二作者列为 Xizhu Chen，解决了 v1 的署名差异。芯片直接面向灵巧手触觉感知和力控制。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.40755v2",
+            "section": "Abstract, Submission history",
+            "paraphrase": "处理器支持光学触觉与电子触点阵列，目标是在灵巧手上以较低能耗快速响应接触变化。v2 更新了第二作者的拼写。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.40755v2",
+            "section": "Title page, §§1–2, Figs. 1–4",
+            "paraphrase": "首页的 11 位作者与 v2 元数据一致。芯片持续监测接触，在片上执行稀疏特征提取，并求解用于力控制的二次规划。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.40755v2",
+            "section": "§3, Figs. 5–7",
+            "paraphrase": "芯片在 0.9 V、520 MHz 下每轮耗时 4.6 毫秒、消耗 1.4 毫焦。抓放测试采用 MuJoCo 硬件在环，模拟力中加入了芯片实测的误差与延迟。"
+          }
+        ],
+        "paper": {
+          "id": "2612.40755",
+          "title": "A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing",
+          "authors": [
+            "Shuyuan Zhang",
+            "Xizhu Chen",
+            "Tengxun Ye",
+            "Yuan Yin",
+            "Yixuan Li",
+            "Hanqing Lu",
+            "Keyu Guo",
+            "Huazhong Yang",
+            "Yongpan Liu",
+            "Jiancheng Lai",
+            "Hongyang Jia"
+          ],
+          "date": "2026-12-24",
+          "year": 2026,
+          "scope": "core",
+          "category": "Tactile Sensing & Representation",
+          "tags": [
+            "Hardware / sensor",
+            "Force control"
+          ],
+          "tldr": "A 28 nm processor combines contact monitoring, tactile feature extraction and force control for dexterous hands. In a MuJoCo hardware-in-the-loop pick-and-place test, each control cycle took 4.6 ms and consumed 1.4 mJ.",
+          "tldr_zh": "这款 28 纳米芯片把灵巧手的接触监测、触觉特征提取和力控制集成在一起。在 MuJoCo 硬件在环抓放测试中，每个控制周期耗时 4.6 毫秒，耗能 1.4 毫焦。",
+          "sensing": [
+            "Optical tactile sensing",
+            "Taxel arrays"
+          ],
+          "hand": [
+            "Custom dexterous hand (simulation)"
+          ],
+          "task": [
+            "Slip detection",
+            "Force reconstruction",
+            "Pick and place"
+          ],
+          "method": [
+            "Contact monitoring",
+            "Sparse tactile processing",
+            "Quadratic programming for force control"
+          ],
+          "notes_zh": "芯片为实物，手部抓放在仿真中评测。传感器实测数据用于校准仿真模型。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.40755"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/pdf/2612.40755v2",
+          "paraphrase": "真实传感数据用于校准仿真手。第 3 节的抓放实验没有展示实体手在执行时读取触觉。"
+        }
+      }
+    },
+    {
+      "key": "2612.49308|v1|2026-12-30T20:15:43+00:00|dexterous-v1",
+      "digest": "89dbcb373c82e8cb406d770a8d52ea0e994acf76d2cb781202adaa50ce1b3063",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2027-01-02T02:11:34Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.49308",
+          "version": 1,
+          "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+          "authors": [
+            "Zuojin Tang",
+            "Yunchuan Peng",
+            "Jingzhou You",
+            "Zeyu Guo",
+            "Yechi Liu",
+            "Renwen Cui",
+            "Siyi Lang",
+            "Feifan Luo",
+            "Haisen He",
+            "Tiancai Jiao",
+            "Yifan Bai",
+            "Xizhou Bu",
+            "Bin Liu",
+            "De Ma",
+            "Zhengqin Lai",
+            "Xinpan Meng",
+            "Haoyun Liu",
+            "Zihao Liu",
+            "Songlin Dong",
+            "De Cheng",
+            "Zhijie Kang",
+            "Hanqi Zhang",
+            "Chunsen Huang",
+            "Gangcheng Zhang",
+            "Xinyuan Chang",
+            "Zhiheng Ma",
+            "Gang Pan"
+          ],
+          "published": "2026-12-30T20:15:43Z",
+          "updated": "2026-12-30T20:15:43Z",
+          "url": "https://arxiv.org/abs/2612.49308v1",
+          "primary_urls": [
+            "https://arxiv.org/pdf/2612.49308v1",
+            "https://primotion-ai.github.io/OpenLAM/",
+            "https://github.com/primotion-ai/OpenLAM"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "OpenLAM 为不同机器人提供通用动作监督，在七种仿真手和实体 Wuji 灵巧手上都评测了策略效果。按主要贡献归入策略优化。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.49308v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "编码器从两帧画面的变化中推断潜动作，再用这些动作离线标注视频，给机器人控制策略提供额外训练目标。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.49308v1",
+            "section": "§§4.2–4.4, 8, Appendix A.7, Table 28",
+            "paraphrase": "OpenWAM 在训练时同时预测潜动作和机器人指令。Wuji 双手各用腕部位姿及 20 个手指关节角表示。第 8 节按贡献分组，作者与 arXiv 所列 27 人一致。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.49308v1",
+            "section": "§5.6, Table 16, Figs. 21–22, Appendices B.2.2 and B.3",
+            "paraphrase": "DexJoCo-X 上七种手型、六项任务的平均成功率从 70.95% 变为 71.67%。Wuji 实机四项任务每种策略各测 20 次，平均从 40% 升至 60%。图 22 注明注意力掩码也有调整。"
+          }
+        ],
+        "paper": {
+          "id": "2612.49308",
+          "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+          "authors": [
+            "Zuojin Tang",
+            "Yunchuan Peng",
+            "Jingzhou You",
+            "Zeyu Guo",
+            "Yechi Liu",
+            "Renwen Cui",
+            "Siyi Lang",
+            "Feifan Luo",
+            "Haisen He",
+            "Tiancai Jiao",
+            "Yifan Bai",
+            "Xizhou Bu",
+            "Bin Liu",
+            "De Ma",
+            "Zhengqin Lai",
+            "Xinpan Meng",
+            "Haoyun Liu",
+            "Zihao Liu",
+            "Songlin Dong",
+            "De Cheng",
+            "Zhijie Kang",
+            "Hanqi Zhang",
+            "Chunsen Huang",
+            "Gangcheng Zhang",
+            "Xinyuan Chang",
+            "Zhiheng Ma",
+            "Gang Pan"
+          ],
+          "date": "2026-12-30",
+          "year": 2026,
+          "scope": "core",
+          "category": "Policy Optimization",
+          "tags": [
+            "Imitation learning",
+            "Vision-language-action",
+            "Diffusion / flow policy",
+            "Cross-embodiment",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "OpenLAM infers latent actions from pairs of video frames to train robot policies across hand designs. With this supervision and a revised attention mask, OpenWAM improved from 40% to 60% mean success on four physical Wuji tasks, with 20 trials per task and policy.",
+          "tldr_zh": "OpenLAM 从视频帧对提取潜动作，为不同手型的策略提供训练信号。加入潜动作监督并调整注意力掩码后，OpenWAM 在四项 Wuji 实机任务上的平均成功率从 40% 升至 60%，每项任务每种策略各测 20 次。",
+          "sensing": [
+            "RGB cameras",
+            "Wrist pose",
+            "Finger joint angles"
+          ],
+          "hand": [
+            "Wuji hands",
+            "Seven simulated hand models in DexJoCo-X"
+          ],
+          "task": [
+            "Tube return",
+            "Plug insertion",
+            "Mug hanging",
+            "Milk tea packing"
+          ],
+          "method": [
+            "Latent action pretraining",
+            "Offline video annotation",
+            "Joint action prediction"
+          ],
+          "notes_zh": "实机对照同时改变了监督信号与注意力掩码，不能将全部增益单独归因于潜动作。DexJoCo-X 的七种手型均在仿真中测试。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.49308",
+            "project": "https://primotion-ai.github.io/OpenLAM/",
+            "code": "https://github.com/primotion-ai/OpenLAM"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/pdf/2612.49308v1",
+          "paraphrase": "策略使用相机图像、语言指令与机器人状态。潜动作来自离线编码，Wuji 实机评测未报告将触觉读数输入策略。"
+        }
+      }
+    },
+    {
+      "key": "2612.49599|v1|2026-12-31T02:20:52+00:00|dexterous-v1",
+      "digest": "c0a2abccc5eeeef80570a5dcf74487151c1f6392720520b142ed3899dd7a5c89",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2027-01-02T02:11:34Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.49599",
+          "version": 1,
+          "title": "DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation",
+          "authors": [
+            "Zhaoyan Qian",
+            "Yanan Zhou",
+            "Jinhe Tang",
+            "Ruixiao Dai",
+            "Weiming Zhi"
+          ],
+          "published": "2026-12-31T02:20:52Z",
+          "updated": "2026-12-31T02:20:52Z",
+          "url": "https://arxiv.org/abs/2612.49599v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.49599v1",
+            "https://aus.bot/research/dexfacet/"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "实机任务要求双手协作，一只手在掌内转动物体，另一只手保持工具姿态。作者分别评测了局部转动和完整任务。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.49599v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "智能体为两只手安排阶段目标，模仿学习负责双手协调，局部强化学习补足示教中缺失的手内转动。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.49599v1",
+            "section": "§§IV-A–C, Fig. 4",
+            "paraphrase": "双 Nero 机械臂各配 Wuji Hand 2。协调策略预测同步动作，指定关节在需要转动时切换到仿真训练的局部策略，再依据物体朝向与抓姿决定是否交还控制。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.49599v1",
+            "section": "§§V-A–B, Fig. 5, Tables I–II",
+            "paraphrase": "表 II 从任务起点计数，条码扫描完成 9/20 次，刷洗方块 15/20 次，拧螺纹件 9/30 次。图 5 说明方块任务包含示教回放，扫码与放置由程序控制。"
+          }
+        ],
+        "paper": {
+          "id": "2612.49599",
+          "title": "DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation",
+          "authors": [
+            "Zhaoyan Qian",
+            "Yanan Zhou",
+            "Jinhe Tang",
+            "Ruixiao Dai",
+            "Weiming Zhi"
+          ],
+          "date": "2026-12-31",
+          "year": 2026,
+          "scope": "core",
+          "category": "Dexterous Manipulation",
+          "tags": [
+            "Reinforcement learning",
+            "Imitation learning",
+            "Diffusion / flow policy",
+            "Teleoperation",
+            "Sim-to-real",
+            "In-hand manipulation",
+            "Bimanual coordination",
+            "Tool use",
+            "Long-horizon tasks",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "DexFacet uses imitation learning to coordinate both hands and local reinforcement learning for in-hand turns missing from demonstrations. The robot completed 9/20 barcode scans, 15/20 cube-brushing trials and 9/30 screw-fastening trials.",
+          "tldr_zh": "DexFacet 通过模仿学习协调双手，再用局部强化学习补足示教中缺失的手内转动。实机从头完成扫码 9/20 次、刷洗方块 15/20 次、拧紧螺纹件 9/30 次。",
+          "sensing": [
+            "Overhead and wrist cameras",
+            "Proprioception",
+            "Object pose tracking"
+          ],
+          "hand": [
+            "Two Wuji Hand 2 hands"
+          ],
+          "task": [
+            "Barcode scanning",
+            "Cube brushing",
+            "Screw fastening"
+          ],
+          "method": [
+            "Stage planning",
+            "Bimanual flow policy",
+            "Local PPO policies",
+            "Grasp checks at skill transitions"
+          ],
+          "notes_zh": "完整任务成绩包含不同控制方式。方块任务结合回放与在线转动，最终扫码和放置由程序控制。单独测试手内转动的成功率不能代表整项任务。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.49599",
+            "project": "https://aus.bot/research/dexfacet/"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2612.49599v1",
+          "paraphrase": "第 IV-C 节列出的实机观测为俯视与双腕相机、本体状态，物体跟踪用于判断进度。未见部署策略读取触觉。"
+        }
+      }
+    },
+    {
+      "key": "2612.50100|v1|2026-12-31T09:08:25+00:00|dexterous-v1",
+      "digest": "5a5526d44fbaeebcf32557a3b19d98314345a5e11fab7a995f40a8a9d57d363b",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2027-01-02T02:11:34Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.50100",
+          "version": 1,
+          "title": "DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation",
+          "authors": [
+            "Shuaijie Li",
+            "Zezhi Liu",
+            "Jiaxing Yin",
+            "Hanqian Luo",
+            "Deyun Qin",
+            "Yupeng Zhou",
+            "Yongchun Fang"
+          ],
+          "published": "2026-12-31T09:08:25Z",
+          "updated": "2026-12-31T09:08:25Z",
+          "url": "https://arxiv.org/abs/2612.50100v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.50100v1",
+            "https://arxiv.org/pdf/2612.50100v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "研究双手灵巧操作中如何结合示教与在线指尖接触信息。两套评测均为仿真，归入灵巧操作，不标记实机触觉反馈。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.50100v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "离线智能体把示教中的接触变化与任务阶段对应，在线智能体据此解释指尖信号并选择后续动作。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.50100v1",
+            "section": "§§3.1–3.4, Fig. 2, Table 1",
+            "paraphrase": "每个动作块边界读取一次指尖触图、视觉和本体状态。DexJoCo2 还提供各指力与力矩。执行中的动作块不会被触觉信号打断。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.50100v1",
+            "section": "§§4.1–4.4, Tables 2–4, Appendix A",
+            "paraphrase": "Bench2Dex 标准步数预算下成功 69/78 次。DexJoCo2 的 11 项任务各用 20 个相同种子，完整方法成功 199/220 次，视觉基线为 192/220 次。尚未单独检验在线触觉的增益。"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.50100v1",
+            "section": "p. 1, title and byline",
+            "paraphrase": "PDF 首页分两行列出主标题和副标题，合并后与 arXiv 题名一致，七位作者相符。"
+          }
+        ],
+        "paper": {
+          "id": "2612.50100",
+          "title": "DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation",
+          "authors": [
+            "Shuaijie Li",
+            "Zezhi Liu",
+            "Jiaxing Yin",
+            "Hanqian Luo",
+            "Deyun Qin",
+            "Yupeng Zhou",
+            "Yongchun Fang"
+          ],
+          "date": "2026-12-31",
+          "year": 2026,
+          "scope": "core",
+          "category": "Dexterous Manipulation",
+          "tags": [
+            "Bimanual coordination",
+            "Tool use",
+            "Vision",
+            "Proprioception"
+          ],
+          "tldr": "DexTactile-Harness uses contact cues from demonstrations to interpret simulated fingertip signals between action chunks. It succeeded in 69/78 Bench2Dex trials and 199/220 DexJoCo2 trials. The visual baseline succeeded in 192/220 matched DexJoCo2 trials.",
+          "tldr_zh": "DexTactile-Harness 从示教中提取各阶段的接触线索，在动作块之间解读模拟指尖信号。它在 Bench2Dex 上成功 69/78 次，在 DexJoCo2 上成功 199/220 次，后者的配对视觉基线为 192/220 次。",
+          "sensing": [
+            "Vision",
+            "Proprioception",
+            "Simulated fingertip maps",
+            "Simulated fingertip forces and torques in DexJoCo2"
+          ],
+          "hand": [
+            "Sharpa Wave hands (DexJoCo2 simulation)",
+            "Multiple simulated bimanual setups in Bench2Dex"
+          ],
+          "task": [
+            "Bimanual manipulation",
+            "Card swiping",
+            "Mouse clicking",
+            "Pipette transfer"
+          ],
+          "method": [
+            "Visuotactile in-context learning",
+            "Stage-specific demonstration analysis",
+            "Action chunk planning"
+          ],
+          "notes_zh": "评测同时改变了离线示教分析和在线触觉输入。两者的独立贡献有待消融实验验证。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.50100"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2612.50100v1",
+          "paraphrase": "第 3.2 节确认决策时读取基准提供的模拟触觉。第 4 节只报告 Bench2Dex 和 DexJoCo2 评测，无实体机器人执行时读取触觉的证据。"
+        }
+      }
+    },
+    {
+      "key": "2612.50302|v1|2026-12-31T11:47:29+00:00|dexterous-v1",
+      "digest": "2e64271a7573ab8a4142d0fdf14936654d725d3b18673808bc512ea1771d0ee3",
+      "rules_version": "dexterous-v1",
+      "reviewed_at": "2027-01-02T02:11:34Z",
+      "reviewer": "Codex",
+      "review": {
+        "source": {
+          "arxiv_id": "2612.50302",
+          "version": 1,
+          "title": "DUO: Doubling Dexterity with Double the DoFs",
+          "authors": [
+            "Hunter Tsai",
+            "Rishabh Garg",
+            "Henry Tsai",
+            "Zizhuo Wang",
+            "Raj Saravanan",
+            "Zi Wang",
+            "Evan Grover",
+            "Neha Dinesh",
+            "Jingxiang Mo",
+            "S. Shankar Sastry",
+            "Haoru Xue"
+          ],
+          "published": "2026-12-31T11:47:29Z",
+          "updated": "2026-12-31T11:47:29Z",
+          "url": "https://arxiv.org/abs/2612.50302v1",
+          "primary_urls": [
+            "https://arxiv.org/html/2612.50302v1"
+          ]
+        },
+        "decision": "accept",
+        "review_depth": "fulltext",
+        "reason_zh": "两指夹爪通过相对剪切在保持抓持时改变物体朝向，直接验证了手内转动能力。按硬件与手内操作收录，限定实机证据范围。",
+        "evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.50302v1",
+            "section": "Abstract, Submission history",
+            "paraphrase": "DUO 在开合之外增加剪切自由度，采集同步图像、指角与夹持力，用于训练能转动物体的策略。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.50302v1",
+            "section": "§§II-A–F, Figs. 2–4",
+            "paraphrase": "示教时测得的夹持力在训练前折算为虚拟开度目标。机器人根据腕部图像和夹爪状态预测位姿、开度目标与剪切角，底层控制器跟踪这些指令。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.50302v1",
+            "section": "§§III-A–C, Figs. 5–6",
+            "paraphrase": "图 5 展示扩散策略在实机上以两指剪切拧松瓶盖。与单自由度夹爪的效率对比和力位分开预测的稳定性对比仍是实验计划，未报告对照成功率。"
+          }
+        ],
+        "paper": {
+          "id": "2612.50302",
+          "title": "DUO: Doubling Dexterity with Double the DoFs",
+          "authors": [
+            "Hunter Tsai",
+            "Rishabh Garg",
+            "Henry Tsai",
+            "Zizhuo Wang",
+            "Raj Saravanan",
+            "Zi Wang",
+            "Evan Grover",
+            "Neha Dinesh",
+            "Jingxiang Mo",
+            "S. Shankar Sastry",
+            "Haoru Xue"
+          ],
+          "date": "2026-12-31",
+          "year": 2026,
+          "scope": "core",
+          "category": "Dexterous Manipulation",
+          "tags": [
+            "Imitation learning",
+            "Diffusion / flow policy",
+            "In-hand manipulation",
+            "Vision",
+            "Proprioception",
+            "Hardware / sensor"
+          ],
+          "tldr": "DUO adds shear to a two-finger gripper for in-hand rotation and converts demonstrated grip forces into virtual opening targets. A diffusion policy loosened a bottle cap on hardware. Controlled comparisons with a single-DoF gripper are still planned.",
+          "tldr_zh": "DUO 在两指开合之外加入剪切动作，让夹爪在抓持中转动物体，并把示教夹持力换算成虚拟开度目标。实机扩散策略展示了拧松瓶盖，尚未报告与单自由度夹爪的对照结果。",
+          "sensing": [
+            "Wrist RGB cameras",
+            "Gripper pose and finger angles",
+            "Load cells for demonstration recording"
+          ],
+          "hand": [
+            "DUO two-finger gripper (2 DoF)"
+          ],
+          "task": [
+            "In-hand rotation",
+            "Bottle-cap twisting"
+          ],
+          "method": [
+            "Relative finger shear",
+            "Force-informed virtual targets",
+            "Diffusion policy"
+          ],
+          "notes_zh": "论文展示了两指剪切机构和实机拧瓶盖过程，未报告任务成功率。测得的夹持力用于构造训练目标。",
+          "links": {
+            "paper": "https://arxiv.org/abs/2612.50302"
+          }
+        },
+        "runtime_tactile": {
+          "uses_at_execution": false,
+          "url": "https://arxiv.org/html/2612.50302v1",
+          "paraphrase": "第 II-E–F 节说明测力元件记录示教，部署策略输入为双腕图像、夹爪位姿、开度和剪切状态。未见策略在线读取实测夹持力。"
+        }
+      }
     }
   ]
 }

@@ -1,8 +1,223 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T08:25:32Z",
+  "updated_at": "2027-01-01T08:48:20Z",
   "rejected_ids": [],
   "items": [
+    {
+      "id": "2612.50302",
+      "title": "DUO: Doubling Dexterity with Double the DoFs",
+      "authors": [
+        "Hunter Tsai",
+        "Rishabh Garg",
+        "Henry Tsai",
+        "Zizhuo Wang",
+        "Raj Saravanan",
+        "Zi Wang",
+        "Evan Grover",
+        "Neha Dinesh",
+        "Jingxiang Mo",
+        "S. Shankar Sastry",
+        "Haoru Xue"
+      ],
+      "published": "2026-12-31T11:47:29Z",
+      "updated": "2026-12-31T11:47:29Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.50302",
+        "pdf": "https://arxiv.org/pdf/2612.50302"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… to the lack of in-hand reorientation. Multi-fingered hands improve dexterity at the cost of requiring motion retargeting and increasing mechanical complexity. Scalable …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2027-01-01T08:48:20Z",
+      "last_seen": "2027-01-01T08:48:20Z"
+    },
+    {
+      "id": "2612.50100",
+      "title": "DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation",
+      "authors": [
+        "Shuaijie Li",
+        "Zezhi Liu",
+        "Jiaxing Yin",
+        "Hanqian Luo",
+        "Deyun Qin",
+        "Yupeng Zhou",
+        "Yongchun Fang"
+      ],
+      "published": "2026-12-31T09:08:25Z",
+      "updated": "2026-12-31T09:08:25Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.50100",
+        "pdf": "https://arxiv.org/pdf/2612.50100"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "title",
+          "text": "DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2027-01-01T08:48:20Z",
+      "last_seen": "2027-01-01T08:48:20Z"
+    },
+    {
+      "id": "2610.34453",
+      "title": "Scaling Dexterous Manipulation via Action Representation Pretraining",
+      "authors": [
+        "Yanjinghao Xu",
+        "Jiexin Zhang",
+        "Huan Zhao",
+        "Jianjia Mo",
+        "Zhenghao Yin",
+        "Dingkang Liang",
+        "Xiang Bai",
+        "Han Ding"
+      ],
+      "published": "2026-10-25T17:19:28Z",
+      "updated": "2026-12-31T08:10:44Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.34453",
+        "pdf": "https://arxiv.org/pdf/2610.34453"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… models, but action generation for complex dexterous manipulation remains constrained by the scarcity of robot demonstrations. Limited robot demonstrations must be used …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-10-27T06:39:39Z",
+      "last_seen": "2027-01-01T08:48:20Z"
+    },
+    {
+      "id": "2612.40755",
+      "title": "A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing",
+      "authors": [
+        "Shuyuan Zhang",
+        "Xizhu Chen",
+        "Tengxun Ye",
+        "Yuan Yin",
+        "Yixuan Li",
+        "Hanqing Lu",
+        "Keyu Guo",
+        "Huazhong Yang",
+        "Yongpan Liu",
+        "Jiancheng Lai",
+        "Hongyang Jia"
+      ],
+      "published": "2026-12-24T10:55:09Z",
+      "updated": "2026-12-31T07:42:16Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.40755",
+        "pdf": "https://arxiv.org/pdf/2612.40755"
+      },
+      "matched_topics": [
+        "dexterous",
+        "tactile"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… processor for low-latency reaction with scalable dexterous-hand sensing, supporting vision-based and taxel-array inputs. It features morphology-aware pruning for 1kHz contact monitoring, reconfigurable …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2026-12-25T07:57:12Z",
+      "last_seen": "2027-01-01T08:48:20Z"
+    },
+    {
+      "id": "2612.49599",
+      "title": "DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation",
+      "authors": [
+        "Zhaoyan Qian",
+        "Yanan Zhou",
+        "Jinhe Tang",
+        "Ruixiao Dai",
+        "Weiming Zhi"
+      ],
+      "published": "2026-12-31T02:20:52Z",
+      "updated": "2026-12-31T02:20:52Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.49599",
+        "pdf": "https://arxiv.org/pdf/2612.49599"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "Long-horizon bimanual dexterous manipulation requires bimanual coordination of the arms, dexterous control of the fingertips, and task reasoning about task progress. However, …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2027-01-01T08:48:20Z",
+      "last_seen": "2027-01-01T08:48:20Z"
+    },
+    {
+      "id": "2612.49308",
+      "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+      "authors": [
+        "Zuojin Tang",
+        "Yunchuan Peng",
+        "Jingzhou You",
+        "Zeyu Guo",
+        "Yechi Liu",
+        "Renwen Cui",
+        "Siyi Lang",
+        "Feifan Luo",
+        "Haisen He",
+        "Tiancai Jiao",
+        "Yifan Bai",
+        "Xizhou Bu",
+        "Bin Liu",
+        "De Ma",
+        "Zhengqin Lai",
+        "Xinpan Meng",
+        "Haoyun Liu",
+        "Zihao Liu",
+        "Songlin Dong",
+        "De Cheng",
+        "Zhijie Kang",
+        "Hanqi Zhang",
+        "Chunsen Huang",
+        "Gangcheng Zhang",
+        "Xinyuan Chang",
+        "Zhiheng Ma",
+        "Gang Pan"
+      ],
+      "published": "2026-12-30T20:15:43Z",
+      "updated": "2026-12-30T20:15:43Z",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.49308",
+        "pdf": "https://arxiv.org/pdf/2612.49308"
+      },
+      "matched_topics": [
+        "dexterous"
+      ],
+      "evidence": [
+        {
+          "source": "abstract",
+          "text": "… also observe promising initial results in dexterous manipulation. These results show that OpenLAM can provide shared motion supervision for both world modeling …"
+        }
+      ],
+      "review_status": "pending",
+      "first_seen": "2027-01-01T08:48:20Z",
+      "last_seen": "2027-01-01T08:48:20Z"
+    },
     {
       "id": "2612.44851",
       "title": "MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents",
@@ -33,7 +248,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2612.47654",
@@ -60,7 +275,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-31T08:25:32Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2612.47051",
@@ -97,7 +312,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-30T08:22:39Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2612.46069",
@@ -127,7 +342,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-30T08:22:39Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2607.28391",
@@ -158,7 +373,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-30T08:22:39Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2612.45982",
@@ -191,7 +406,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-30T08:22:39Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2610.26854",
@@ -227,7 +442,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-10-20T06:23:48Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2612.44304",
@@ -267,7 +482,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2612.44148",
@@ -307,7 +522,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2502.09960",
@@ -339,7 +554,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2612.43260",
@@ -373,7 +588,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2412.10694",
@@ -406,7 +621,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2612.42851",
@@ -435,7 +650,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2612.37123",
@@ -463,7 +678,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-23T07:42:17Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2612.42549",
@@ -491,7 +706,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2612.42300",
@@ -518,7 +733,7 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-12-29T08:43:25Z",
-      "last_seen": "2026-12-31T08:25:32Z"
+      "last_seen": "2027-01-01T08:48:20Z"
     },
     {
       "id": "2612.41909",
@@ -632,42 +847,6 @@
         {
           "source": "abstract",
           "text": "Learning dexterous manipulation from human videos is important for scaling robot skills. A common approach estimates the hand and object poses from …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-12-25T07:57:12Z",
-      "last_seen": "2026-12-31T08:25:32Z"
-    },
-    {
-      "id": "2612.40755",
-      "title": "A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing",
-      "authors": [
-        "Shuyuan Zhang",
-        "Zizhu Chen",
-        "Tengxun Ye",
-        "Yuan Yin",
-        "Yixuan Li",
-        "Hanqing Lu",
-        "Keyu Guo",
-        "Huazhong Yang",
-        "Yongpan Liu",
-        "Jiancheng Lai",
-        "Hongyang Jia"
-      ],
-      "published": "2026-12-24T10:55:09Z",
-      "updated": "2026-12-24T10:55:09Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2612.40755",
-        "pdf": "https://arxiv.org/pdf/2612.40755"
-      },
-      "matched_topics": [
-        "dexterous",
-        "tactile"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… processor for low-latency reaction with scalable dexterous-hand sensing, supporting vision-based and taxel-array inputs. It features morphology-aware pruning for 1kHz contact monitoring, reconfigurable …"
         }
       ],
       "review_status": "pending",
@@ -7941,38 +8120,6 @@
       ],
       "review_status": "pending",
       "first_seen": "2026-10-19T06:37:32Z",
-      "last_seen": "2026-11-01T07:56:08Z"
-    },
-    {
-      "id": "2610.34453",
-      "title": "Scaling Dexterous Manipulation via Action Representation Pretraining",
-      "authors": [
-        "Yanjinghao Xu",
-        "Jiexin Zhang",
-        "Huan Zhao",
-        "Jianjia Mo",
-        "Zhenghao Yin",
-        "Dingkang Liang",
-        "Xiang Bai",
-        "Han Ding"
-      ],
-      "published": "2026-10-25T17:19:28Z",
-      "updated": "2026-10-25T17:19:28Z",
-      "links": {
-        "paper": "https://arxiv.org/abs/2610.34453",
-        "pdf": "https://arxiv.org/pdf/2610.34453"
-      },
-      "matched_topics": [
-        "dexterous"
-      ],
-      "evidence": [
-        {
-          "source": "abstract",
-          "text": "… models, but action generation for complex dexterous manipulation remains constrained by the scarcity of robot demonstrations. Limited robot demonstrations must be used …"
-        }
-      ],
-      "review_status": "pending",
-      "first_seen": "2026-10-27T06:39:39Z",
       "last_seen": "2026-11-01T07:56:08Z"
     },
     {
